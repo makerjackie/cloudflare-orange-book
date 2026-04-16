@@ -2,9 +2,9 @@
 part: "Part 1: 认识 Cloudflare"
 partEn: Meet Cloudflare
 number: "03"
-title: Cloudflare 的产品地图，先学什么后学什么
+title: Cloudflare 的产品地图、产品关系和学习顺序
 enTitle: The Developer Product Map
-summary: Cloudflare 的产品很多，但最省力的学法不是背目录，而是先按入口、计算、数据和安全这几条线去看。
+summary: Cloudflare 产品很多，但最省力的学法不是背目录，而是先按入口、计算、数据、异步和 AI 去分层。
 sources:
   - label: Cloudflare Workers
     url: https://developers.cloudflare.com/workers/
@@ -30,17 +30,28 @@ sources:
     url: https://developers.cloudflare.com/agents/
 ---
 
-如果你第一次进 Cloudflare 文档，很容易被一长串产品名晃花眼。Workers、Pages、R2、D1、Durable Objects、KV、Queues、Workflows、Workers AI、Vectorize、Agents SDK，看起来像一整面货架。
+判断先放前面：Cloudflare 的正确学法不是背产品名，而是先分清入口、计算、数据、异步和 AI 这几层各管什么。
 
-更省力的学法不是挨个背定义，而是先问自己一个问题：我现在卡在入口、计算、数据，还是 AI？
+| 产品 | 先看它的原因 | 最容易混淆 | 先学到什么程度就够 |
+| --- | --- | --- | --- |
+| Pages | 先把站点发出去 | Workers | 知道它适合静态发布和前端全栈站点。 |
+| Workers | 先补一层请求处理 | Pages Functions | 知道它是通用运行时，不是数据库。 |
+| R2 | 先解决文件和对象存储 | D1 | 知道它放 blob，不放关系查询。 |
+| D1 | 先解决轻量关系数据 | Durable Objects | 知道它是 SQLite 语义数据库，不是协调层。 |
+| Durable Objects | 先解决串行化状态 | KV | 知道它负责强一致协调，不是大容量存储。 |
+| KV | 先解决低延迟配置和缓存 | D1 | 知道它是最终一致，不是事务库。 |
+| Queues | 先把慢任务移出主请求 | Workflows | 知道它负责可靠消息投递，不负责完整流程状态。 |
+| Workflows | 先做长流程和重试 | Queues | 知道它负责持久化步骤，而不是简单投递。 |
+| Workers AI / Vectorize / Agents SDK | 先把 AI 栈串起来 | 单纯模型 API | 知道推理、检索、状态 agent 分别在哪一层。 |
 
-### 先抓住四条主线
+### 先抓住五条主线
 
-Cloudflare 的开发者平台可以先压成四条线来看。
+Cloudflare 的开发者平台可以先压成五条线来看。
 
 - 入口与发布：Pages、DNS、Cache
 - 计算：Workers、Pages Functions
-- 数据：R2、D1、Durable Objects、KV、Queues、Workflows
+- 数据：R2、D1、Durable Objects、KV
+- 异步：Queues、Workflows
 - AI：Workers AI、Vectorize、Agents SDK
 
 这样看，很多产品突然就不散了。你不用先学完整个平台，只要先知道每一类在解决什么问题。
@@ -83,4 +94,6 @@ Workers AI 负责推理，Vectorize 负责向量检索，Agents SDK 则把有状
 
 也别每个产品都平均用力。Cloudflare 的产品很多，但读者真正需要的不是“全都知道”，而是“知道哪一个先碰，哪一个后碰，哪一个暂时别碰”。
 
-所以这章最重要的建议其实很朴素：先按问题学，不按名词学。先知道自己缺入口、计算、数据还是状态，再去看对应产品，会省很多时间。
+所以这章最重要的建议其实很朴素：先按问题学，不按名词学。先知道自己缺入口、计算、数据、异步还是状态，再去看对应产品，会省很多时间。
+
+> 核心建议：产品地图的作用不是让你背下来，而是让你在真实项目里先选对第一站。

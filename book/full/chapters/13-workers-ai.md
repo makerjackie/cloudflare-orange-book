@@ -2,12 +2,14 @@
 part: "Part 4: AI 与浏览器能力"
 partEn: AI and Browser Capabilities
 number: "13"
-title: Workers AI
-enTitle: Workers AI
-summary: Workers AI 适合把推理放到离业务最近的地方，尤其适合已经在 Cloudflare 上跑应用、又想省掉外部模型接入复杂度的场景。
+title: Workers AI，Cloudflare 的推理层
+enTitle: Workers AI, Cloudflare's Inference Layer
+summary: Workers AI 是 Cloudflare 的推理层，不是控制台。它适合把模型调用贴近业务请求，但不负责检索、治理或流程编排。
 sources:
   - label: Cloudflare Workers AI
     url: https://developers.cloudflare.com/workers-ai/
+  - label: Cloudflare Workers AI pricing
+    url: https://developers.cloudflare.com/workers-ai/platform/pricing/
   - label: Cloudflare Workers
     url: https://developers.cloudflare.com/workers/
   - label: AI Gateway
@@ -18,9 +20,18 @@ sources:
     url: https://developers.cloudflare.com/agents/
 ---
 
-很多人第一次想把 AI 接进产品里，脑子里想的不是“我要做一个大模型平台”，而是更具体的事，摘要、分类、抽取、翻译、图片识别、客服辅助。
+很多人第一次想把 AI 接进产品里，脑子里想的不是“我要做一个大模型平台”，而是更具体的事，摘要、分类、抽取、翻译、图片理解、客服辅助。
 
-Workers AI 就是冲着这种需求来的。它不是让你从零养一套模型基础设施，而是让你在 Cloudflare 的全球网络上直接调用推理能力，把 AI 放到离业务请求更近的地方。
+Workers AI 就是冲着这种需求来的。它不是让你从零养一套模型基础设施，而是让你在 Cloudflare 的网络上直接调用推理能力，把 AI 放到离业务请求更近的地方。
+
+它要解决的不是“我有没有一个 AI 平台”，而是“我能不能在同一条请求链路里，把推理先做掉，再把结果交回业务”。这也是为什么它更像推理层，不像控制层。
+
+| 维度 | Workers AI | 不是它的职责 |
+| --- | --- | --- |
+| 定位 | 托管推理层，负责模型调用 | 不是模型治理平台，也不是检索系统 |
+| 最适合 | 摘要、分类、抽取、理解、轻量生成 | 不适合拿来直接做知识库或工作流总控 |
+| 常见组合 | `Workers + Workers AI + Vectorize + AI Gateway` | 不是单独依赖一个模型名就能落地 |
+| 最容易误解 | 以为它等于“Cloudflare 的 AI 总入口” | 真正的控制层在 `AI Gateway`，检索层在 `Vectorize` |
 
 ### 13.1 它擅长的不是炫技，而是贴身
 
@@ -57,7 +68,20 @@ Workers AI 最适合的，是那些模型能力够用、但业务又很在乎链
 
 它的强项是平台感，不是“所有模型都最强”。这两者差别很大。
 
-### 13.4 和谁一起看最顺
+### 13.4 它和控制层、检索层怎么分
+
+很多人会把 AI 产品混成一团，其实最简单的拆法是四层。
+
+| 层 | Cloudflare 里的代表 | 负责什么 | 读者该记住什么 |
+| --- | --- | --- | --- |
+| 推理层 | Workers AI | 生成答案、摘要、分类、抽取 | 它负责“算” |
+| 控制层 | AI Gateway | 缓存、限流、日志、重试、回退 | 它负责“管” |
+| 检索层 | Vectorize | 找上下文、召回相关片段 | 它负责“找” |
+| 应用编排层 | Agents SDK / Workflows | 状态、工具调用、长流程 | 它负责“串” |
+
+Workers AI 只占第一层。它很重要，但它只是第一层。
+
+### 13.5 和谁一起看最顺
 
 Workers AI 最好和这几样一起看：
 
@@ -68,7 +92,7 @@ Workers AI 最好和这几样一起看：
 
 如果你把它们拆开理解，就会觉得只是几个产品名；如果你把它们连起来看，才会发现 Cloudflare 想做的是一条从请求入口到推理到记忆的完整链路。
 
-### 13.5 一个提醒
+### 13.6 一个提醒
 
 别把 Workers AI 理解成“Cloudflare 上的免费 AI”。
 
@@ -76,3 +100,4 @@ Workers AI 最好和这几样一起看：
 
 真正稳的方式，是先决定你需要的是哪类能力，再看 Workers AI 能不能满足；而不是先看到一个模型名字，就把整个产品路线贴上去。
 
+> 核心建议：Workers AI 适合做离业务最近的推理层，不适合被当成 AI 总控台。先想清楚你要的是“算”“管”“找”还是“串”，再决定要不要把它放进链路里。

@@ -1,7 +1,7 @@
 {
   "name": "cloudflare-book",
   "version": "1.0.0",
-  "description": "以 `openclaw-orange-book` 为参考，先搭一套可复用的 `mj-*` 成书技能，再逐步完成一本面向中文读者的 Cloudflare 橙皮书。",
+  "description": "以 openclaw-orange-book 为参考重写的 Cloudflare 橙皮书，包含 mj 橙皮书写作技能、HTML 排版和 PDF 输出链路。",
   "private": true,
   "type": "module",
   "scripts": {

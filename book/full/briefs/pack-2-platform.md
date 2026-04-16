@@ -11,14 +11,16 @@
 
 ## 风格要求
 
-- 重点讲“什么时候该用”
-- 不要把产品手册抄成中文
-- 解释组件关系时，优先说使用顺序
+- 每章至少 1 张主表
+- 重点讲“什么时候该用 / 什么时候别用”
+- 必须把产品关系写清楚，不要只写单产品介绍
+- Workers / Pages / R2 / D1 / Durable Objects / KV / Queues / Workflows 这组要前后能接起来
 
 ## 必用来源
 
 - `book/full/source-pack.md` 里 Part 2、Part 3 的官方链接
-- `mj-skills/mj-book-writer/SKILL.md`
+- `book/full/chapter-template.md`
+- `mj-skills/mj-orange-book-writer/SKILL.md`
 
 ## 输出位置
 

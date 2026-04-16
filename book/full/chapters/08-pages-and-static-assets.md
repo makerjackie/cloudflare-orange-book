@@ -2,44 +2,67 @@
 part: "Part 3: 开发者平台主线"
 partEn: "Developer Platform Core"
 number: "08"
-title: "Pages 和 Static Assets，站点到底该怎么发"
+title: "Pages 与 Static Assets，站点怎么发"
 enTitle: "Pages and Static Assets, How to Ship a Site"
-summary: "解释 Pages 和 Workers 的分工，以及 Static Assets 为什么更适合 worker-first 项目，避免把两条发布路径混成一条。"
+summary: "把 Pages、Workers 和 Static Assets 的分工讲清楚，避免把发布链路和运行时链路混成一条。"
 sources:
   - label: Cloudflare Pages
     url: https://developers.cloudflare.com/pages/
+  - label: Pages Functions
+    url: https://developers.cloudflare.com/pages/functions/
   - label: Workers Static Assets
     url: https://developers.cloudflare.com/workers/static-assets/
   - label: Cloudflare Workers
     url: https://developers.cloudflare.com/workers/
 ---
 
-做站点的人最常问的不是“能不能发”，而是“到底该怎么发”。在 Cloudflare 里，这个问题通常会分成两条路：一条是 Pages，偏前端和全栈站点交付；另一条是 Workers 加 Static Assets，偏请求逻辑先行的应用。
+站点最容易被低估的问题，不是“能不能上线”，而是“上线之后，代码和资源到底放哪”。在 Cloudflare 里，这个问题通常有两条路：Pages 偏站点交付，Workers 加 Static Assets 偏请求逻辑先行的应用。
 
-别把它们理解成重复产品。Pages 适合“我有一个网站或前端项目，要尽快把构建产物发到全球网络上”，而 Static Assets 更像是给 Workers 配的一组静态文件能力，让你在同一个 worker 项目里把页面、脚本、图片和请求逻辑放在一起。
+别把它们看成重复产品。Pages 解决的是 Git 驱动的发布和预览，Workers 解决的是请求时计算，Static Assets 解决的是把静态资源跟 worker 项目绑在一起。三者不是一条线上的同一个按钮，而是三种不同的落点。
 
-### 先从发布顺序想，而不是从名词想
+### 主表
 
-如果你现在的核心问题是“把一个前端站点稳定、快速地上线”，Pages 往往是最省心的入口。它天然围绕构建、预览和部署去设计，读者一旦把它当成“前端发布链路”，就很容易理解。
+| 维度 | 说明 |
+| --- | --- |
+| 定位 | Pages 是站点发布平台；Static Assets 是 Workers 的静态资源能力。 |
+| 最适合 | Pages 适合前端站、文档站、框架站和 Git 驱动交付；Static Assets 适合 worker-first 项目。 |
+| 不适合 | Pages 不适合继续承载越来越厚的请求时逻辑；Static Assets 不适合被当成文件存储系统。 |
+| 常见组合 | Pages + Functions、Workers + Static Assets、Workers + R2、Workers + D1。 |
+| 最容易误解 | 把 Pages 当成“只有静态托管”，或者把 Static Assets 当成另一个对象存储。 |
 
-如果你的核心问题是“站点背后还有很多请求时判断，前后端边界已经很薄”，那就应该更早看 Workers。这个时候 Static Assets 的价值就显出来了：你不必把前端和后端拆到两个完全不同的托管路径里，可以让同一个 Worker 直接同时负责逻辑和静态资源。
+### 先分清发布路径和运行时路径
 
-### Pages 和 Workers 的关系不是替代，而是分工
+如果你最关心的是构建、预览、回滚和把前端站点稳定发出去，Pages 往往更顺手。它围绕站点交付去设计，读者一旦把它看成“Git 驱动的发布链路”，就很容易理解它的价值。
 
-很多团队会把 Pages 当成“静态网站托管”，这太小了。它当然能托管静态站点，但它真正有用的地方，是把全栈应用的发布流程变得很直。你可以把前端、预览、函数能力、构建产物一起纳进同一条链路里。
+如果你的项目从一开始就是请求逻辑先行，比如 API 驱动的应用、前后端边界很薄的工具、或者需要边缘判断的产品，Workers 往往更自然。这个时候 Static Assets 的意义就很大：静态资源不用再跟逻辑拆成两套系统。
 
-Workers 则更像通用运行时。只要你的站点开始需要在请求时做事，比如改写内容、注入认证、拼接 API 结果、生成个性化页面，它就会比纯前端托管更贴近问题本身。
+### 什么时候该用，什么时候别用
 
-### Static Assets 适合什么
+| 该用 | 别用 |
+| --- | --- |
+| 你要发的是前端站、文档站、营销页、框架站。 | 你要的是一个厚请求层，还继续把所有逻辑往 Pages 里堆。 |
+| 你想要 Git 提交即部署、预览、回滚和清晰的站点发布流程。 | 你把 Static Assets 当长期文件仓库、业务附件仓库或对象存储。 |
+| 你的代码主要是站点交付，动态逻辑只是附带。 | 你的核心问题其实是“请求时到底怎么做事”。 |
 
-Static Assets 最适合那种“Worker 先出来，静态资源只是顺手要有”的项目。它不是一个更花哨的文件柜，而是一种更贴近应用结构的发布方式：代码处理请求，资源跟着代码走。
+### Pages、Workers、Static Assets 的关系
 
-所以如果你在做一个产品页、文档站、工具站，Pages 可能更自然；如果你在做一个 API 驱动的应用、一个带少量前端壳子的工具，Workers 加 Static Assets 往往更顺。
+| 产品 | 负责什么 | 该怎么理解 |
+| --- | --- | --- |
+| Pages | 站点发布和全栈站点交付。 | 更像发布平台，不是独立于 Workers 的另一套宇宙。 |
+| Pages Functions | 站点里的动态逻辑。 | 本质上还是 Workers 体系里的请求时代码。 |
+| Workers | 通用请求运行时。 | 适合把站点逻辑、鉴权、数据拼装放在一起。 |
+| Static Assets | Worker 项目里的静态资源。 | 适合把页面、图片、脚本跟代码绑在同一个应用里。 |
 
-### 别这样用
+### 常见误解
 
-别把 Pages 当成所有 Web 项目的默认答案。只要你的请求时逻辑开始变厚，继续把所有事情往 Pages 里塞，最后往往会把边界弄得很难看。
+- 误解一：Pages 只是静态网站托管。实际上它能覆盖更完整的站点交付流程。
+- 误解二：Workers + Static Assets 是 Pages 的重复版。其实它更偏请求逻辑优先的应用形态。
+- 误解三：Static Assets 可以替代文件存储。它只管应用资源，不管长期业务文件。
 
-Static Assets 也不是“另一个对象存储”。它负责的是部署产物和站点资源，不负责给你做长期文件管理、业务数据保存或者复杂访问控制。真正需要文件存储时，还是该去看 R2；真正需要业务状态时，还是该看 D1 或 Durable Objects。
+### 边界在哪里
 
-把这条线分开，后面整本书都会轻很多：Pages 解决“站点怎么发”，Workers 解决“请求时怎么做事”，Static Assets 解决“站点资源怎么跟应用绑在一起”。
+- Pages 解决“站点怎么发”。
+- Workers 解决“请求时怎么做事”。
+- Static Assets 解决“资源怎么跟代码一起发”。
+
+> 核心建议：先判断你要的是站点发布，还是请求编排。前者优先看 Pages，后者优先看 Workers，资源跟应用绑定时再看 Static Assets。

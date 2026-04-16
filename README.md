@@ -2,9 +2,9 @@
 
 ![Cloudflare Orange Book Cover](assets/cloudflare-orange-book-cover.png)
 
-一本面向中文读者的 Cloudflare 橙皮书。目标不是把官方文档翻译一遍，而是用更接地气的方式解释 Cloudflare 的产品组合、适用场景、架构取舍，以及中国开发者真正会遇到的问题。
+一本面向中文读者的 Cloudflare 橙皮书。目标不是把官方文档翻译一遍，而是像 `openclaw-orange-book` 那样，把复杂产品整理成一份可扫读、可判断、可下载传播的技术手册。
 
-当前首版产物为一份 61 页的 A4 PDF，风格参考 `openclaw-orange-book`，内容基于 Cloudflare 官方资料和必要的社区补充整理而成。
+当前主产物是 `v1.0 beta` 的 81 页 A4 PDF，内容按「认识平台 -> 网络与安全 -> 开发主线 -> AI 与浏览器 -> 架构与运维 -> 中国章节 -> 速查附录」组织，事实优先来自 Cloudflare 官方文档和官方产品页。
 
 ## 下载
 
@@ -23,7 +23,7 @@
 
 - `book/full/chapters/`：整本书的章节 Markdown。
 - `book/full/output/`：生成后的完整 HTML 和 PDF。
-- `mj-skills/`：调研、章节规划、写作去 AI 味、HTML 排版和 PDF 生成相关的 `mj-*` skills。
+- `mj-skills/`：调研、章节规划、橙皮书写作、HTML 排版和 PDF 生成相关的 `mj-*` skills。
 - `research/`：官方资料优先的 research notes 和 source map。
 
 ## 生成方式
@@ -46,5 +46,5 @@ npm run build:full
 
 1. 先做官方资料优先的调研，把事实锚点固定下来。
 2. 再拆目录、章节 brief 和 source pack，避免写作时一路飘。
-3. 用 `mj-book-writer` 和相关技能把内容改成“讲人话”的技术写作，而不是文档腔。
-4. 最后走一遍 HTML 排版和 Playwright PDF 输出，确保成品能直接阅读和分发。
+3. 用 `mj-orange-book-writer` 把章节收成「判断 + 主表 + 边界 + 核心建议」的橙皮书写法。
+4. 最后走一遍 HTML 排版和 Playwright PDF 输出，确保目录、正文页和表格都像一本书，而不是网页截图。

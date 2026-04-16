@@ -5,15 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Cloudflare 橙皮书</title>
     <style>:root {
-  --paper: #fbf7f2;
-  --paper-2: #fffdfa;
-  --ink: #191919;
-  --muted: #76706b;
-  --line: #e6ddd2;
-  --orange: #d95817;
-  --orange-soft: #efb28b;
-  --accent-bg: #fff1e7;
-  --table-head: #f6eee7;
+  --paper: #f8f4ee;
+  --paper-2: #fcfaf7;
+  --ink: #1f1c19;
+  --muted: #746b63;
+  --line: #dfd4c8;
+  --orange: #cc4b0d;
+  --orange-soft: #f2b38c;
+  --accent-bg: #fff1e6;
+  --table-head: #f7ede4;
   --shadow: rgba(25, 25, 25, 0.06);
 }
 
@@ -31,7 +31,8 @@ body {
   color: var(--ink);
   background: var(--paper);
   font-family: "PingFang SC", "SF Pro Text", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
-  line-height: 1.75;
+  line-height: 1.72;
+  -webkit-font-smoothing: antialiased;
 }
 
 a {
@@ -47,10 +48,9 @@ a {
 
 .cover {
   height: 262mm;
-  padding: 18mm 16mm 18mm;
+  padding: 22mm 16mm 18mm;
   background:
-    radial-gradient(circle at top left, rgba(239, 178, 139, 0.28), transparent 28%),
-    linear-gradient(180deg, #fffaf5 0%, #fbf7f2 100%);
+    linear-gradient(180deg, #fbf6ef 0%, #f8f4ee 100%);
   position: relative;
   overflow: hidden;
   break-after: page;
@@ -81,21 +81,21 @@ a {
 .cover-ribbon {
   display: inline-block;
   min-width: 100%;
-  padding: 4px 10px;
+  padding: 5px 14px;
   border-radius: 3px;
   background: var(--orange);
   color: #fff;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
 
 .cover-title {
-  margin: 18px 0 0;
-  font-size: 33px;
+  margin: 26px 0 0;
+  font-size: 42px;
   line-height: 1.02;
-  font-weight: 760;
+  font-weight: 780;
   letter-spacing: -0.03em;
 }
 
@@ -104,15 +104,15 @@ a {
 }
 
 .cover-deck {
-  margin: 18px 0 10px;
-  max-width: 82%;
-  font-size: 16px;
+  margin: 26px 0 12px;
+  max-width: 86%;
+  font-size: 17px;
   color: var(--muted);
 }
 
 .cover-deck-en {
   margin: 0 0 26px;
-  font-size: 15px;
+  font-size: 14px;
   color: #9c948d;
   font-style: italic;
 }
@@ -129,9 +129,9 @@ a {
 
 .meta-row {
   display: grid;
-  grid-template-columns: 80px 1fr;
-  gap: 10px;
-  font-size: 12px;
+  grid-template-columns: 92px 1fr;
+  gap: 14px;
+  font-size: 12.5px;
 }
 
 .meta-row dt {
@@ -144,12 +144,12 @@ a {
 }
 
 .author-block {
-  margin-top: 18px;
+  margin-top: 22px;
 }
 
 .author-name {
-  font-size: 20px;
-  font-weight: 700;
+  font-size: 24px;
+  font-weight: 760;
 }
 
 .author-links {
@@ -163,8 +163,8 @@ a {
 }
 
 .cover-note {
-  margin-top: 16px;
-  padding: 10px 12px;
+  margin-top: 20px;
+  padding: 12px 14px;
   border-radius: 6px;
   background: var(--accent-bg);
   color: #8c4b1f;
@@ -172,50 +172,50 @@ a {
 }
 
 .cover-footnote {
-  margin-top: 12px;
+  margin-top: 18px;
   font-size: 11px;
   color: #918780;
 }
 
 .toc {
-  height: 262mm;
-  padding: 18mm 16mm 16mm;
+  padding: 20mm 16mm 16mm;
   background: var(--paper-2);
-  overflow: hidden;
   break-after: page;
 }
 
 .toc h2 {
   margin: 0;
-  font-size: 26px;
+  font-size: 34px;
   letter-spacing: -0.03em;
 }
 
 .toc .toc-subtitle {
-  margin: 8px 0 24px;
+  margin: 10px 0 26px;
   color: #96908a;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .toc-part {
-  margin: 18px 0 0;
+  margin: 24px 0 0;
+  break-inside: avoid;
 }
 
 .toc-part-title {
-  padding-bottom: 8px;
+  padding-bottom: 10px;
   border-bottom: 1px solid var(--line);
   color: var(--orange);
-  font-weight: 700;
-  font-size: 14px;
+  font-weight: 760;
+  font-size: 15px;
 }
 
 .toc-item {
   display: grid;
   grid-template-columns: 26px minmax(0, 1fr);
-  gap: 10px;
+  gap: 12px;
   align-items: baseline;
-  padding: 9px 0;
-  border-bottom: 1px solid #efe7de;
+  padding: 11px 0;
+  border-bottom: 1px dotted #ddd0c3;
+  break-inside: avoid;
 }
 
 .toc-item-number {
@@ -225,49 +225,49 @@ a {
 
 .toc-item-title {
   display: flex;
-  gap: 10px;
+  gap: 14px;
   flex-wrap: wrap;
   font-size: 15px;
 }
 
 .toc-item-title .en {
   color: #aaa39c;
-  font-size: 13px;
+  font-size: 14px;
 }
 
 .chapter {
-  padding: 18mm 16mm 18mm;
+  padding: 20mm 16mm 18mm;
   background: #fff;
   break-before: page;
 }
 
 .part-badge {
   display: inline-block;
-  margin-bottom: 10px;
-  padding: 4px 10px;
+  margin-bottom: 14px;
+  padding: 6px 14px;
   border-radius: 999px;
   background: var(--accent-bg);
   color: #8c4b1f;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
 }
 
 .chapter-head {
-  margin-bottom: 18px;
-  padding-bottom: 14px;
+  margin-bottom: 20px;
+  padding-bottom: 18px;
   border-bottom: 1px solid var(--line);
 }
 
 .chapter-number {
   display: inline-block;
-  margin-right: 10px;
+  margin-right: 12px;
   color: var(--orange);
   font-weight: 800;
 }
 
 .chapter-head h2 {
   margin: 0;
-  font-size: 28px;
+  font-size: 31px;
   line-height: 1.15;
   letter-spacing: -0.03em;
 }
@@ -275,34 +275,64 @@ a {
 .chapter-en {
   margin: 8px 0 0;
   color: #a69d95;
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .chapter-summary {
-  margin-top: 10px;
-  max-width: 90%;
+  margin-top: 14px;
+  max-width: 88%;
   color: #5f5954;
-  font-size: 15px;
+  font-size: 17px;
+  line-height: 1.6;
 }
 
 .chapter-body p {
-  margin: 0 0 14px;
-  font-size: 15px;
+  margin: 0 0 16px;
+  font-size: 15.5px;
 }
 
 .chapter-body h3 {
-  margin: 26px 0 12px;
-  font-size: 19px;
+  margin: 30px 0 12px;
+  font-size: 22px;
   line-height: 1.25;
   break-after: avoid;
 }
 
+.chapter-body h4 {
+  margin: 18px 0 10px;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
 .chapter-body blockquote {
-  margin: 18px 0;
-  padding: 10px 14px;
-  border-left: 4px solid var(--orange-soft);
-  background: #fff9f3;
+  margin: 20px 0;
+  padding: 12px 16px;
+  border-left: 4px solid var(--orange);
+  background: #fff8f1;
   color: #5c554f;
+  break-inside: avoid;
+}
+
+.chapter-body blockquote p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-body .callout {
+  border-radius: 8px;
+  border-left-width: 0;
+  border-top: 3px solid var(--orange);
+}
+
+.chapter-body .callout-core {
+  background: #fff4ea;
+}
+
+.chapter-body .callout-note {
+  background: #fff8f1;
+}
+
+.chapter-body .callout-warning {
+  background: #fff3ef;
 }
 
 .chapter-body ul,
@@ -318,8 +348,9 @@ a {
 .chapter-body table {
   width: 100%;
   border-collapse: collapse;
-  margin: 18px 0;
+  margin: 20px 0;
   font-size: 13px;
+  break-inside: avoid;
 }
 
 .chapter-body thead {
@@ -328,9 +359,18 @@ a {
 
 .chapter-body th,
 .chapter-body td {
-  padding: 10px 10px;
-  border: 1px solid #eadfd5;
+  padding: 10px 11px;
+  border: 1px solid #e7d9cc;
   vertical-align: top;
+}
+
+.chapter-body th {
+  font-weight: 760;
+  text-align: left;
+}
+
+.chapter-body tr:nth-child(even) td {
+  background: #fffdfa;
 }
 
 .chapter-body code {
@@ -353,15 +393,26 @@ a {
   background: transparent;
 }
 
+.chapter-body hr {
+  margin: 26px 0;
+  border: 0;
+  border-top: 1px dashed #dbcabc;
+}
+
+.chapter-body strong {
+  color: #27231f;
+}
+
 .source-box {
-  margin-top: 22px;
-  padding-top: 12px;
+  margin-top: 26px;
+  padding-top: 14px;
   border-top: 1px dashed #dfd1c4;
+  break-inside: avoid;
 }
 
 .source-box h4 {
   margin: 0 0 8px;
-  font-size: 13px;
+  font-size: 14px;
   color: #765742;
 }
 
@@ -372,25 +423,26 @@ a {
 }
 
 .source-box li {
-  margin-bottom: 4px;
+  margin-bottom: 5px;
 }
 
 .end-note {
-  height: 262mm;
-  padding: 18mm 16mm;
+  min-height: 262mm;
+  padding: 20mm 16mm;
   background: var(--paper-2);
-  overflow: hidden;
   break-before: page;
 }
 
 .end-note h2 {
   margin: 0 0 10px;
-  font-size: 24px;
+  font-size: 30px;
 }
 
 .end-note p {
+  max-width: 85%;
   color: #615b56;
-  font-size: 14px;
+  font-size: 15px;
+  line-height: 1.7;
 }
 
 @media print {
@@ -407,7 +459,7 @@ a {
           <span class="bar-main"></span>
           <span class="bar-sub"></span>
         </div>
-        <div class="cover-ribbon">CLOUDFLARE ORANGE BOOK · FULL DRAFT</div>
+        <div class="cover-ribbon">CLOUDFLARE ORANGE BOOK · ORANGE PAPER</div>
         <h1 class="cover-title">
           <span>Cloudflare</span>
           <span class="zh">橙皮书</span>
@@ -422,7 +474,7 @@ a {
           </div>
           <div class="meta-row">
             <dt>文档版本</dt>
-            <dd>v0.2 full-draft</dd>
+            <dd>v1.0 beta</dd>
           </div>
           <div class="meta-row">
             <dt>适用范围</dt>
@@ -441,8 +493,8 @@ a {
           <div class="author-name">Maker Jackie</div>
           <div class="author-links"><a href="https://github.com/alchaincyf/openclaw-orange-book">参考：OpenClaw 橙皮书</a> <span>·</span> <a href="https://developers.cloudflare.com/">Cloudflare Docs</a></div>
         </div>
-        <div class="cover-note">这是一版持续扩写中的完整草稿，目标是先把整本书的事实、结构和风格统一起来。</div>
-        <p class="cover-footnote">具体限制、价格、区域可用性与功能边界，以 Cloudflare 官方最新文档为准；社区经验仅用于解释现实世界的用法差异，不代表官方承诺。</p>
+        <div class="cover-note">这本书优先解决选型、边界和产品关系问题，而不是把官方文档翻译成中文。</div>
+        <p class="cover-footnote">价格、限额、区域可用性与功能边界请始终以 Cloudflare 官方最新文档为准；社区经验只用于解释现实世界的用法差异，不代表官方承诺。</p>
       </section>
 
       <section class="toc">
@@ -471,7 +523,7 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">03</div>
                   <div class="toc-item-title">
-                    <span class="zh">Cloudflare 的产品地图，先学什么后学什么</span>
+                    <span class="zh">Cloudflare 的产品地图、产品关系和学习顺序</span>
                     <span class="en">The Developer Product Map</span>
                   </div>
                 </div>
@@ -513,15 +565,15 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">07</div>
                   <div class="toc-item-title">
-                    <span class="zh">Workers，Cloudflare 的主舞台</span>
-                    <span class="en">Workers, Cloudflare's Main Stage</span>
+                    <span class="zh">Workers，Cloudflare 的主运行时</span>
+                    <span class="en">Workers, Cloudflare's Main Runtime</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">08</div>
                   <div class="toc-item-title">
-                    <span class="zh">Pages 和 Static Assets，站点到底该怎么发</span>
+                    <span class="zh">Pages 与 Static Assets，站点怎么发</span>
                     <span class="en">Pages and Static Assets, How to Ship a Site</span>
                   </div>
                 </div>
@@ -529,7 +581,7 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">09</div>
                   <div class="toc-item-title">
-                    <span class="zh">R2，把文件放到哪里最顺手</span>
+                    <span class="zh">R2，文件放哪里最顺手</span>
                     <span class="en">R2, the Most Convenient Place for Files</span>
                   </div>
                 </div>
@@ -537,7 +589,7 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">10</div>
                   <div class="toc-item-title">
-                    <span class="zh">D1，什么时候适合用这类轻量数据库</span>
+                    <span class="zh">D1，什么时候该用轻量数据库</span>
                     <span class="en">D1, When a Lightweight Database Fits</span>
                   </div>
                 </div>
@@ -545,16 +597,16 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">11</div>
                   <div class="toc-item-title">
-                    <span class="zh">Durable Objects，Cloudflare 最难但也最值钱的能力</span>
-                    <span class="en">Durable Objects, Cloudflare's Hardest and Most Valuable Primitive</span>
+                    <span class="zh">Durable Objects，什么时候该把状态收拢起来</span>
+                    <span class="en">Durable Objects, When to Gather State</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">12</div>
                   <div class="toc-item-title">
-                    <span class="zh">KV、Queues、Workflows</span>
-                    <span class="en">KV, Queues, and Workflows</span>
+                    <span class="zh">KV、Queues、Workflows，三种完全不同的后端活</span>
+                    <span class="en">KV, Queues, and Workflows, Three Very Different Backend Jobs</span>
                   </div>
                 </div>
               
@@ -566,24 +618,24 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">13</div>
                   <div class="toc-item-title">
-                    <span class="zh">Workers AI</span>
-                    <span class="en">Workers AI</span>
+                    <span class="zh">Workers AI，Cloudflare 的推理层</span>
+                    <span class="en">Workers AI, Cloudflare's Inference Layer</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">14</div>
                   <div class="toc-item-title">
-                    <span class="zh">Vectorize 和 AI Gateway</span>
-                    <span class="en">Vectorize and AI Gateway</span>
+                    <span class="zh">Vectorize 和 AI Gateway，检索层与控制层</span>
+                    <span class="en">Vectorize and AI Gateway, Retrieval and Control Layers</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">15</div>
                   <div class="toc-item-title">
-                    <span class="zh">Agents SDK</span>
-                    <span class="en">Agents SDK</span>
+                    <span class="zh">Agents SDK，把 Agent 状态和工具接起来</span>
+                    <span class="en">Agents SDK, Where Agent State and Tools Meet</span>
                   </div>
                 </div>
               
@@ -611,15 +663,15 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">18</div>
                   <div class="toc-item-title">
-                    <span class="zh">成本、限额、冷启动焦虑和什么时候会撞墙</span>
-                    <span class="en">Costs, Limits, Cold Start Anxiety, and When You Hit the Wall</span>
+                    <span class="zh">成本、限额和什么时候别硬上</span>
+                    <span class="en">Costs, Limits, and When Not to Force It</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">19</div>
                   <div class="toc-item-title">
-                    <span class="zh">观测、日志、权限与团队协作</span>
+                    <span class="zh">观测、日志、权限和团队协作</span>
                     <span class="en">Observability, Logs, Permissions, and Team Collaboration</span>
                   </div>
                 </div>
@@ -640,7 +692,7 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">21</div>
                   <div class="toc-item-title">
-                    <span class="zh">China Network，官方路径解决的是什么</span>
+                    <span class="zh">China Network 到底解决什么</span>
                     <span class="en">What the Official China Network Path Actually Solves</span>
                   </div>
                 </div>
@@ -661,16 +713,16 @@ a {
                 <div class="toc-item">
                   <div class="toc-item-number">A</div>
                   <div class="toc-item-title">
-                    <span class="zh">学习路径与产品对照表</span>
-                    <span class="en">Learning Path and Product Map</span>
+                    <span class="zh">速查表</span>
+                    <span class="en">Quick Reference</span>
                   </div>
                 </div>
               
                 <div class="toc-item">
                   <div class="toc-item-number">B</div>
                   <div class="toc-item-title">
-                    <span class="zh">官方文档、索引页和持续跟进链接</span>
-                    <span class="en">Official Docs, Index Pages, and Follow-up Links</span>
+                    <span class="zh">官方链接索引</span>
+                    <span class="en">Official Link Index</span>
                   </div>
                 </div>
               
@@ -684,30 +736,91 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">01</span>Cloudflare 到底是什么</h2>
         <p class="chapter-en">What Cloudflare Actually Is</p>
-        <p class="chapter-summary">很多人把它当 CDN。真正常用之后才会发现，它更像把入口、安全、计算和数据收在一起的一层操作面。</p>
+        <p class="chapter-summary">Cloudflare 不是单一产品，而是一层把入口、安全、计算和数据连起来的控制面。</p>
       </header>
       <div class="chapter-body">
-        <p>很多人第一次碰到 Cloudflare，是在改域名 NS 的那一刻。点亮橙色小云，页面先稳一点，恶意扫描少一点，缓存也开始像样一点。真正让人留下来的，通常不是这个动作本身，而是它后面连着一整套更短的路径。</p>
-<p>Cloudflare 最容易被误读成“CDN 公司”。这个说法不算错，但已经太窄了。更准确的说法是，它把网站入口、安全、边缘计算和一部分数据能力放进了同一个控制面里。你不一定每层都用，但一旦用起来，很多原本分散的事情会被串成一条线。</p>
-<h3 id="01-先从入口看它">先从入口看它</h3><p>Cloudflare 不是先从“我要给你一台服务器”开始，而是先从“你的流量怎么进来”开始。域名、证书、缓存、WAF、Worker、对象存储、数据库，很多东西都围着入口转。</p>
-<p>这件事的好处很现实。你不用先把系统拆成好几家服务，再自己缝一个入口层出来。很多人原本只想把站点接上公网，后来发现同一个地方还能顺手做缓存、改请求、挡异常流量，甚至直接跑业务逻辑。</p>
-<h3 id="01-真正稀缺的是上下文没有断">真正稀缺的是上下文没有断</h3><p>Cloudflare 的价值，不在于“产品很多”，而在于这些产品之间的上下文很少断掉。你在看域名时，也能看到安全；你在调缓存时，也能看到边缘逻辑；你在写 Worker 时，也能直接接上存储和数据库。</p>
-<p>这和传统拼装方案不太一样。传统方案里，DNS、CDN、WAF、函数、存储、数据库往往分散在不同地方，每一层都要单独理解、单独配置、单独排错。Cloudflare 当然也有复杂度，但复杂度集中在一处，比散在五六家服务里好管得多。</p>
-<h3 id="01-它更像什么">它更像什么</h3><p>如果非要找一个比喻，Cloudflare 更像“网络与应用之间的操作台”。它不是你的业务本身，但很多业务离不开它。内容站、文档站、轻 SaaS、API 门面、活动页、个人项目，都会自然走到它这里。</p>
-<p>它特别适合两类东西：一类是离用户很近的流量入口，另一类是可以在边缘顺手处理掉的小逻辑。只要你的问题还在“怎么更稳地接住请求、怎么更快地把内容送出去、怎么少写一点中间层胶水”，Cloudflare 就很顺手。</p>
-<h3 id="01-适合谁">适合谁</h3><p>如果你正在做内容站、产品官网、登录页、API 门面、文档系统，或者一个还没长得很重的小 SaaS，这一层通常都值得先放进来。</p>
-<p>它不是让你一下子重建整个平台，而是先把最靠近用户的那一段接顺。</p>
-<h3 id="01-常见误解">常见误解</h3><p>别把 Cloudflare 想成“把所有后端都搬进来”的平台。它确实越来越像开发平台，但它的强项仍然在入口、分发、安全和靠近流量的执行层，不是在取代一切重型后端。</p>
-<p>也别把它想成“只要挂上去就会自动变快”。它能帮你把路径变短，把边缘资源用起来，但缓存策略、响应头、回源行为、应用结构这些东西，还是要你自己想清楚。</p>
+        <p>判断先放在前面：Cloudflare 不是“一个 CDN”，而是一层把流量入口、执行逻辑和基础数据能力收在一起的工作台。它最值钱的地方，不是某个单点功能，而是你把站点接进来以后，后面的很多动作都还能留在同一条链路里。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>判断</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>入口和边缘控制面</td>
+<td>它先管流量怎么进来，再管请求怎么处理，最后才是数据往哪里落。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>Web 应用、内容站、API 门面、小型产品</td>
+<td>这些场景最吃“入口统一”和“上线路径短”。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>重事务主库、超复杂内网、强本地化合规主干</td>
+<td>这些问题更像传统后端或专用基础设施的问题。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers、Pages、R2、D1、WAF</td>
+<td>入口、执行、静态发布和基础数据能力会自然串起来。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把它看成“更快的 CDN”</td>
+<td>Cloudflare 当然能加速，但它不是只负责缓存。</td>
+</tr>
+</tbody></table>
+<h3 id="01-它先解决什么">它先解决什么</h3><p>Cloudflare 先解决的不是“我给你算力”，而是“你的请求怎么安全、稳定、可控地进来”。这件事一旦站稳，后面的很多能力才有地方挂上去。</p>
+<table>
+<thead>
+<tr>
+<th>你想做的事</th>
+<th>Cloudflare 在前面做什么</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>把域名接进来</td>
+<td>接管 DNS、证书和入口流量</td>
+<td>站点先能稳稳上线。</td>
+</tr>
+<tr>
+<td>让请求更轻</td>
+<td>把可缓存内容放到边缘</td>
+<td>源站压力下降，首屏路径更短。</td>
+</tr>
+<tr>
+<td>挡掉异常流量</td>
+<td>让 WAF、限流和 Bot 规则先看请求</td>
+<td>源站少接很多无意义流量。</td>
+</tr>
+<tr>
+<td>顺手跑逻辑</td>
+<td>在边缘执行 Workers 或 Pages Functions</td>
+<td>不用把所有中间层都搬回源站。</td>
+</tr>
+</tbody></table>
+<h3 id="01-真正稀缺的是上下文没有断">真正稀缺的是上下文没有断</h3><p>Cloudflare 的价值，不在于“产品很多”，而在于入口、计算、安全和数据之间的上下文没有断。你改一个域名接入时，看到的是同一套网络；你写一个 Worker 时，接到的也是同一套绑定和存储。</p>
+<p>这和把 DNS、CDN、WAF、函数、存储、数据库分散在好几家服务里的做法不一样。Cloudflare 也有复杂度，但它把复杂度压在同一个控制面里，排查和扩展时会省很多翻译成本。</p>
+<h3 id="01-适合谁">适合谁</h3><p>如果你的项目是内容站、文档站、产品官网、API 门面、活动页、个人项目，或者一个还不算很重的小 SaaS，这一层通常都值得先放进来。</p>
+<p>它特别适合两类事情：一类是离用户很近的流量入口，另一类是能在边缘顺手处理掉的小逻辑。只要你的问题还在“怎么更稳地接住请求、怎么更快地把内容送出去、怎么少写一点中间层胶水”，Cloudflare 就很顺手。</p>
+<h3 id="01-常见误解">常见误解</h3><p>别把 Cloudflare 想成“把所有后端都搬进来”的平台。它的强项仍然在入口、分发、安全和靠近流量的执行层，不是在取代一切重型后端。</p>
+<p>也别把它想成“只要挂上去就会自动变快”。它能帮你把路径变短，把边缘资源用起来，但缓存策略、响应头、回源行为和应用结构这些东西，还是要自己想清楚。</p>
 <h3 id="01-边界在哪里">边界在哪里</h3><p>如果你的核心问题是重事务数据库、特别复杂的内网拓扑、超长后台任务，或者必须严格落在某个本地合规环境里，Cloudflare 就不一定是最顺手的主场。</p>
-<p>所以这章最重要的判断其实很简单：Cloudflare 不是一朵“万能云”，它是把很多 Web 入口相关的麻烦收拢起来的那一层。对很多开发者来说，真正值钱的不是它有多神，而是它让你少在不同系统之间来回切换。</p>
+<p>所以这章最重要的判断很简单：Cloudflare 不是一朵“万能云”，它是把 Web 入口相关的麻烦收拢起来的那一层。对很多开发者来说，真正值钱的不是它有多神，而是它让你少在不同系统之间来回切换。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先把 Cloudflare 当成入口层和边缘控制面来理解，再去看它的计算和数据产品。这样后面的产品关系会顺很多。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://www.cloudflare.com/network/">Cloudflare Network</a></li>
+          <li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://developers.cloudflare.com/workers/platform/storage-options/">Cloudflare Workers storage options</a></li><li><a href="https://www.cloudflare.com/network/">Cloudflare Network</a></li>
         </ul>
       </aside>
     
@@ -719,32 +832,85 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">02</span>为什么很多开发者会一直留在 Cloudflare</h2>
         <p class="chapter-en">Why Developers Keep Staying</p>
-        <p class="chapter-summary">它留住开发者的原因，不是某个单点功能最强，而是从想法到上线、再到扩展的路径很短。</p>
+        <p class="chapter-summary">Cloudflare 留住开发者，不是因为单点功能最强，而是因为上线、补能力和扩规模都在同一条链路里。</p>
       </header>
       <div class="chapter-body">
-        <p>很多独立开发者第一次认真留在 Cloudflare，通常不是因为“它比谁都强”，而是因为它把一串本来会打断节奏的事情压短了。</p>
-<p>你先把站发出去。静态内容可以先放 Pages。后来要一个 API，就接 Workers。再后来要传文件，就接 R2。再往后想存一点结构化数据，D1 也能顶上。整条链路不是每一步都完美，但它很少逼你在中途换一整套思路。</p>
-<h3 id="02-它让原型不容易死在上线前">它让原型不容易死在上线前</h3><p>很多平台的问题，不是不能做，而是做着做着就把人劝退了。Cloudflare 的好处，是它对“先跑起来”这件事很友好。Pages 能直接接 Git，Workers 本身也很适合快速发一个可用版本。</p>
+        <p>判断先放前面：开发者会留在 Cloudflare，通常不是因为它在某一个点上碾压所有对手，而是因为从想法到上线、再到补能力的路径很短。</p>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>Cloudflare 帮你省掉什么</th>
+<th>什么时候最明显</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>先把站发出去</td>
+<td>不用先组一套复杂基础设施</td>
+<td>内容站、官网、活动页最明显。</td>
+</tr>
+<tr>
+<td>再补 API</td>
+<td>不用单独再找一层函数平台</td>
+<td>需要一点动态逻辑时最明显。</td>
+</tr>
+<tr>
+<td>再接文件</td>
+<td>不用把对象存储单独拆成新体系</td>
+<td>上传、下载、静态资源、导出包最明显。</td>
+</tr>
+<tr>
+<td>再放结构化数据</td>
+<td>不用一开始就上重型主库</td>
+<td>早期产品、轻量业务表最明显。</td>
+</tr>
+</tbody></table>
+<h3 id="02-它让原型不容易死在上线前">它让原型不容易死在上线前</h3><p>很多平台的问题，不是不能做，而是做着做着就把人劝退了。Cloudflare 的好处，是它对“先跑起来”这件事很友好。Pages 能直接接 Git，Workers 也很适合快速发一个可用版本。</p>
 <p>这对小团队和个人项目特别重要。你最缺的往往不是组件数量，而是连续性。你不想刚写完页面，就被证书、缓存、函数入口、权限、回源地址、对象存储这些东西打断好几次。</p>
-<h3 id="02-它把上线和稳住放在一起">它把上线和稳住放在一起</h3><p>很多轻量平台只解决“发上去”。Cloudflare 更讨巧的地方在于，它把上线之后那点常见麻烦也顺手包住了：SSL、缓存、WAF、限流、基础 Bot 识别，这些东西不会总是一次到位，但它们至少不是完全分散的。</p>
+<h3 id="02-它把上线和稳住放在一起">它把上线和稳住放在一起</h3><p>很多轻量平台只解决“发上去”。Cloudflare 更讨巧的地方在于，它把上线之后那点常见麻烦也顺手包住了：SSL、缓存、WAF、限流、基础 Bot 识别，这些东西不会总是一键到位，但它们至少不是完全分散的。</p>
 <p>对很多开发者来说，这就是留下来的原因。不是因为某个功能惊艳到不可替代，而是因为你一旦开始在这里搭东西，后面要补的能力也大多还在同一个地方。</p>
 <h3 id="02-它省下来的其实是注意力">它省下来的其实是注意力</h3><p>“不用管服务器”这种说法太老了，也不够准确。更真实的好处是，你少花了很多注意力在基础设施翻译上。</p>
 <p>你不用先想清楚哪台机器在哪个区，入口层、缓存层、函数层、存储层怎么拼，海外和国内流量要不要分两套看。很多时候，你先把业务逻辑写对，再把边界往外补。</p>
 <p>这对内容产品、轻 SaaS、内部工具、文档站和一些 AI 小应用尤其明显。它们大多不需要一开始就建一套很重的平台工程。</p>
-<h3 id="02-适合哪些项目">适合哪些项目</h3><p>如果你的目标是先上线一个能用的东西，再随着用户增长慢慢补能力，Cloudflare 很容易变成默认选项。</p>
+<h3 id="02-适合谁">适合谁</h3><table>
+<thead>
+<tr>
+<th>项目类型</th>
+<th>为什么适合</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>内容站 / 文档站</td>
+<td>先发内容，再慢慢补缓存、访问控制和分析。</td>
+</tr>
+<tr>
+<td>轻 SaaS / 内部工具</td>
+<td>先做闭环，再逐步加 API、存储和后台任务。</td>
+</tr>
+<tr>
+<td>活动页 / 落地页</td>
+<td>上线快，改动也快，不用先搭完整后端。</td>
+</tr>
+<tr>
+<td>AI 小应用</td>
+<td>请求入口、边缘逻辑和基础存储能放在同一条链路。</td>
+</tr>
+</tbody></table>
 <p>它特别适合那些“先做出一个完整闭环，再考虑复杂架构”的项目，而不是一开始就要把基础设施设计成论文的项目。</p>
 <h3 id="02-常见误解">常见误解</h3><p>别把 Cloudflare 留人的原因理解成“它最便宜”或者“它天然最快”。价格和速度当然会影响选择，但更本质的原因是，它把很多开发动作串成了连续动作。</p>
 <p>你会发现自己不是在“用几个独立服务”，而是在“在同一个地方慢慢把系统长出来”。这就是它黏人的地方。</p>
-<h3 id="02-什么时候别硬上">什么时候别硬上</h3><p>如果你的项目已经明显进入重数据库、重事务、超长任务、复杂内网或者强本地化合规这几类区域，就别把 Cloudflare 想成万能解法了。</p>
+<h3 id="02-边界在哪里">边界在哪里</h3><p>如果你的项目已经明显进入重数据库、重事务、超长任务、复杂内网或者强本地化合规这几类区域，就别把 Cloudflare 想成万能解法了。</p>
 <p>这类场景里，Cloudflare 也许还能放在前面做入口，但它不一定适合作为全部主干。真正好的架构，不是一直往 Cloudflare 上加，而是知道什么时候该停一下，换别的底座更省力。</p>
 <p>所以这章的结论很简单：开发者会一直留在 Cloudflare，不是因为它无所不能，而是因为它把“做出来”和“别太脆”放在了同一条路上。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>把 Cloudflare 当成“连续性工具”看，会比把它当成“功能列表”看更接近真实使用方式。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li><li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li>
+          <li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li><li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li><li><a href="https://developers.cloudflare.com/workers/platform/storage-options/">Cloudflare storage options</a></li>
         </ul>
       </aside>
     
@@ -754,18 +920,82 @@ a {
     <section class="chapter" id="chapter-03">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">03</span>Cloudflare 的产品地图，先学什么后学什么</h2>
+        <h2><span class="chapter-number">03</span>Cloudflare 的产品地图、产品关系和学习顺序</h2>
         <p class="chapter-en">The Developer Product Map</p>
-        <p class="chapter-summary">Cloudflare 的产品很多，但最省力的学法不是背目录，而是先按入口、计算、数据和安全这几条线去看。</p>
+        <p class="chapter-summary">Cloudflare 产品很多，但最省力的学法不是背目录，而是先按入口、计算、数据、异步和 AI 去分层。</p>
       </header>
       <div class="chapter-body">
-        <p>如果你第一次进 Cloudflare 文档，很容易被一长串产品名晃花眼。Workers、Pages、R2、D1、Durable Objects、KV、Queues、Workflows、Workers AI、Vectorize、Agents SDK，看起来像一整面货架。</p>
-<p>更省力的学法不是挨个背定义，而是先问自己一个问题：我现在卡在入口、计算、数据，还是 AI？</p>
-<h3 id="03-先抓住四条主线">先抓住四条主线</h3><p>Cloudflare 的开发者平台可以先压成四条线来看。</p>
+        <p>判断先放前面：Cloudflare 的正确学法不是背产品名，而是先分清入口、计算、数据、异步和 AI 这几层各管什么。</p>
+<table>
+<thead>
+<tr>
+<th>产品</th>
+<th>先看它的原因</th>
+<th>最容易混淆</th>
+<th>先学到什么程度就够</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pages</td>
+<td>先把站点发出去</td>
+<td>Workers</td>
+<td>知道它适合静态发布和前端全栈站点。</td>
+</tr>
+<tr>
+<td>Workers</td>
+<td>先补一层请求处理</td>
+<td>Pages Functions</td>
+<td>知道它是通用运行时，不是数据库。</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>先解决文件和对象存储</td>
+<td>D1</td>
+<td>知道它放 blob，不放关系查询。</td>
+</tr>
+<tr>
+<td>D1</td>
+<td>先解决轻量关系数据</td>
+<td>Durable Objects</td>
+<td>知道它是 SQLite 语义数据库，不是协调层。</td>
+</tr>
+<tr>
+<td>Durable Objects</td>
+<td>先解决串行化状态</td>
+<td>KV</td>
+<td>知道它负责强一致协调，不是大容量存储。</td>
+</tr>
+<tr>
+<td>KV</td>
+<td>先解决低延迟配置和缓存</td>
+<td>D1</td>
+<td>知道它是最终一致，不是事务库。</td>
+</tr>
+<tr>
+<td>Queues</td>
+<td>先把慢任务移出主请求</td>
+<td>Workflows</td>
+<td>知道它负责可靠消息投递，不负责完整流程状态。</td>
+</tr>
+<tr>
+<td>Workflows</td>
+<td>先做长流程和重试</td>
+<td>Queues</td>
+<td>知道它负责持久化步骤，而不是简单投递。</td>
+</tr>
+<tr>
+<td>Workers AI / Vectorize / Agents SDK</td>
+<td>先把 AI 栈串起来</td>
+<td>单纯模型 API</td>
+<td>知道推理、检索、状态 agent 分别在哪一层。</td>
+</tr>
+</tbody></table>
+<h3 id="03-先抓住五条主线">先抓住五条主线</h3><p>Cloudflare 的开发者平台可以先压成五条线来看。</p>
 <ul>
 <li>入口与发布：Pages、DNS、Cache</li>
 <li>计算：Workers、Pages Functions</li>
-<li>数据：R2、D1、Durable Objects、KV、Queues、Workflows</li>
+<li>数据：R2、D1、Durable Objects、KV</li>
+<li>异步：Queues、Workflows</li>
 <li>AI：Workers AI、Vectorize、Agents SDK</li>
 </ul>
 <p>这样看，很多产品突然就不散了。你不用先学完整个平台，只要先知道每一类在解决什么问题。</p>
@@ -785,7 +1015,9 @@ a {
 <h3 id="03-常见误解">常见误解</h3><p>别把 Cloudflare 学成产品目录。目录看完了，不代表你会用。真正有用的，是知道先后顺序。</p>
 <p>如果你只需要一个静态站，就先学 Pages；如果你要一层请求处理，就补 Workers；如果你要文件，再看 R2；如果你要轻结构化数据，再看 D1；如果你开始处理协同、会话、在线状态，再看 Durable Objects。</p>
 <h3 id="03-边界在哪里">边界在哪里</h3><p>也别每个产品都平均用力。Cloudflare 的产品很多，但读者真正需要的不是“全都知道”，而是“知道哪一个先碰，哪一个后碰，哪一个暂时别碰”。</p>
-<p>所以这章最重要的建议其实很朴素：先按问题学，不按名词学。先知道自己缺入口、计算、数据还是状态，再去看对应产品，会省很多时间。</p>
+<p>所以这章最重要的建议其实很朴素：先按问题学，不按名词学。先知道自己缺入口、计算、数据、异步还是状态，再去看对应产品，会省很多时间。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>产品地图的作用不是让你背下来，而是让你在真实项目里先选对第一站。</p>
+</blockquote>
 
       </div>
       
@@ -804,11 +1036,44 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">04</span>DNS、Anycast、CDN 和 Cache，到底各管什么</h2>
         <p class="chapter-en">Network Primitives</p>
-        <p class="chapter-summary">这几个词经常被一起说，但它们不是一回事。Cloudflare 的厉害之处，是把这些层放到同一条入口链路里。</p>
+        <p class="chapter-summary">DNS、Anycast、CDN 和 Cache 是不同层；Cloudflare 的厉害之处，是把它们放到同一条入口链路里。</p>
       </header>
       <div class="chapter-body">
-        <p>DNS、Anycast、CDN、Cache 这几个词经常被放在同一句里，但它们其实不是一件事。很多人一开始会把“网站变快”统统归到 Cloudflare 身上，久了才会发现，真正决定体验的，是这几层各自干什么、又怎么连起来。</p>
-<p>Cloudflare 在这里最实用的地方，不是让这些概念变得更神秘，而是让它们在同一个入口里一起工作。你不需要每次都重新拼一遍基础设施，但你最好知道自己到底在调哪一层。</p>
+        <p>判断先放前面：DNS、Anycast、CDN 和 Cache 不是一个东西，只是 Cloudflare 把它们放进了同一条入口链路里。</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>负责什么</th>
+<th>不是它负责什么</th>
+<th>何时动它</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>DNS</td>
+<td>把名字指向正确的位置</td>
+<td>不是传输层，也不是缓存层</td>
+<td>域名接入、切流、证书和记录管理。</td>
+</tr>
+<tr>
+<td>Anycast</td>
+<td>让入口从最近的边缘进来</td>
+<td>不是内容分发策略</td>
+<td>你想把用户先引到 Cloudflare 边缘时。</td>
+</tr>
+<tr>
+<td>CDN</td>
+<td>把内容分发到更近的位置</td>
+<td>不是完整应用平台</td>
+<td>你在做全球内容分发或静态资产加速时。</td>
+</tr>
+<tr>
+<td>Cache</td>
+<td>决定哪些响应先留在边缘</td>
+<td>不是业务逻辑本身</td>
+<td>你要减少回源、降低延迟、节省源站压力时。</td>
+</tr>
+</tbody></table>
 <h3 id="04-先把四件事分开">先把四件事分开</h3><p>最简单的理解方式，是把它们拆成四层。</p>
 <ul>
 <li>DNS 负责“名字指向谁”</li>
@@ -819,21 +1084,46 @@ a {
 <p>这四层都和“快”有关，但快的方式不一样。DNS 只是解析，不等于传输。Anycast 让入口更靠近用户，但不等于内容已经在本地。CDN 是分发系统。Cache 则是具体存哪一份响应、存多久、什么时候回源。</p>
 <h3 id="04-cloudflare-不是只做其中一层">Cloudflare 不是只做其中一层</h3><p>Cloudflare 的巧妙之处，在于它把这些层放在了一起。你改域名接入时，DNS、TLS、缓存、安全规则和边缘逻辑就已经开始串联了。</p>
 <p>这比单独看每个名词更重要。很多团队的问题不是“不知道 CDN 是什么”，而是每一层都分散在不同地方，出了问题之后不知道该先看谁。Cloudflare 把入口收拢后，很多问题更容易定位。</p>
-<h3 id="04-适合拿来做什么">适合拿来做什么</h3><p>如果你在做内容站、图片站、下载页、文档站、全球可访问的产品页面，或者任何一类“用户一打开就要先看见内容”的东西，这几层就很值得先认真处理。</p>
+<h3 id="04-适合谁">适合谁</h3><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>先看哪一层</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>内容站 / 文档站</td>
+<td>先看 DNS、CDN 和 Cache。</td>
+</tr>
+<tr>
+<td>图片站 / 下载页</td>
+<td>先看 Cache 的命中和回源路径。</td>
+</tr>
+<tr>
+<td>产品官网 / 落地页</td>
+<td>先看 DNS 接入和边缘入口。</td>
+</tr>
+<tr>
+<td>全球可访问的产品页面</td>
+<td>先看 Anycast 和 Cache 的组合。</td>
+</tr>
+</tbody></table>
 <h3 id="04-它真正帮你省的是思考成本">它真正帮你省的是思考成本</h3><p>你不需要每次都想“这是不是 DNS 的问题”“这是不是回源的问题”“这是不是缓存没命中”。如果你在 Cloudflare 里做过几次配置，慢慢就会知道：有些问题是解析，有些问题是入口，有些问题是缓存策略，有些问题其实是源站本身。</p>
 <p>这也是为什么很多人把 Cloudflare 当成“网站先稳住”的第一站。它不是神奇地让所有东西变快，而是让你更容易把该快的部分放到离用户近的地方。</p>
 <h3 id="04-常见误解">常见误解</h3><p>别把“开了 Cloudflare”直接等于“网站自动加速成功”。如果回源很慢、页面太动态、缓存头没配好，或者你的内容本来就不能缓存，那你再怎么调入口也不会凭空变快。</p>
 <p>也别把 Anycast 当成 CDN。Anycast 解决的是入口怎么落点，CDN 解决的是内容怎么分发；这两件事有关联，但不是一回事。</p>
-<h3 id="04-什么时候别硬缓存">什么时候别硬缓存</h3><p>如果你的响应高度个性化，或者每次请求都强依赖实时状态，那就别为了追求快而硬上缓存。缓存能救很多站点，也能把很多 bug 变得更隐蔽。</p>
+<h3 id="04-边界在哪里">边界在哪里</h3><p>如果你的响应高度个性化，或者每次请求都强依赖实时状态，那就别为了追求快而硬上缓存。缓存能救很多站点，也能把很多 bug 变得更隐蔽。</p>
 <p>同样，如果你现在真正的问题是应用逻辑慢、数据库慢、接口设计太重，那先别急着怪网络。网络层能改善的是分发和入口，不会替你把业务本身重写一遍。</p>
 <p>所以这章最值得记住的判断是：Cloudflare 不是把 DNS、Anycast、CDN、Cache 混成一个词，而是把它们放进同一个工作台里。你越懂每层在干什么，就越知道该在哪一层下手。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>网络层先分层理解，再谈优化。顺序错了，后面的加速很多时候只是表面工作。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/dns/">Cloudflare DNS</a></li><li><a href="https://www.cloudflare.com/network/">Cloudflare Network</a></li><li><a href="https://developers.cloudflare.com/cache/">Cloudflare Cache</a></li>
+          <li><a href="https://developers.cloudflare.com/dns/">Cloudflare DNS</a></li><li><a href="https://www.cloudflare.com/network/">Cloudflare Network</a></li><li><a href="https://developers.cloudflare.com/cache/">Cloudflare Cache</a></li><li><a href="https://developers.cloudflare.com/cache/concepts/default-cache-behavior/">Default cache behavior</a></li>
         </ul>
       </aside>
     
@@ -845,33 +1135,85 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">05</span>WAF、Rate Limiting、Bot Management，安全不是一层外挂</h2>
         <p class="chapter-en">Security Basics</p>
-        <p class="chapter-summary">这些安全能力不是一个按钮。它们各管一层入口风险，放在一起才像一套真正能用的防线。</p>
+        <p class="chapter-summary">WAF、Rate Limiting、Bot Management 是三层不同的入口防线，不是一个总开关。</p>
       </header>
       <div class="chapter-body">
-        <p>很多团队第一次开 Cloudflare 的安全能力，心里想的其实很朴素：能不能先把攻击挡在门外。这个想法没错，但容易想歪。WAF、Rate Limiting、Bot Management 不是一层外挂，也不是一个按钮，它们更像三种不同的门口策略。</p>
+        <p>判断先放前面：WAF、Rate Limiting、Bot Management 不是一层外挂，也不是一个按钮，它们是三种不同的入口防线。</p>
+<table>
+<thead>
+<tr>
+<th>能力</th>
+<th>看什么信号</th>
+<th>主要动作</th>
+<th>最容易误用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>WAF</td>
+<td>请求长什么样</td>
+<td>按规则过滤、拦截、挑战或记录</td>
+<td>拿它当应用鉴权。</td>
+</tr>
+<tr>
+<td>Rate Limiting</td>
+<td>同类请求来得有多快</td>
+<td>超过阈值就限流、阻断或挑战</td>
+<td>以为它能精确控制每一个请求。</td>
+</tr>
+<tr>
+<td>Bot Management</td>
+<td>这个请求像不像自动化流量</td>
+<td>给每个请求打 bot score，再让规则消费</td>
+<td>把所有自动化都当成敌人。</td>
+</tr>
+</tbody></table>
 <p>Cloudflare 的好处，是这些策略都放在离流量入口很近的地方。你不必把每个请求先送进源站，再慢慢判断它是不是可疑。很多常见风险，在入口层就可以先分流。</p>
-<h3 id="05-三个能力，管三件事">三个能力，管三件事</h3><p>最容易理解的方式，还是分开看。</p>
-<ul>
+<h3 id="05-三个能力，管三件事">三个能力，管三件事</h3><ul>
 <li>WAF 主要看请求长什么样，适合挡一批已知的 Web 攻击和异常模式。</li>
 <li>Rate Limiting 主要看同一类请求来得是不是太密，适合压住突发滥用和刷接口。</li>
 <li>Bot Management 主要看流量像不像自动化程序，适合识别和处理爬虫、脚本和非人类行为。</li>
 </ul>
 <p>这三者不是互相替代，而是互相补位。把它们混成一类，最后往往会出现“明明加了安全，为什么还是有问题”的错觉。</p>
-<h3 id="05-它们适合什么场景">它们适合什么场景</h3><p>如果你有公开网站、登录页、注册页、搜索接口、评论接口、下载接口或者公开 API，这三类能力基本都值得认真看。</p>
+<h3 id="05-适合谁">适合谁</h3><p>如果你有公开网站、登录页、注册页、搜索接口、评论接口、下载接口或者公开 API，这三类能力基本都值得认真看。</p>
 <p>尤其是这种场景：你知道会有正常用户，也知道会有人试探、扫站、刷接口、抓内容。Cloudflare 的入口安全能力就在这里很值钱，因为它不是让你等到应用层报错后再补救，而是先在门口做一点判断。</p>
+<h3 id="05-规则型限流和代码型限流">规则型限流和代码型限流</h3><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>位置</th>
+<th>适合谁</th>
+<th>边界</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>规则型限流</td>
+<td>WAF 规则引擎里</td>
+<td>你已经知道要拦哪类请求</td>
+<td>更像入口防线，不是应用内逻辑。</td>
+</tr>
+<tr>
+<td>代码型限流</td>
+<td>Workers 里的 Rate Limiting API</td>
+<td>你想在代码里按 location 或业务逻辑计数</td>
+<td>它更灵活，但也更依赖你自己组织逻辑。</td>
+</tr>
+</tbody></table>
 <h3 id="05-常见误解">常见误解</h3><p>别把 WAF 当成应用鉴权。WAF 再强，也不是“谁能登录、谁能看数据、谁能改配置”的权限系统。</p>
 <p>别把 Rate Limiting 当成完整反爬。限流能压住短时间的爆发，但不能替你判断业务身份、账号行为和风控规则。</p>
 <p>也别把 Bot Management 当成“所有自动化都要杀掉”。很多正经业务本身就有自动化客户端、爬取、预取、监控或者集成流量，关键不是全拦，而是分清楚什么该放，什么该挡。</p>
 <h3 id="05-边界在哪里">边界在哪里</h3><p>如果你的问题是内部员工访问、租户隔离、设备信任、应用权限这些更偏“谁能进系统”的事，那你要看的就不只是 WAF 了，而是后面的 Zero Trust、Access、Tunnel 那条线。</p>
 <p>如果你的问题已经变成高级对抗、长期滥用、复杂脚本行为，也别指望入口层能一劳永逸。安全从来不是一层解决全部，而是入口、应用、日志和人工判断一起配合。</p>
+<p>另外，Rate Limiting 这类规则不是精确记账系统。官方已经说明，计数更新会有延迟，所以它更适合做门口控制，不适合拿来当精确配额账本。</p>
 <p>所以这章的核心判断是：Cloudflare 的安全不是外挂式加法，而是入口层的一组不同切面。你越早把 WAF、限流和 Bot 识别分开，后面越不容易把安全理解成一个模糊的“大开关”。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先按“看什么信号”来选安全能力，再按“要拦、要限、还是要识别”来落规则。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/waf/">Cloudflare WAF</a></li><li><a href="https://developers.cloudflare.com/waf/rate-limiting-rules/">Cloudflare Rate Limiting Rules</a></li><li><a href="https://developers.cloudflare.com/bots/">Cloudflare Bot Management</a></li>
+          <li><a href="https://developers.cloudflare.com/waf/">Cloudflare WAF</a></li><li><a href="https://developers.cloudflare.com/waf/rate-limiting-rules/">Cloudflare Rate Limiting Rules</a></li><li><a href="https://developers.cloudflare.com/waf/feature-interoperability/">Security features interoperability</a></li><li><a href="https://developers.cloudflare.com/bots/get-started/bot-management/">Cloudflare Bot Management</a></li><li><a href="https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/">Workers Rate Limiting API</a></li>
         </ul>
       </aside>
     
@@ -883,27 +1225,109 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">06</span>Zero Trust、Tunnel、Access，Cloudflare 不只有公网入口</h2>
         <p class="chapter-en">Zero Trust, Tunnel, and Access</p>
-        <p class="chapter-summary">把私有应用接入 Cloudflare 的顺序讲清楚：先用 Tunnel 收住入口，再用 Access 管住人，最后再看 Zero Trust 这一整层。</p>
+        <p class="chapter-summary">私有应用接入 Cloudflare 时，先收入口，再管身份，最后再看 Zero Trust 这一整层。</p>
       </header>
       <div class="chapter-body">
-        <p>很多人第一次和 Cloudflare 打交道，是把域名切过去，让公网流量先经过它。但一旦你开始跑后台系统、内部工具、家里自建服务，问题就变了：你不只是想“快一点”，而是想“别把源站直接暴露出去”。</p>
-<p>这时候最顺的顺序，不是先研究一堆安全名词，而是先把入口收回来，再谈谁能进来。Tunnel 负责把你的服务从“开着一个公网口子”变成“由内向外连到 Cloudflare”；Access 负责把“能访问这个地址的人是谁”说清楚；Zero Trust 则是更大的治理层，Tunnel 和 Access 只是里面最常用、最容易先碰到的两块。</p>
-<h3 id="06-先把顺序摆正">先把顺序摆正</h3><p>别把 Tunnel 想成普通反向代理，它更像是一条由你的机器主动连出去的受控通道。对很多自托管场景来说，这一步的价值不是“酷”，而是省掉暴露 origin IP、开入站防火墙口、到处配 NAT 和端口转发这些杂事。</p>
+        <p>判断先放前面：私有应用接入 Cloudflare，顺序不是先研究一堆安全名词，而是先收住入口，再管谁能进来。</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>解决什么</th>
+<th>不解决什么</th>
+<th>适合谁</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tunnel</td>
+<td>把服务从“开着公网口子”变成“由内向外连到 Cloudflare”</td>
+<td>不负责决定谁能访问</td>
+<td>需要把 origin 收起来的人。</td>
+</tr>
+<tr>
+<td>Access</td>
+<td>先认证，再授权</td>
+<td>不负责替你把网络连通性搭好</td>
+<td>需要控制访问者身份的人。</td>
+</tr>
+<tr>
+<td>Zero Trust</td>
+<td>把身份、设备和策略放进同一套控制面</td>
+<td>不是单一产品按钮</td>
+<td>需要统一治理私有访问的人。</td>
+</tr>
+</tbody></table>
+<h3 id="06-先把顺序摆正">先把顺序摆正</h3><p>别把 Tunnel 想成普通反向代理，它更像是一条由你的机器主动连出去的受控通道。官方的主线就是 outbound-only，不需要你把源站对公网直接开口。</p>
+<p>Tunnel 的价值不是“酷”，而是省掉暴露 origin IP、开入站防火墙口、到处配 NAT 和端口转发这些杂事。它还能把 HTTP、HTTPS、TCP、SSH、RDP 等应用放进同一条受控路径里。</p>
 <p>Access 则不是给网站套一个登录框这么简单。它真正解决的是“这台机器上的这个应用，应该允许谁、在什么条件下、从什么身份体系进来”。如果你已经有 GitHub、Google、Okta 之类的身份源，Access 往往比自己手写一套管理后台更干脆。</p>
 <h3 id="06-tunnel-解决的是门，access-解决的是人">Tunnel 解决的是门，Access 解决的是人</h3><p>这两者经常一起出现，但职责完全不同。Tunnel 更接近网络层和连通性问题，回答的是“服务怎么被找到”。Access 更接近身份和策略问题，回答的是“谁被允许打开这个服务”。</p>
-<p>所以很多团队的真实路径是这样的：先把内部管理后台、监控面板、开发预览站点通过 Tunnel 放到 Cloudflare 下面，再用 Access 给它们加上身份门槛。这样做的好处很直接，你不用把每个系统都重做一遍登录和鉴权，也不用为了几个内部工具额外搭一套 VPN 体验。</p>
-<h3 id="06-zero-trust-不是一个功能按钮，而是一套收口方式">Zero Trust 不是一个功能按钮，而是一套收口方式</h3><p>如果你只需要把一台内网机器安全地挂出来，Tunnel 已经够用；如果你只需要限制访问者身份，Access 已经够用。只有当你开始把“设备状态、身份、网络位置、应用策略”放在一起想，Zero Trust 才真正进入主线。</p>
+<h3 id="06-这套东西最常见的落地方式">这套东西最常见的落地方式</h3><table>
+<thead>
+<tr>
+<th>落地方式</th>
+<th>适合什么</th>
+<th>边界</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tunnel + 公共 hostname</td>
+<td>把内部应用安全挂出来</td>
+<td>只解决连通性，不解决身份门禁。</td>
+</tr>
+<tr>
+<td>Tunnel + Access</td>
+<td>管内部后台、预发环境、运维面板</td>
+<td>适合“本来就不该裸奔”的服务。</td>
+</tr>
+<tr>
+<td>Access for Infrastructure</td>
+<td>管 SSH 这类基础设施访问</td>
+<td>适合想减少 SSH key 和补审计的人。</td>
+</tr>
+<tr>
+<td>Clientless access</td>
+<td>不能装客户端的组织或外包场景</td>
+<td>不支持 command logging。</td>
+</tr>
+</tbody></table>
 <p>这也是为什么这章不要写成术语堆砌。对读者更重要的不是 Cloudflare 的名词分类，而是判断顺序：先看你是不是在暴露源站，再看你是不是要管访问者，最后才看你是否需要整套 Zero Trust 编排。</p>
-<h3 id="06-别这样用">别这样用</h3><p>Tunnel 不是通用 VPN，也不是把所有内网协议都优雅搬到公网的万能胶水。它更适合把具体应用、具体端口、具体服务收进 Cloudflare 的控制面里。</p>
+<h3 id="06-适合谁">适合谁</h3><table>
+<thead>
+<tr>
+<th>角色</th>
+<th>适合用什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自托管应用维护者</td>
+<td>Tunnel + Access。</td>
+</tr>
+<tr>
+<td>内部工具管理员</td>
+<td>Tunnel 先收口，再用 Access 管身份。</td>
+</tr>
+<tr>
+<td>平台或运维团队</td>
+<td>Access for Infrastructure + Zero Trust 策略。</td>
+</tr>
+<tr>
+<td>外包或临时协作场景</td>
+<td>Clientless access，前提是能接受它的边界。</td>
+</tr>
+</tbody></table>
+<h3 id="06-常见误解">常见误解</h3><p>别把 Tunnel 想成通用 VPN。它更适合把具体应用、具体端口、具体服务收进 Cloudflare 的控制面里，而不是把所有内网协议都优雅搬到公网的万能胶水。</p>
 <p>Access 也不是公共网站的默认加锁工具。凡是本来就应该对所有人开放的内容，你硬塞一个身份门槛，只会把体验变差。真正适合它的，是后台系统、预发布环境、管理控制台、内测服务这些“本来就不该裸奔”的东西。</p>
-<p>如果把这三层关系记住，后面再看 Workers、Pages 或 R2，就会少很多误会。Cloudflare 不只是给公网流量加速，它还在帮你决定：入口放哪、身份怎么认、应用怎么收口。</p>
+<h3 id="06-边界在哪里">边界在哪里</h3><p>如果你只是要给一台机器开一个简单公开站，Tunnel 可能就够了。如果你只是要限制访问者身份，Access 也可能就够了。只有当你开始把身份、设备、网络位置和应用策略放在一起想，Zero Trust 才真正进入主线。</p>
+<p>如果你希望的是完整的传统 VPN 体验，或者要把很多协议都当成“像在本地网里一样”去处理，也别把 Tunnel 当成万能替代品。它的重点是把资源安全地接进 Cloudflare，而不是替你重做一套私有网络世界。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先想清楚“服务怎么连进来”和“人怎么进来”，再决定要不要上整套 Zero Trust。顺序对了，很多配置都会简单不少。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/cloudflare-one/">Cloudflare One</a></li><li><a href="https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/">Cloudflare Tunnel</a></li><li><a href="https://developers.cloudflare.com/cloudflare-one/policies/access/">Cloudflare Access</a></li>
+          <li><a href="https://developers.cloudflare.com/cloudflare-one/">Cloudflare One</a></li><li><a href="https://developers.cloudflare.com/tunnel/">Cloudflare Tunnel</a></li><li><a href="https://developers.cloudflare.com/cloudflare-one/access-controls/">Cloudflare Access controls</a></li><li><a href="https://developers.cloudflare.com/cloudflare-one/access-controls/applications/non-http/">Non-HTTP applications</a></li>
         </ul>
       </aside>
     
@@ -913,29 +1337,120 @@ a {
     <section class="chapter" id="chapter-07">
       <div class="part-badge">Part 3: 开发者平台主线 · Developer Platform Core</div>
       <header class="chapter-head">
-        <h2><span class="chapter-number">07</span>Workers，Cloudflare 的主舞台</h2>
-        <p class="chapter-en">Workers, Cloudflare's Main Stage</p>
-        <p class="chapter-summary">把 Workers 当成 Cloudflare 开发主线来讲：它负责请求时的逻辑编排，也是后面很多产品真正跑起来的地方。</p>
+        <h2><span class="chapter-number">07</span>Workers，Cloudflare 的主运行时</h2>
+        <p class="chapter-en">Workers, Cloudflare's Main Runtime</p>
+        <p class="chapter-summary">讲清 Workers 为什么是 Cloudflare 的主轴：它负责请求时的计算和编排，也是后续很多产品真正落地的入口。</p>
       </header>
       <div class="chapter-body">
-        <p>如果你只想记住一个 Cloudflare 的开发者产品，通常应该是 Workers。它不是“边缘版 Node.js”这么简单，而是 Cloudflare 全球网络上的运行时：你的请求进来，代码在靠近用户的地方跑完，能直接决定返回什么、拉什么数据、写什么状态。</p>
-<p>很多人一开始会把 Workers 想成“用来写函数”的工具。这个理解不算错，但太小了。更准确的说法是，Workers 是 Cloudflare 这整套平台的主舞台。Pages、R2、D1、Durable Objects、KV、Queues，后面这些东西都能围着它转，因为真正发起请求、拼装响应、串起业务流的，常常就是它。</p>
-<h3 id="07-先看它适合接什么活">先看它适合接什么活</h3><p>当你的应用开始有一点点“请求时逻辑”，Workers 就会变得顺手。比如要做鉴权、重写请求、按地区返回不同内容、给 API 加缓存层、做轻量 BFF，或者把前端和后端中间那层厚厚的应用服务器拆薄，Workers 都是很自然的落点。</p>
-<p>它的好处不是“更高级”，而是“更少东西要你自己管”。你不需要自己运维一台常驻服务器，也不需要把部署链条拉得很长。很多原本得放在应用服务器里的事情，搬到 Workers 之后，只剩下几段明确的请求处理代码。</p>
-<h3 id="07-它和别的产品怎么配">它和别的产品怎么配</h3><p>Workers 不是孤立产品。它最常见的搭配方式，是把自己放在请求入口，然后把具体数据和状态交给别的专门组件。</p>
-<p>静态页面可以交给 Pages 或 Static Assets，文件交给 R2，结构化数据交给 D1，强一致协调交给 Durable Objects。Workers 负责把这些碎片拼成一次完整响应。这样分工的好处是清楚：谁管文件、谁管数据、谁管状态，都不再混在一起。</p>
-<h3 id="07-什么时候该优先想-workers">什么时候该优先想 Workers</h3><p>如果你现在做的是“一个站点，但不只是一个站点”，Workers 往往比传统后端更顺手。它适合把业务逻辑放到离流量更近的位置，也适合做一个很薄的控制层，把读写、路由、鉴权和缓存接起来。</p>
-<p>这也是为什么读 Cloudflare 的开发者文档，最好先从 Workers 看起。它像一根主轴，先把它理解了，后面的产品就不容易散成目录。</p>
-<h3 id="07-别把它当成一台服务器">别把它当成一台服务器</h3><p>Workers 的边界也很重要。它不是让你把原来跑在 VPS 上的应用原封不动搬过去，然后继续按长连接、常驻进程、重型本地文件系统那套思路写。</p>
-<p>更适合它的写法，是把每个请求当成一次短促、明确的计算，把持久状态交给专门的存储或协调层。你越早接受这个思路，后面和 R2、D1、Durable Objects 配合时就越省力。</p>
-<p>很多人真正留在 Cloudflare，不是因为它“什么都能做”，而是因为 Workers 让很多原本笨重的应用，第一次变得像应用了，而不是像一堆服务器堆叠。</p>
+        <p>很多人第一次看 Workers，会把它理解成“边缘函数”。这句话不算错，但只说对了一半。更准确的说法是，Workers 是 Cloudflare 的主运行时：请求先到这里，判断先在这里做，后面的存储、协调、消息和 AI 能力，也大多从这里挂出去。</p>
+<p>如果把 Cloudflare 看成一套平台，Workers 就是那根主轴。它不是单纯为了“写函数”存在，而是为了让请求时逻辑、边缘编排和产品绑定放在同一个地方。先把这一点看懂，后面读 R2、D1、Durable Objects、KV、Queues，都会顺很多。</p>
+<h3 id="07-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>Cloudflare 的通用请求运行时。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>API 层、BFF、鉴权、重写、路由、轻量编排、把别的产品串起来。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>长驻进程、重本地文件系统、把所有状态都塞进一个请求里。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers + Pages、Workers + R2、Workers + D1、Workers + Durable Objects、Workers + KV、Workers + Queues。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把它当成“边缘版 Node.js”，或者把它当成独立于平台的孤立函数服务。</td>
+</tr>
+</tbody></table>
+<h3 id="07-它到底解决什么问题">它到底解决什么问题</h3><p>Workers 解决的不是“能不能跑代码”这么简单，而是“请求来了以后，谁来把事情收口”。它适合做这些事：</p>
+<ul>
+<li>接住外部请求。</li>
+<li>在边缘做鉴权、重写、拼装和分流。</li>
+<li>把文件、数据、状态、消息交给更合适的产品。</li>
+<li>把原来厚重的应用服务器拆薄。</li>
+</ul>
+<p>这也是它和传统服务器最大的区别。Workers 不是让你再搭一台机子，而是让你把每次请求当成一次短促、明确的计算。状态该放哪，就放哪，不要留在请求里硬撑。</p>
+<h3 id="07-什么时候该用，什么时候别用">什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你要做请求入口、API 层、轻量 BFF、鉴权、路由、缓存拼装。</td>
+<td>你想把一个常驻服务器原封不动搬过来，继续按长连接和本地文件系统那套写。</td>
+</tr>
+<tr>
+<td>你想把 Pages、R2、D1、DO、KV、Queues 串成一条业务流。</td>
+<td>你想让 Workers 自己承担长期共享状态、复杂事务或大对象存储。</td>
+</tr>
+<tr>
+<td>你要在离用户更近的位置做少量判断。</td>
+<td>你的核心问题其实是数据库建模、文件管理或协作状态。</td>
+</tr>
+</tbody></table>
+<h3 id="07-和相邻产品的关系">和相邻产品的关系</h3><table>
+<thead>
+<tr>
+<th>产品</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pages</td>
+<td>更偏发布和站点交付；Workers 更偏请求时逻辑。</td>
+</tr>
+<tr>
+<td>Static Assets</td>
+<td>是给 Worker 项目配的静态资源能力，不是另一个独立托管世界。</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>放文件，Workers 负责鉴权、签名、下载和转发。</td>
+</tr>
+<tr>
+<td>D1</td>
+<td>放结构化数据，Workers 负责请求流转和读写编排。</td>
+</tr>
+<tr>
+<td>Durable Objects</td>
+<td>处理强一致协调和热状态，Workers 是入口。</td>
+</tr>
+<tr>
+<td>KV / Queues</td>
+<td>分别负责读多写少的数据和异步消息，通常都围着 Workers 转。</td>
+</tr>
+</tbody></table>
+<h3 id="07-常见误解">常见误解</h3><ul>
+<li>误解一：Workers 就是“边缘版后端框架”。其实它更像平台里的运行时底座。</li>
+<li>误解二：只要能写代码，就该把所有逻辑都塞进 Workers。其实很多逻辑应该去 D1、R2、DO、KV 或 Queues。</li>
+<li>误解三：Workers 和 Pages 是两条互相替代的路。其实它们更多是发布路径和运行时边界不同。</li>
+</ul>
+<h3 id="07-边界在哪里">边界在哪里</h3><ul>
+<li>Workers 负责计算，不负责长期存储。</li>
+<li>Workers 负责编排，不负责把每一类状态都硬做成一个容器。</li>
+<li>Workers 适合短促、明确的请求逻辑，不适合把应用服务器整套思路搬进来。</li>
+</ul>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先把 Workers 当成请求入口和业务编排层，再决定要不要接 D1、R2、DO、KV、Queues。不要反过来。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/workers/observability/">Workers Observability</a></li><li><a href="https://developers.cloudflare.com/workers/wrangler/">Wrangler</a></li>
+          <li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/workers/runtime-apis/bindings/">Bindings</a></li><li><a href="https://developers.cloudflare.com/workers/observability/">Workers Observability</a></li><li><a href="https://developers.cloudflare.com/workers/wrangler/">Wrangler</a></li>
         </ul>
       </aside>
     
@@ -945,29 +1460,111 @@ a {
     <section class="chapter" id="chapter-08">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">08</span>Pages 和 Static Assets，站点到底该怎么发</h2>
+        <h2><span class="chapter-number">08</span>Pages 与 Static Assets，站点怎么发</h2>
         <p class="chapter-en">Pages and Static Assets, How to Ship a Site</p>
-        <p class="chapter-summary">解释 Pages 和 Workers 的分工，以及 Static Assets 为什么更适合 worker-first 项目，避免把两条发布路径混成一条。</p>
+        <p class="chapter-summary">把 Pages、Workers 和 Static Assets 的分工讲清楚，避免把发布链路和运行时链路混成一条。</p>
       </header>
       <div class="chapter-body">
-        <p>做站点的人最常问的不是“能不能发”，而是“到底该怎么发”。在 Cloudflare 里，这个问题通常会分成两条路：一条是 Pages，偏前端和全栈站点交付；另一条是 Workers 加 Static Assets，偏请求逻辑先行的应用。</p>
-<p>别把它们理解成重复产品。Pages 适合“我有一个网站或前端项目，要尽快把构建产物发到全球网络上”，而 Static Assets 更像是给 Workers 配的一组静态文件能力，让你在同一个 worker 项目里把页面、脚本、图片和请求逻辑放在一起。</p>
-<h3 id="08-先从发布顺序想，而不是从名词想">先从发布顺序想，而不是从名词想</h3><p>如果你现在的核心问题是“把一个前端站点稳定、快速地上线”，Pages 往往是最省心的入口。它天然围绕构建、预览和部署去设计，读者一旦把它当成“前端发布链路”，就很容易理解。</p>
-<p>如果你的核心问题是“站点背后还有很多请求时判断，前后端边界已经很薄”，那就应该更早看 Workers。这个时候 Static Assets 的价值就显出来了：你不必把前端和后端拆到两个完全不同的托管路径里，可以让同一个 Worker 直接同时负责逻辑和静态资源。</p>
-<h3 id="08-pages-和-workers-的关系不是替代，而是分工">Pages 和 Workers 的关系不是替代，而是分工</h3><p>很多团队会把 Pages 当成“静态网站托管”，这太小了。它当然能托管静态站点，但它真正有用的地方，是把全栈应用的发布流程变得很直。你可以把前端、预览、函数能力、构建产物一起纳进同一条链路里。</p>
-<p>Workers 则更像通用运行时。只要你的站点开始需要在请求时做事，比如改写内容、注入认证、拼接 API 结果、生成个性化页面，它就会比纯前端托管更贴近问题本身。</p>
-<h3 id="08-static-assets-适合什么">Static Assets 适合什么</h3><p>Static Assets 最适合那种“Worker 先出来，静态资源只是顺手要有”的项目。它不是一个更花哨的文件柜，而是一种更贴近应用结构的发布方式：代码处理请求，资源跟着代码走。</p>
-<p>所以如果你在做一个产品页、文档站、工具站，Pages 可能更自然；如果你在做一个 API 驱动的应用、一个带少量前端壳子的工具，Workers 加 Static Assets 往往更顺。</p>
-<h3 id="08-别这样用">别这样用</h3><p>别把 Pages 当成所有 Web 项目的默认答案。只要你的请求时逻辑开始变厚，继续把所有事情往 Pages 里塞，最后往往会把边界弄得很难看。</p>
-<p>Static Assets 也不是“另一个对象存储”。它负责的是部署产物和站点资源，不负责给你做长期文件管理、业务数据保存或者复杂访问控制。真正需要文件存储时，还是该去看 R2；真正需要业务状态时，还是该看 D1 或 Durable Objects。</p>
-<p>把这条线分开，后面整本书都会轻很多：Pages 解决“站点怎么发”，Workers 解决“请求时怎么做事”，Static Assets 解决“站点资源怎么跟应用绑在一起”。</p>
+        <p>站点最容易被低估的问题，不是“能不能上线”，而是“上线之后，代码和资源到底放哪”。在 Cloudflare 里，这个问题通常有两条路：Pages 偏站点交付，Workers 加 Static Assets 偏请求逻辑先行的应用。</p>
+<p>别把它们看成重复产品。Pages 解决的是 Git 驱动的发布和预览，Workers 解决的是请求时计算，Static Assets 解决的是把静态资源跟 worker 项目绑在一起。三者不是一条线上的同一个按钮，而是三种不同的落点。</p>
+<h3 id="08-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>Pages 是站点发布平台；Static Assets 是 Workers 的静态资源能力。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>Pages 适合前端站、文档站、框架站和 Git 驱动交付；Static Assets 适合 worker-first 项目。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>Pages 不适合继续承载越来越厚的请求时逻辑；Static Assets 不适合被当成文件存储系统。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Pages + Functions、Workers + Static Assets、Workers + R2、Workers + D1。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把 Pages 当成“只有静态托管”，或者把 Static Assets 当成另一个对象存储。</td>
+</tr>
+</tbody></table>
+<h3 id="08-先分清发布路径和运行时路径">先分清发布路径和运行时路径</h3><p>如果你最关心的是构建、预览、回滚和把前端站点稳定发出去，Pages 往往更顺手。它围绕站点交付去设计，读者一旦把它看成“Git 驱动的发布链路”，就很容易理解它的价值。</p>
+<p>如果你的项目从一开始就是请求逻辑先行，比如 API 驱动的应用、前后端边界很薄的工具、或者需要边缘判断的产品，Workers 往往更自然。这个时候 Static Assets 的意义就很大：静态资源不用再跟逻辑拆成两套系统。</p>
+<h3 id="08-什么时候该用，什么时候别用">什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你要发的是前端站、文档站、营销页、框架站。</td>
+<td>你要的是一个厚请求层，还继续把所有逻辑往 Pages 里堆。</td>
+</tr>
+<tr>
+<td>你想要 Git 提交即部署、预览、回滚和清晰的站点发布流程。</td>
+<td>你把 Static Assets 当长期文件仓库、业务附件仓库或对象存储。</td>
+</tr>
+<tr>
+<td>你的代码主要是站点交付，动态逻辑只是附带。</td>
+<td>你的核心问题其实是“请求时到底怎么做事”。</td>
+</tr>
+</tbody></table>
+<h3 id="08-pages、workers、static-assets-的关系">Pages、Workers、Static Assets 的关系</h3><table>
+<thead>
+<tr>
+<th>产品</th>
+<th>负责什么</th>
+<th>该怎么理解</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pages</td>
+<td>站点发布和全栈站点交付。</td>
+<td>更像发布平台，不是独立于 Workers 的另一套宇宙。</td>
+</tr>
+<tr>
+<td>Pages Functions</td>
+<td>站点里的动态逻辑。</td>
+<td>本质上还是 Workers 体系里的请求时代码。</td>
+</tr>
+<tr>
+<td>Workers</td>
+<td>通用请求运行时。</td>
+<td>适合把站点逻辑、鉴权、数据拼装放在一起。</td>
+</tr>
+<tr>
+<td>Static Assets</td>
+<td>Worker 项目里的静态资源。</td>
+<td>适合把页面、图片、脚本跟代码绑在同一个应用里。</td>
+</tr>
+</tbody></table>
+<h3 id="08-常见误解">常见误解</h3><ul>
+<li>误解一：Pages 只是静态网站托管。实际上它能覆盖更完整的站点交付流程。</li>
+<li>误解二：Workers + Static Assets 是 Pages 的重复版。其实它更偏请求逻辑优先的应用形态。</li>
+<li>误解三：Static Assets 可以替代文件存储。它只管应用资源，不管长期业务文件。</li>
+</ul>
+<h3 id="08-边界在哪里">边界在哪里</h3><ul>
+<li>Pages 解决“站点怎么发”。</li>
+<li>Workers 解决“请求时怎么做事”。</li>
+<li>Static Assets 解决“资源怎么跟代码一起发”。</li>
+</ul>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先判断你要的是站点发布，还是请求编排。前者优先看 Pages，后者优先看 Workers，资源跟应用绑定时再看 Static Assets。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://developers.cloudflare.com/workers/static-assets/">Workers Static Assets</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li>
+          <li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li><li><a href="https://developers.cloudflare.com/pages/functions/">Pages Functions</a></li><li><a href="https://developers.cloudflare.com/workers/static-assets/">Workers Static Assets</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li>
         </ul>
       </aside>
     
@@ -977,29 +1574,117 @@ a {
     <section class="chapter" id="chapter-09">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">09</span>R2，把文件放到哪里最顺手</h2>
+        <h2><span class="chapter-number">09</span>R2，文件放哪里最顺手</h2>
         <p class="chapter-en">R2, the Most Convenient Place for Files</p>
-        <p class="chapter-summary">说明 R2 适合放什么、和 D1 / Workers 怎么搭、以及它为什么更像对象存储而不是数据库或 CDN。</p>
+        <p class="chapter-summary">讲清 R2 适合放什么、和 D1 / Workers 怎么搭，以及它为什么是对象存储，不是数据库也不是缓存。</p>
       </header>
       <div class="chapter-body">
-        <p>如果你的问题是“文件放哪最合适”，R2 往往是 Cloudflare 里最先应该想到的那个答案。它的定位很直接：对象存储。也就是说，它适合放图片、视频、压缩包、导出文件、用户上传件、构建产物这些一眼就知道是“blob”的东西。</p>
-<p>很多人喜欢 R2，不只是因为它像存储桶，更因为它把“文件在别处，应用在这里”这件事处理得很顺。Workers 可以直接接它，Pages 也可以把站点资产和后端能力一起串起来；你不必把文件存储和请求处理拆成完全不同的世界。</p>
-<h3 id="09-先想文件，再想索引">先想文件，再想索引</h3><p>判断要不要用 R2，最好的顺序不是先问“它支持什么 API”，而是先问“我这个东西是不是文件”。如果答案是是，而且它被访问的方式更像按对象名读取、下载、上传、转发、归档，那 R2 基本就对路了。</p>
-<p>如果你需要的是查询条件、关联关系、事务、排序、筛选，那它就不是主角。R2 放的是文件，不是业务表；它解决的是存取和分发，不是关系建模。</p>
-<h3 id="09-和-workers、d1-的搭配最常见">和 Workers、D1 的搭配最常见</h3><p>真实项目里，R2 经常不是单独出现的。最常见的搭配是：Workers 负责鉴权、签名、转发和生成下载地址，R2 负责存文件，D1 负责存元数据。</p>
-<p>这个分工很实用。比如用户上传一张图片，真正的大文件进 R2，图片标题、归属、状态、时间戳这些轻量信息进 D1，最后由 Workers 把它们拼成一个完整的业务动作。这样你既不会把数据库塞满大对象，也不会把对象存储拿去干数据库该干的活。</p>
-<h3 id="09-它解决的不是“缓存”">它解决的不是“缓存”</h3><p>R2 和 CDN、Cache 不是一回事。它不是把内容临时放近一点而已，而是把文件作为持久对象存下来。这个区别很关键，因为很多误用都来自这里：有人看见“文件”，就把它想成缓存；有人看见“便宜”，就把它想成什么都能塞。</p>
-<p>R2 更适合做源文件、资产库、上传中心、导出文件池。真正要不要再配缓存，要看访问模式，而不是看你心里愿不愿意多开一个存储桶。</p>
-<h3 id="09-别这样用">别这样用</h3><p>别把 R2 当数据库。它没有关系型查询的手感，也不适合高频小字段写入、复杂事务和不断变更的业务状态。</p>
-<p>也别把它当成一个“万能文件夹”，把所有业务都往里堆。文件一旦需要频繁按条件查找、状态切换或者强一致协调，你就该把 D1 或 Durable Objects 拉进来。R2 负责安稳地放文件，别让它顺手背起整个业务系统。</p>
-<p>说到底，R2 的价值不在于它像不像传统云对象存储，而在于它让 Cloudflare 这条开发者主线里，文件和请求终于能放在同一侧一起想了。</p>
+        <p>如果你的问题是“文件放哪最合适”，R2 往往是 Cloudflare 里最先该看的答案。它的定位很直接：对象存储。也就是说，它适合放图片、视频、压缩包、导出文件、用户上传件、构建产物这些一眼就知道是 blob 的东西。</p>
+<p>很多人喜欢 R2，不只是因为它像存储桶，更因为它把“文件在别处，应用在这里”这件事处理得很顺。Workers 负责接住请求，R2 负责稳稳地放文件，D1 负责元数据。边界一旦分开，很多系统会立刻变清楚。</p>
+<h3 id="09-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>Cloudflare 的对象存储。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>图片、视频、附件、备份、导出包、上传件、构建产物。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>查询、关联、事务、热写状态、复杂业务建模。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers + R2、Workers + D1 + R2、Pages + R2。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把它当数据库、缓存，或者把它当成“万能文件夹”。</td>
+</tr>
+</tbody></table>
+<h3 id="09-它解决什么问题">它解决什么问题</h3><p>R2 解决的是文件存取和分发，不是关系建模。你只要开始按“这是一个对象吗”来思考，判断通常就会很快：</p>
+<ul>
+<li>是文件，就先看 R2。</li>
+<li>是结构化业务数据，就先看 D1。</li>
+<li>是热状态和协调，就先看 Durable Objects。</li>
+<li>是读多写少的键值配置，就先看 KV。</li>
+</ul>
+<p>R2 的强项在于把对象稳稳放住，再让 Workers 去决定谁能读、谁能写、什么时候下载、什么时候转发。</p>
+<h3 id="09-什么时候该用，什么时候别用">什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你要放的是文件、对象、二进制资源、归档包。</td>
+<td>你要的是查询、关联、事务或复杂条件筛选。</td>
+</tr>
+<tr>
+<td>你想把上传、下载、签名和权限控制放进 Workers。</td>
+<td>你想把频繁变化的业务状态直接塞进对象存储。</td>
+</tr>
+<tr>
+<td>你需要一个长期稳定的文件层。</td>
+<td>你其实是在找一个更聪明的数据库或协调层。</td>
+</tr>
+</tbody></table>
+<h3 id="09-r2、d1、kv-的边界">R2、D1、KV 的边界</h3><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>更该看谁</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>这是一个文件吗</td>
+<td>R2</td>
+<td>先按对象存。</td>
+</tr>
+<tr>
+<td>这是可查询的业务数据吗</td>
+<td>D1</td>
+<td>SQL 语义更顺手。</td>
+</tr>
+<tr>
+<td>这是读多写少的键值数据吗</td>
+<td>KV</td>
+<td>读取更轻。</td>
+</tr>
+<tr>
+<td>这是热状态和并发协调吗</td>
+<td>Durable Objects</td>
+<td>需要强一致控制点。</td>
+</tr>
+</tbody></table>
+<h3 id="09-常见误解">常见误解</h3><ul>
+<li>误解一：R2 就是缓存。不是，它是持久对象存储，缓存只是可选层。</li>
+<li>误解二：R2 就是数据库。不是，它没有关系型查询那套手感。</li>
+<li>误解三：R2 适合塞所有业务文件。不是，文件之外的元数据和状态应该分出去。</li>
+</ul>
+<h3 id="09-边界在哪里">边界在哪里</h3><ul>
+<li>R2 负责对象，不负责查询。</li>
+<li>R2 负责持久文件，不负责协调逻辑。</li>
+<li>R2 可以跟 Workers 组合得很顺，但不应该把业务系统的所有责任都揽过去。</li>
+</ul>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先判断你要处理的是文件还是数据。是文件就看 R2，是数据就看 D1，是状态协调就看 Durable Objects。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/pages/">Cloudflare Pages</a></li>
+          <li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li><li><a href="https://developers.cloudflare.com/r2/how-r2-works/">How R2 works</a></li><li><a href="https://developers.cloudflare.com/r2/data-access/public-buckets/">Public buckets</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li>
         </ul>
       </aside>
     
@@ -1009,28 +1694,111 @@ a {
     <section class="chapter" id="chapter-10">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">10</span>D1，什么时候适合用这类轻量数据库</h2>
+        <h2><span class="chapter-number">10</span>D1，什么时候该用轻量数据库</h2>
         <p class="chapter-en">D1, When a Lightweight Database Fits</p>
         <p class="chapter-summary">讲清 D1 的适用边界：它适合 SQL 语义和轻量业务状态，但不是拿来替代所有数据库系统。</p>
       </header>
       <div class="chapter-body">
-        <p>D1 最容易被误解成“Cloudflare 版数据库”，但这句话太粗了。更准确的说法是：它是一类托管的、无服务器的 SQLite 语义数据库，适合把轻量业务数据放在离应用很近的位置。</p>
+        <p>D1 最容易被误解成“Cloudflare 版数据库”，但这句话太粗了。更准确的说法是，它是一类托管的、无服务器的 SQLite 语义数据库，适合把轻量业务数据放在离应用很近的位置。</p>
 <p>这也意味着，D1 不是拿来替代所有数据库系统的。它真正擅长的，是让你在 Workers 主导的应用里，快速拥有一个可读、可写、足够顺手的结构化数据层，而不是逼你先搭一整套传统数据库架构。</p>
-<h3 id="10-先判断你要的到底是不是-sql">先判断你要的到底是不是 SQL</h3><p>如果你的数据天然就是表结构，有查询、有筛选、有少量关联，有时候还要跑事务，那 D1 会比“把东西全塞进 KV 或 R2”自然得多。你不用为了一个小型业务状态，去上重型数据库，也不用把本来就是结构化的数据硬扁成 JSON 文件。</p>
-<p>如果你的问题只是“存一个值”或者“放一个文件”，那 D1 反而不是第一选择。前者更像 KV，后者更像 R2。D1 适合的是那些明明是业务数据，却又没重到需要传统大数据库全套体操的场景。</p>
-<h3 id="10-它和-workers、r2、durable-objects-的位置">它和 Workers、R2、Durable Objects 的位置</h3><p>在 Cloudflare 的开发主线上，D1 常常负责“可查询的持久状态”。Workers 负责请求入口和业务流转，D1 负责结构化数据，R2 负责文件，Durable Objects 负责强协调和热状态。</p>
-<p>把这四个位置分清楚，很多设计会一下子变简单。用户资料、文章索引、订单摘要、配置记录这类数据，通常很适合放在 D1；头像、附件、导出包、二进制资源，则该去 R2；如果你是在做聊天房间、计数器、锁、实时协作，那就应该先看 Durable Objects。</p>
-<h3 id="10-d1-的价值在于“够用且贴近”">D1 的价值在于“够用且贴近”</h3><p>很多团队并不是一开始就需要大而全的数据库，他们真正缺的是一个不用折腾太多、却又保留 SQL 手感的数据层。D1 的意义就在这里：把常见业务的结构化数据处理得足够顺，减少你为了数据存储而单独维护一层复杂基础设施。</p>
-<p>这也是为什么它很适合和 Workers 绑在一起看。Workers 处理请求，D1 处理数据，二者之间的边界清楚，应用会比“所有逻辑都挤进一个后端”更轻。</p>
-<h3 id="10-别这样用">别这样用</h3><p>D1 不是用来硬扛写入洪峰的，也不是拿来做复杂分析仓库的。只要你的数据模型开始明显变大、写入模式变重、查询路径变复杂，就不要假设一个轻量数据库还能一直替你扛着。</p>
-<p>同样，别把 D1 当成“比 R2 更聪明的文件柜”或者“比 DO 更方便的状态机”。它的长处是 SQL 语义和轻量结构化数据，不是把所有状态问题都一把包住。能把这个边界看清，后面读 Durable Objects 就会顺很多。</p>
+<h3 id="10-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>Cloudflare 上的轻量 SQL 数据库。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>用户资料、文章索引、订单摘要、配置记录、轻量业务状态。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>大规模写入洪峰、复杂分析、重对象存储、强协调状态。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers + D1、Workers + D1 + R2、D1 + Durable Objects。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把它当成 KV、R2 或 DO 的替身。</td>
+</tr>
+</tbody></table>
+<h3 id="10-它到底解决什么问题">它到底解决什么问题</h3><p>如果你的数据天然是表结构，有查询、有筛选、有少量关联，偶尔还要跑事务，D1 会比把东西全塞进 KV 或 R2 自然得多。你不用为了一个小型业务状态去上重型数据库，也不用把原本就是结构化的数据硬扁成 JSON。</p>
+<p>D1 的价值不是“数据库更多”，而是“数据库够近”。它把常见业务的结构化数据留在 Cloudflare 这条主线上，和 Workers 一起形成一个很轻的应用骨架。</p>
+<h3 id="10-什么时候该用，什么时候别用">什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你的数据是表结构，查询模式清楚。</td>
+<td>你只是想存一个值或者放一个文件。</td>
+</tr>
+<tr>
+<td>你需要 SQL 手感，但不想引入一整套重数据库系统。</td>
+<td>你要承接高写入洪峰、复杂分析或超大的业务库。</td>
+</tr>
+<tr>
+<td>你想把业务数据和 Workers 直接绑定起来。</td>
+<td>你把 D1 当成更聪明的 R2，或者更方便的 DO。</td>
+</tr>
+</tbody></table>
+<h3 id="10-d1、kv、r2、durable-objects-的边界">D1、KV、R2、Durable Objects 的边界</h3><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>更该看谁</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>要存的是一个结构化记录</td>
+<td>D1</td>
+<td>SQL 语义更自然。</td>
+</tr>
+<tr>
+<td>要存的是一个对象或文件</td>
+<td>R2</td>
+<td>按对象存更合适。</td>
+</tr>
+<tr>
+<td>要存的是一个键值配置</td>
+<td>KV</td>
+<td>读取更轻，写入要求更低。</td>
+</tr>
+<tr>
+<td>要处理的是并发协调和热状态</td>
+<td>Durable Objects</td>
+<td>需要单点状态收口。</td>
+</tr>
+</tbody></table>
+<h3 id="10-常见误解">常见误解</h3><ul>
+<li>误解一：D1 可以直接替代所有数据库。不是，它只适合边界清楚、体量合适的场景。</li>
+<li>误解二：只要是数据，就应该放 D1。不是，文件先看 R2，状态协调先看 DO，轻配置先看 KV。</li>
+<li>误解三：D1 只是一层包装。不是，它是让 Workers 侧的结构化数据更顺手。</li>
+</ul>
+<h3 id="10-边界在哪里">边界在哪里</h3><ul>
+<li>D1 负责结构化数据，不负责文件。</li>
+<li>D1 负责轻量 SQL，不负责大规模分析仓库。</li>
+<li>D1 负责“够用且贴近”，不是“接管全部数据问题”。</li>
+</ul>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先看你的问题是不是表结构。如果是，D1 通常比硬塞 KV 或 R2 更对路；如果不是，就别让它背错责任。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li>
+          <li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li><li><a href="https://developers.cloudflare.com/d1/platform/limits/">D1 limits</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/r2/">Cloudflare R2</a></li>
         </ul>
       </aside>
     
@@ -1040,29 +1808,110 @@ a {
     <section class="chapter" id="chapter-11">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">11</span>Durable Objects，Cloudflare 最难但也最值钱的能力</h2>
-        <p class="chapter-en">Durable Objects, Cloudflare's Hardest and Most Valuable Primitive</p>
+        <h2><span class="chapter-number">11</span>Durable Objects，什么时候该把状态收拢起来</h2>
+        <p class="chapter-en">Durable Objects, When to Gather State</p>
         <p class="chapter-summary">解释 Durable Objects 为什么不是数据库也不是缓存，而是一种把共享状态和协调逻辑收拢到一起的原语。</p>
       </header>
       <div class="chapter-body">
-        <p>如果说 Workers 是 Cloudflare 的主舞台，那 Durable Objects 就是这条舞台上最容易让人卡住、但也最能拉开差距的那块能力。它不是数据库，也不是缓存，更不是给你装饰架构图用的高级名词。</p>
+        <p>如果说 Workers 是 Cloudflare 的主运行时，那 Durable Objects 就是这条主线里最容易让人卡住、但也最能拉开差距的能力。它不是数据库，也不是缓存，更不是给架构图贴标签的高级名词。</p>
 <p>它真正解决的问题只有一个：当很多请求必须围着同一份状态转，而且还不能乱序、不能打架、不能互相覆盖时，你需要一个明确的协调点。聊天房间、多人协作、实时通知、游戏房间、分布式锁、计数器、会话协调，这些东西都不是“读写表”那么简单。</p>
-<h3 id="11-先看它为什么存在">先看它为什么存在</h3><p>传统无状态函数最舒服的地方，在于每个请求都可以独立处理。但现实里的很多产品偏偏不是这样。总有人要在同一个房间里看见同一份在线状态，总有人要知道“这一步是不是已经发生过”，总有人要保证多个动作按一个顺序落地。</p>
-<p>Durable Objects 的价值就在这里。它把这类问题从“分布式系统里最难的部分”收回来，让你有一个可以围绕其状态编程的对象。很多本来要靠一堆外部锁、轮询和补偿逻辑才能凑出的东西，终于能自然地写出来。</p>
-<h3 id="11-它和-workers、d1、r2-的关系">它和 Workers、D1、R2 的关系</h3><p>Workers 负责接请求，Durable Objects 负责协调和热状态。你可以把它理解成：Workers 是入口，DO 是那个被请求反复敲门的小房间。</p>
-<p>它和 D1 的区别也要说清楚。D1 适合结构化数据和查询，DO 适合在线协调和状态一致性。很多系统会两者一起用：DO 处理“现在这一刻”的状态和顺序，D1 记录“最终沉淀下来的业务数据”；R2 则继续放文件和大对象。</p>
-<h3 id="11-什么时候应该想到它">什么时候应该想到它</h3><p>当你开始写“如果并发就会乱”的代码时，就该想 Durable Objects 了。比如两个用户同时改同一份文档，多个客户端同时往一个房间发消息，或者你需要把某个 key 的请求严格串行化，DO 往往比在普通 Workers 里硬补同步逻辑更省力，也更可靠。</p>
-<p>它的门槛高，不是因为概念难，而是因为它会逼你重新理解状态应该放哪里。很多人以前习惯把状态藏在数据库里、缓存里、队列里，到了 DO 这里才第一次意识到，协调本身也可以是一等公民。</p>
-<h3 id="11-别这样用">别这样用</h3><p>别把 Durable Objects 当成“更高级的数据库”。它并不适合拿来做大规模关系查询，也不适合当成长期批量存储的主仓库。那是 D1 或 R2 的活，不是它的活。</p>
-<p>也别把它当成“只要用了就一定更快”。DO 的价值在于一致性、顺序和协调，不在于什么场景都刷新性能。只有当你的问题本身就是共享状态和并发控制，Durable Objects 才会显得贵得值。</p>
-<p>如果说前面几章讲的是怎么把 Cloudflare 变成一个更顺手的平台，那这一章讲的就是它为什么不只是一个平台，而是能真正承接复杂状态的一套运行方式。读懂这一层，Cloudflare 才算真正开始进入主线。</p>
+<h3 id="11-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>Cloudflare 的状态协调原语。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>房间状态、会话协调、计数器、锁、实时协作、顺序敏感逻辑。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>复杂查询、大规模关系数据、长期批量存储。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers + Durable Objects、DO + D1、DO + R2。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把它当成“更高级的数据库”，或者把它当成“更快的缓存”。</td>
+</tr>
+</tbody></table>
+<h3 id="11-它为什么存在">它为什么存在</h3><p>传统无状态函数最舒服的地方，在于每个请求都可以独立处理。但现实里的很多产品偏偏不是这样。总有人要在同一个房间里看见同一份在线状态，总有人要知道这一步是不是已经发生过，总有人要保证多个动作按一个顺序落地。</p>
+<p>Durable Objects 的价值就在这里。它把这类问题从分布式系统里最难的部分收回来，让你围绕一个有身份的对象编程。很多本来要靠外部锁、轮询和补偿逻辑才能凑出来的东西，终于能自然地写出来。</p>
+<h3 id="11-什么时候该用，什么时候别用">什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你的问题是“同一份状态不能乱”。</td>
+<td>你的问题只是普通的 CRUD 或查询。</td>
+</tr>
+<tr>
+<td>你需要把某个 key 的请求严格串行化。</td>
+<td>你想把所有业务数据都塞进一个协调对象里。</td>
+</tr>
+<tr>
+<td>你要做聊天室、协作编辑、实时房间、计数器、锁。</td>
+<td>你把它当成更高级的数据库，期待它替你做复杂分析。</td>
+</tr>
+</tbody></table>
+<h3 id="11-它和相邻产品的关系">它和相邻产品的关系</h3><table>
+<thead>
+<tr>
+<th>产品</th>
+<th>关系</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Workers</td>
+<td>入口和请求编排层。</td>
+</tr>
+<tr>
+<td>D1</td>
+<td>结构化业务数据层，适合保存沉淀后的结果。</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>文件和大对象层。</td>
+</tr>
+<tr>
+<td>KV</td>
+<td>读多写少的键值层，不负责强协调。</td>
+</tr>
+<tr>
+<td>Queues</td>
+<td>异步消息层，不负责共享状态收口。</td>
+</tr>
+</tbody></table>
+<h3 id="11-常见误解">常见误解</h3><ul>
+<li>误解一：Durable Objects 是数据库。不是，它是协调状态的原语。</li>
+<li>误解二：只要用了 DO，系统就一定更快。不是，它的价值在一致性和顺序，不在所有场景的性能。</li>
+<li>误解三：DO 适合替代一切后端状态。不是，文件、关系数据、异步消息都应该留给更合适的产品。</li>
+</ul>
+<h3 id="11-边界在哪里">边界在哪里</h3><ul>
+<li>DO 负责收口共享状态，不负责大规模查询。</li>
+<li>DO 负责在线协调，不负责长期批量仓储。</li>
+<li>DO 的门槛高，不是因为概念难，而是因为它逼你重新想状态应该放哪。</li>
+</ul>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>只要你的问题开始出现“并发就会乱”，就该认真看 Durable Objects。它贵，但贵得有理由。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/durable-objects/">Cloudflare Durable Objects</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li>
+          <li><a href="https://developers.cloudflare.com/durable-objects/">Cloudflare Durable Objects</a></li><li><a href="https://developers.cloudflare.com/durable-objects/best-practices/rules-of-durable-objects/">Rules of Durable Objects</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></li>
         </ul>
       </aside>
     
@@ -1072,63 +1921,167 @@ a {
     <section class="chapter" id="chapter-12">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">12</span>KV、Queues、Workflows</h2>
-        <p class="chapter-en">KV, Queues, and Workflows</p>
-        <p class="chapter-summary">KV 负责读多写少的配置与状态，Queues 负责把同步请求和后台处理拆开，Workflows 负责把多步骤、可恢复的长任务做稳。</p>
+        <h2><span class="chapter-number">12</span>KV、Queues、Workflows，三种完全不同的后端活</h2>
+        <p class="chapter-en">KV, Queues, and Workflows, Three Very Different Backend Jobs</p>
+        <p class="chapter-summary">把 KV、Queues 和 Workflows 分开讲清楚：一个管读多写少的数据，一个管异步消息，一个管可恢复的长流程。</p>
       </header>
       <div class="chapter-body">
-        <p>很多人上 Cloudflare，最先学的是 Workers。再往后走，真正会卡住的往往不是计算，而是三件更琐碎的事，配置放哪，后台活怎么拆，长流程怎么不丢。</p>
+        <p>很多人上 Cloudflare，最先学的是 Workers。再往后走，真正会卡住的往往不是计算，而是三件更琐碎的事：配置放哪，后台活怎么拆，长流程怎么不丢。</p>
 <p>这时候，KV、Queues 和 Workflows 就会一起冒出来。它们名字都很短，但解决的问题完全不一样。最容易犯的错，是把它们都当成“后端存储”或者“任务系统”，然后开始乱塞。</p>
-<h3 id="12-121-先把三者分开看">12.1 先把三者分开看</h3><p>如果只用一句话概括：</p>
+<h3 id="12-主表">主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>KV</th>
+<th>Queues</th>
+<th>Workflows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>读多写少的键值层。</td>
+<td>异步消息层。</td>
+<td>可恢复的多步骤流程层。</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>配置、偏好、路由表、缓存型数据。</td>
+<td>通知、日志、批处理、第三方同步、后台任务。</td>
+<td>审批流、数据管道、AI 多步任务、需要暂停恢复的长流程。</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>事务、热写同一 key、复杂业务状态。</td>
+<td>共享状态协调、复杂流程编排。</td>
+<td>简单 fire-and-forget 任务。</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td>Workers + KV。</td>
+<td>Workers + Queues。</td>
+<td>Workers + Workflows。</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把 KV 当主库。</td>
+<td>把 Queues 当数据库或定时器。</td>
+<td>把 Workflows 当成“更慢的 Queue”。</td>
+</tr>
+</tbody></table>
+<h3 id="12-先把三者分开看">先把三者分开看</h3><p>这三者不应该互相替代。</p>
 <ul>
-<li>KV 是给读多写少的键值数据用的，像配置、用户偏好、路由表、缓存。</li>
-<li>Queues 是给异步消息用的，把当前请求和后续处理拆开。</li>
-<li>Workflows 是给需要持续很多步骤、还要能重试和暂停的流程用的。</li>
+<li>KV 负责“读什么快、写什么少”。</li>
+<li>Queues 负责“先收下来，再慢慢做”。</li>
+<li>Workflows 负责“后面的步骤要做稳，还要能继续跑”。</li>
 </ul>
-<p>Cloudflare 官方的产品关系其实很清楚。KV 追求的是全球低延迟读取，Queues 强调的是消息的异步处理和可靠投递，Workflows 则是把“流程”变成平台能力，而不是你自己在代码里硬扛重试、暂停和状态恢复。</p>
-<p>这三者不应该互相替代。</p>
-<h3 id="12-122-什么时候先用-kv">12.2 什么时候先用 KV</h3><p>KV 最适合的是那种很轻、很常读、很少改的数据。</p>
-<p>比如：</p>
-<ul>
-<li>网站配置开关</li>
-<li>用户显示偏好</li>
-<li>区域路由表</li>
-<li>A/B 测试配置</li>
-<li>一些边缘缓存型数据</li>
+<p>Cloudflare 官方把它们放在一起，不是因为它们相似，而是因为它们刚好覆盖了后端里最容易被混掉的三类活。</p>
+<h3 id="12-kv-什么时候该用，什么时候别用">KV 什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你要放的是网站配置、用户偏好、路由表、A/B 配置。</td>
+<td>你要做事务、强一致写入或复杂更新。</td>
+</tr>
+<tr>
+<td>你的访问模式是读多写少。</td>
+<td>你的热点 key 会被频繁改写。</td>
+</tr>
+<tr>
+<td>你想让 Worker 在边缘附近直接拿到一个轻量值。</td>
+<td>你想把它当主数据库。</td>
+</tr>
+</tbody></table>
+<h3 id="12-queues-什么时候该用，什么时候别用">Queues 什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你不想让用户请求一直等后台慢活。</td>
+<td>你想用它来保存共享状态。</td>
+</tr>
+<tr>
+<td>你要做通知、日志、批量同步、图片处理、风控后处理。</td>
+<td>你想拿它做完整流程控制。</td>
+</tr>
+<tr>
+<td>你接受消息消费要考虑幂等性。</td>
+<td>你希望它天然等于“只跑一次”。</td>
+</tr>
+</tbody></table>
+<h3 id="12-workflows-什么时候该用，什么时候别用">Workflows 什么时候该用，什么时候别用</h3><table>
+<thead>
+<tr>
+<th>该用</th>
+<th>别用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>你要处理能暂停、能重试、能等待外部事件的长流程。</td>
+<td>你只是想把一个简单任务异步抛出去。</td>
+</tr>
+<tr>
+<td>你要把多步动作做成平台级流程，而不是手写一堆补偿逻辑。</td>
+<td>你其实并不需要流程，只需要一个消息队列。</td>
+</tr>
+<tr>
+<td>你的任务会跨分钟、小时甚至更久。</td>
+<td>你的任务本身很短，而且没有状态恢复需求。</td>
+</tr>
+</tbody></table>
+<h3 id="12-三者怎么选">三者怎么选</h3><table>
+<thead>
+<tr>
+<th>你真正想解决的问题</th>
+<th>先看谁</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>读一个轻量配置</td>
+<td>KV</td>
+</tr>
+<tr>
+<td>把请求和后台工作拆开</td>
+<td>Queues</td>
+</tr>
+<tr>
+<td>把一个长任务做稳，失败后还能继续</td>
+<td>Workflows</td>
+</tr>
+<tr>
+<td>还要有结构化数据</td>
+<td>D1</td>
+</tr>
+<tr>
+<td>还要有强一致状态</td>
+<td>Durable Objects</td>
+</tr>
+</tbody></table>
+<h3 id="12-常见误解">常见误解</h3><ul>
+<li>误解一：KV、Queues、Workflows 都是“后端存储”。不是，它们分别是键值层、消息层和流程层。</li>
+<li>误解二：Workflows 只是更强的 Queues。不是，Queues 负责投递，Workflows 负责流程状态。</li>
+<li>误解三：KV 适合所有状态。不是，读多写少才是它的主场。</li>
 </ul>
-<p>它的价值在于快，尤其是读快。对边缘应用来说，这种快很有用，因为很多请求根本不值得绕去别的数据库。你把一个小配置放进 KV，Worker 就能在离用户更近的地方直接拿到。</p>
-<p>但别把 KV 想成“万能数据库”。它不是拿来做事务的，也不是拿来承接复杂写入逻辑的。它更像一个分发很广、读取很顺手的配置层。</p>
-<h3 id="12-123-queues-适合把请求切开">12.3 Queues 适合把请求切开</h3><p>Queues 解决的是另一个老问题，别让用户请求一直等后台慢活。</p>
-<p>很多动作表面上像“接口返回”，背后其实还有一串事情要做，发通知、写日志、同步第三方、生成报表、处理图片、跑风控。你如果都塞在同步请求里，接口就会越来越慢，失败也更难处理。</p>
-<p>Queue 的思路很简单，把这件事先收下来，再慢慢做。</p>
-<p>这对 Cloudflare 体系特别顺，因为你可以把接入、排队、消费都放在同一个平台里，不用先把消息系统搭得很重。但也正因为它轻，才更要注意消费者的幂等性。消息系统最怕的不是慢，最怕的是你以为它只会跑一次。</p>
-<h3 id="12-124-workflows-更像流程引擎">12.4 Workflows 更像流程引擎</h3><p>如果 Queue 解决的是“先收下来”，那 Workflows 解决的就是“把后面的步骤做稳”。</p>
-<p>Cloudflare 官方把 Workflows 定位成可持久化的多步骤应用，能自动重试、能暂停等待外部事件、还能持续分钟、小时甚至更久。这个定位很适合真正有流程感的任务。</p>
-<p>比如：</p>
-<ul>
-<li>上传文件后要先入库，再生成摘要，再等待人工审核，再发布</li>
-<li>注册流程里要发邮件、等确认、过期后再触发清理</li>
-<li>AI 任务里要依次拉取上下文、调用模型、检查结果、失败后再补偿</li>
+<h3 id="12-边界在哪里">边界在哪里</h3><ul>
+<li>KV 不负责强一致。</li>
+<li>Queues 不负责共享状态协调。</li>
+<li>Workflows 不负责简单消息投递。</li>
 </ul>
-<p>它和 Queues 的关系很像“前后两段”。Queues 负责把事情异步地送出去，Workflows 负责把送出去之后的整条路走完整。</p>
-<h3 id="12-125-这三者怎么搭最顺">12.5 这三者怎么搭最顺</h3><p>比较顺手的组合通常是这样：</p>
-<ol>
-<li>Worker 先接请求。</li>
-<li>需要快读的配置放 KV。</li>
-<li>需要异步处理的事件丢进 Queues。</li>
-<li>需要多步骤保证的任务交给 Workflows。</li>
-</ol>
-<p>如果你还在补数据层，可以再配上 D1 或 Durable Objects。D1 更像轻量关系库，Durable Objects 更像强一致的状态协调层。它们都不该被 KV 取代。</p>
-<p>Cloudflare 路线最适合的，是那些已经在边缘接请求、又想把配置、异步和长流程留在同一个平台上的团队。这样最省心。你不需要在不同云服务之间来回跳。</p>
-<h3 id="12-126-一个提醒">12.6 一个提醒</h3><p>这章最该记住的一点，是别把“能放进去”误认为“应该放进去”。</p>
-<p>KV 不是主库，Queues 不是定时器，Workflows 也不是所有后台任务的默认答案。真正稳的做法，是先看这件事到底是配置、异步消息，还是可恢复流程，再决定用哪一层。顺序错了，后面就会一直补洞。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先分清你要的是键值、消息，还是流程。顺序一错，后面就会一直补洞。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/kv/">Cloudflare Workers KV</a></li><li><a href="https://developers.cloudflare.com/kv/concepts/how-kv-works/">Workers KV concept</a></li><li><a href="https://developers.cloudflare.com/queues/">Cloudflare Queues</a></li><li><a href="https://developers.cloudflare.com/workflows/">Cloudflare Workflows</a></li><li><a href="https://developers.cloudflare.com/workers/platform/storage-options/">Workers storage options</a></li>
+          <li><a href="https://developers.cloudflare.com/kv/">Workers KV</a></li><li><a href="https://developers.cloudflare.com/kv/concepts/how-kv-works/">How KV works</a></li><li><a href="https://developers.cloudflare.com/queues/">Cloudflare Queues</a></li><li><a href="https://developers.cloudflare.com/workflows/">Cloudflare Workflows</a></li><li><a href="https://developers.cloudflare.com/workers/platform/storage-options/">Storage options</a></li>
         </ul>
       </aside>
     
@@ -1138,13 +2091,43 @@ a {
     <section class="chapter" id="chapter-13">
       <div class="part-badge">Part 4: AI 与浏览器能力 · AI and Browser Capabilities</div>
       <header class="chapter-head">
-        <h2><span class="chapter-number">13</span>Workers AI</h2>
-        <p class="chapter-en">Workers AI</p>
-        <p class="chapter-summary">Workers AI 适合把推理放到离业务最近的地方，尤其适合已经在 Cloudflare 上跑应用、又想省掉外部模型接入复杂度的场景。</p>
+        <h2><span class="chapter-number">13</span>Workers AI，Cloudflare 的推理层</h2>
+        <p class="chapter-en">Workers AI, Cloudflare's Inference Layer</p>
+        <p class="chapter-summary">Workers AI 是 Cloudflare 的推理层，不是控制台。它适合把模型调用贴近业务请求，但不负责检索、治理或流程编排。</p>
       </header>
       <div class="chapter-body">
-        <p>很多人第一次想把 AI 接进产品里，脑子里想的不是“我要做一个大模型平台”，而是更具体的事，摘要、分类、抽取、翻译、图片识别、客服辅助。</p>
-<p>Workers AI 就是冲着这种需求来的。它不是让你从零养一套模型基础设施，而是让你在 Cloudflare 的全球网络上直接调用推理能力，把 AI 放到离业务请求更近的地方。</p>
+        <p>很多人第一次想把 AI 接进产品里，脑子里想的不是“我要做一个大模型平台”，而是更具体的事，摘要、分类、抽取、翻译、图片理解、客服辅助。</p>
+<p>Workers AI 就是冲着这种需求来的。它不是让你从零养一套模型基础设施，而是让你在 Cloudflare 的网络上直接调用推理能力，把 AI 放到离业务请求更近的地方。</p>
+<p>它要解决的不是“我有没有一个 AI 平台”，而是“我能不能在同一条请求链路里，把推理先做掉，再把结果交回业务”。这也是为什么它更像推理层，不像控制层。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Workers AI</th>
+<th>不是它的职责</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>托管推理层，负责模型调用</td>
+<td>不是模型治理平台，也不是检索系统</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>摘要、分类、抽取、理解、轻量生成</td>
+<td>不适合拿来直接做知识库或工作流总控</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td><code>Workers + Workers AI + Vectorize + AI Gateway</code></td>
+<td>不是单独依赖一个模型名就能落地</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>以为它等于“Cloudflare 的 AI 总入口”</td>
+<td>真正的控制层在 <code>AI Gateway</code>，检索层在 <code>Vectorize</code></td>
+</tr>
+</tbody></table>
 <h3 id="13-131-它擅长的不是炫技，而是贴身">13.1 它擅长的不是炫技，而是贴身</h3><p>官方文档把 Workers AI 讲得很直接，serverless GPU、全球网络、从 Workers、Pages 或 API 调用，都在同一条线上。</p>
 <p>这件事的好处很实在：</p>
 <ul>
@@ -1166,7 +2149,43 @@ a {
 <h3 id="13-133-什么时候别硬上">13.3 什么时候别硬上</h3><p>这章也得说实话，Workers AI 不是所有 AI 项目的最优解。</p>
 <p>如果你要的是最前沿、最复杂、最强 reasoning 的模型，或者你对某一家模型供应商有非常明确的依赖，直接用对应厂商的 API 可能更稳。<br>如果你需要很强的私有模型定制、特别重的微调流程，Cloudflare 也不是你唯一的选择。</p>
 <p>它的强项是平台感，不是“所有模型都最强”。这两者差别很大。</p>
-<h3 id="13-134-和谁一起看最顺">13.4 和谁一起看最顺</h3><p>Workers AI 最好和这几样一起看：</p>
+<h3 id="13-134-它和控制层、检索层怎么分">13.4 它和控制层、检索层怎么分</h3><p>很多人会把 AI 产品混成一团，其实最简单的拆法是四层。</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>Cloudflare 里的代表</th>
+<th>负责什么</th>
+<th>读者该记住什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>推理层</td>
+<td>Workers AI</td>
+<td>生成答案、摘要、分类、抽取</td>
+<td>它负责“算”</td>
+</tr>
+<tr>
+<td>控制层</td>
+<td>AI Gateway</td>
+<td>缓存、限流、日志、重试、回退</td>
+<td>它负责“管”</td>
+</tr>
+<tr>
+<td>检索层</td>
+<td>Vectorize</td>
+<td>找上下文、召回相关片段</td>
+<td>它负责“找”</td>
+</tr>
+<tr>
+<td>应用编排层</td>
+<td>Agents SDK / Workflows</td>
+<td>状态、工具调用、长流程</td>
+<td>它负责“串”</td>
+</tr>
+</tbody></table>
+<p>Workers AI 只占第一层。它很重要，但它只是第一层。</p>
+<h3 id="13-135-和谁一起看最顺">13.5 和谁一起看最顺</h3><p>Workers AI 最好和这几样一起看：</p>
 <ul>
 <li>Workers，用来接请求和编排业务逻辑。</li>
 <li>Vectorize，用来做检索和上下文召回。</li>
@@ -1174,16 +2193,18 @@ a {
 <li>Agents SDK，用来做有状态 agent。</li>
 </ul>
 <p>如果你把它们拆开理解，就会觉得只是几个产品名；如果你把它们连起来看，才会发现 Cloudflare 想做的是一条从请求入口到推理到记忆的完整链路。</p>
-<h3 id="13-135-一个提醒">13.5 一个提醒</h3><p>别把 Workers AI 理解成“Cloudflare 上的免费 AI”。</p>
+<h3 id="13-136-一个提醒">13.6 一个提醒</h3><p>别把 Workers AI 理解成“Cloudflare 上的免费 AI”。</p>
 <p>它的定位是托管推理，不是无成本推理。模型 catalog 也会变，支持范围会变，具体能力和限制最好都按官方文档和当前产品页来判断。写产品方案的时候，尽量不要把某个具体模型名写死成架构前提。</p>
 <p>真正稳的方式，是先决定你需要的是哪类能力，再看 Workers AI 能不能满足；而不是先看到一个模型名字，就把整个产品路线贴上去。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>Workers AI 适合做离业务最近的推理层，不适合被当成 AI 总控台。先想清楚你要的是“算”“管”“找”还是“串”，再决定要不要把它放进链路里。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/workers-ai/">Cloudflare Workers AI</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/">AI Gateway</a></li><li><a href="https://developers.cloudflare.com/vectorize/">Vectorize</a></li><li><a href="https://developers.cloudflare.com/agents/">Agents docs</a></li>
+          <li><a href="https://developers.cloudflare.com/workers-ai/">Cloudflare Workers AI</a></li><li><a href="https://developers.cloudflare.com/workers-ai/platform/pricing/">Cloudflare Workers AI pricing</a></li><li><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/">AI Gateway</a></li><li><a href="https://developers.cloudflare.com/vectorize/">Vectorize</a></li><li><a href="https://developers.cloudflare.com/agents/">Agents docs</a></li>
         </ul>
       </aside>
     
@@ -1193,14 +2214,48 @@ a {
     <section class="chapter" id="chapter-14">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">14</span>Vectorize 和 AI Gateway</h2>
-        <p class="chapter-en">Vectorize and AI Gateway</p>
-        <p class="chapter-summary">Vectorize 负责语义检索和上下文召回，AI Gateway 负责把模型调用管起来。一个管“找得到”，一个管“用得稳”。</p>
+        <h2><span class="chapter-number">14</span>Vectorize 和 AI Gateway，检索层与控制层</h2>
+        <p class="chapter-en">Vectorize and AI Gateway, Retrieval and Control Layers</p>
+        <p class="chapter-summary">Vectorize 负责语义检索，AI Gateway 负责模型控制。一个管“找得到”，一个管“用得稳”。</p>
       </header>
       <div class="chapter-body">
         <p>这两个产品放在一起看最省事，因为它们正好卡在 AI 应用最常见的两道坎上。</p>
 <p>第一道坎是，模型不知道你的业务资料。第二道坎是，模型调用一多，成本、延迟、稳定性和安全性就开始乱。</p>
 <p>Vectorize 解决前半段，AI Gateway 解决后半段。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Vectorize</th>
+<th>AI Gateway</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>角色</td>
+<td>检索层，存和找向量</td>
+<td>控制层，管模型流量</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>语义搜索、RAG、推荐、分类、召回</td>
+<td>缓存、限流、日志、重试、fallback、DLP</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>直接当原文仓库或业务数据库</td>
+<td>直接替代模型供应商</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td><code>R2 / D1 + Vectorize + Workers AI</code></td>
+<td><code>Workers + AI Gateway + 外部模型</code></td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>以为它是知识库本体</td>
+<td>以为它是模型本身</td>
+</tr>
+</tbody></table>
 <h3 id="14-141-vectorize-不是知识库，它是检索层">14.1 Vectorize 不是知识库，它是检索层</h3><p>官方对 Vectorize 的描述很直白，向量数据库，适合语义搜索、推荐、分类、异常检测这类能力。它的核心不是“把文本存进去”，而是“把 embedding 存进去，再按相似度把相关内容捞出来”。</p>
 <p>这意味着它更像上下文找回器，而不是原始资料仓库。</p>
 <p>很多人会误会这一点，结果把整个文档硬塞成向量，然后指望它自己变聪明。其实不是。真正稳的做法是：</p>
@@ -1220,7 +2275,39 @@ a {
 <li>Guardrails 和 DLP，给 AI 流量加安全检查</li>
 </ul>
 <p>如果你同时接 OpenAI、Anthropic、DeepSeek 或别的供应商，AI Gateway 的价值会更明显。它把本来分散在各个 SDK 里的控制逻辑，收拢到一个地方。</p>
-<h3 id="14-143-这两个怎么配最自然">14.3 这两个怎么配最自然</h3><p>一个常见的 AI 应用链路可以这样搭：</p>
+<h3 id="14-143-它们为什么不在同一层">14.3 它们为什么不在同一层</h3><p>最容易犯的错，是把 Vectorize 和 AI Gateway 都叫成“AI 基础设施”，然后就开始混用。</p>
+<p>其实它们面对的是两类完全不同的问题：</p>
+<table>
+<thead>
+<tr>
+<th>问题</th>
+<th>该看谁</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型不知道业务上下文</td>
+<td>Vectorize</td>
+<td>你缺的是召回，不是网关</td>
+</tr>
+<tr>
+<td>模型调用太散、太贵、太难审计</td>
+<td>AI Gateway</td>
+<td>你缺的是控制，不是检索</td>
+</tr>
+<tr>
+<td>回答需要真实业务资料支撑</td>
+<td>Vectorize + 原始存储</td>
+<td>先找到上下文，再去问模型</td>
+</tr>
+<tr>
+<td>需要统一多家模型入口</td>
+<td>AI Gateway</td>
+<td>先管入口，再谈模型能力</td>
+</tr>
+</tbody></table>
+<p>这就是橙皮书里最该讲透的地方：一个负责“找”，一个负责“管”。</p>
+<h3 id="14-144-这两个怎么配最自然">14.4 这两个怎么配最自然</h3><p>一个常见的 AI 应用链路可以这样搭：</p>
 <ol>
 <li>原始资料进 R2 或 D1。</li>
 <li>资料切片后生成 embeddings。</li>
@@ -1230,7 +2317,7 @@ a {
 <li>模型调用走 AI Gateway，统一做缓存、限流和审计。</li>
 </ol>
 <p>这样拆完，你就不会把所有问题都压在模型本身上。</p>
-<h3 id="14-144-什么时候-cloudflare-这条路最划算">14.4 什么时候 Cloudflare 这条路最划算</h3><p>如果你的应用本来就在 Cloudflare 上，或者你想把 AI 调用也收进同一个边缘平台，这条路很顺。</p>
+<h3 id="14-145-什么时候-cloudflare-这条路最划算">14.5 什么时候 Cloudflare 这条路最划算</h3><p>如果你的应用本来就在 Cloudflare 上，或者你想把 AI 调用也收进同一个边缘平台，这条路很顺。</p>
 <p>尤其在这几类场景里更明显：</p>
 <ul>
 <li>有 RAG 需求</li>
@@ -1240,16 +2327,18 @@ a {
 <li>有全球用户，想少一点跨地域抖动</li>
 </ul>
 <p>这时 Vectorize 和 AI Gateway 放在一起，会比单独拼一个外部检索服务加一层自建代理省心很多。</p>
-<h3 id="14-145-一个提醒">14.5 一个提醒</h3><p>别把向量检索当成真理，也别把 Gateway 当成魔法。</p>
+<h3 id="14-146-一个提醒">14.6 一个提醒</h3><p>别把向量检索当成真理，也别把 Gateway 当成魔法。</p>
 <p>Vectorize 只能帮你找近似相关内容，不会替你判断答案对不对。AI Gateway 能帮你控流和控险，但它不能替你保证模型回答永远正确。<br>如果你的数据需要强过滤、强结构化查询，还是得回到 D1、R2 或别的业务存储。<br>如果你的模型调用本来就很简单，只有一个供应商、没有审计需求、也不在乎控制面，多加一层 Gateway 也未必值。</p>
 <p>这两个产品都很有用，但都不是默认必选项。它们适合的是已经开始认真经营 AI 业务的人，不是刚试水的 demo。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>Vectorize 负责把相关内容找出来，AI Gateway 负责把模型调用管起来。先把“找”和“管”分开，系统就不会乱。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/vectorize/">Cloudflare Vectorize</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/">Cloudflare AI Gateway features</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/guardrails/">Cloudflare AI Gateway guardrails</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/dlp/">Cloudflare AI Gateway DLP</a></li><li><a href="https://developers.cloudflare.com/workers-ai/">Cloudflare Workers AI</a></li>
+          <li><a href="https://developers.cloudflare.com/vectorize/">Cloudflare Vectorize</a></li><li><a href="https://developers.cloudflare.com/vectorize/platform/limits/">Vectorize limits</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/">Cloudflare AI Gateway</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/">Cloudflare AI Gateway features</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/guardrails/">Cloudflare AI Gateway guardrails</a></li><li><a href="https://developers.cloudflare.com/ai-gateway/features/dlp/">Cloudflare AI Gateway DLP</a></li><li><a href="https://developers.cloudflare.com/workers-ai/">Cloudflare Workers AI</a></li>
         </ul>
       </aside>
     
@@ -1259,13 +2348,43 @@ a {
     <section class="chapter" id="chapter-15">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">15</span>Agents SDK</h2>
-        <p class="chapter-en">Agents SDK</p>
-        <p class="chapter-summary">Agents SDK 把有状态 agent 的核心问题收进 Cloudflare 平台里，尤其适合要记忆、要工具调用、要实时连接的应用。</p>
+        <h2><span class="chapter-number">15</span>Agents SDK，把 Agent 状态和工具接起来</h2>
+        <p class="chapter-en">Agents SDK, Where Agent State and Tools Meet</p>
+        <p class="chapter-summary">Agents SDK 是有状态 agent 的应用编排层，不是模型层。它适合记忆、工具调用、实时连接和长流程协作。</p>
       </header>
       <div class="chapter-body">
         <p>Agents SDK 是 Cloudflare 在 AI 这条线里最容易让人产生误解的产品之一。</p>
 <p>很多人一看到 agent，就会先想到聊天机器人。但 Cloudflare 讲的不是一个聊天框，而是一个能记住状态、能调用工具、能维持连接、还能和其他流程协作的应用单元。</p>
+<p>它不是模型层，也不是简单的 UI 层。更准确地说，它是把 agent 真正跑起来的编排层。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Agents SDK</th>
+<th>它不是</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>有状态 agent 的应用编排层</td>
+<td>不是模型本身，也不是纯聊天壳</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>长会话、工具调用、人工介入、实时状态</td>
+<td>不适合只做一次性文本生成</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td><code>Workers + Durable Objects + Agents SDK + AI Gateway + Vectorize</code></td>
+<td>不需要把所有任务都塞进 agent</td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>把 agent 当成“更高级的 prompt”</td>
+<td>真正的难点在状态、连接和边界</td>
+</tr>
+</tbody></table>
 <h3 id="15-151-它为什么适合放在-cloudflare">15.1 它为什么适合放在 Cloudflare</h3><p>官方文档说得很清楚，Agents 运行在 Durable Objects 上。这个细节很重要。</p>
 <p>Durable Objects 给了 agent 三样东西：</p>
 <ul>
@@ -1287,7 +2406,42 @@ a {
 <h3 id="15-153-什么时候别急着上">15.3 什么时候别急着上</h3><p>如果你只是想做一个简单的聊天接口，或者一个批处理脚本，Agents SDK 可能有点重。</p>
 <p>Cloudflare 的 agent 路线，强在状态化和实时性，不是强在“任何 AI 场景都要套一层 agent”。</p>
 <p>你要是本来就只有单轮调用，没有工具，没有会话状态，也没有异步协作，直接用 Worker 或 Workflow 反而更清爽。不要为了显得现代，就把简单问题做复杂。</p>
-<h3 id="15-154-怎么和别的产品搭">15.4 怎么和别的产品搭</h3><p>比较自然的搭配方式是：</p>
+<h3 id="15-154-它和别的产品怎么分工">15.4 它和别的产品怎么分工</h3><p>先把层次分清，整个链路会顺很多。</p>
+<table>
+<thead>
+<tr>
+<th>层</th>
+<th>产品</th>
+<th>负责什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>模型层</td>
+<td>Workers AI / 外部模型</td>
+<td>生成内容</td>
+</tr>
+<tr>
+<td>检索层</td>
+<td>Vectorize</td>
+<td>找上下文</td>
+</tr>
+<tr>
+<td>控制层</td>
+<td>AI Gateway</td>
+<td>管流量、成本和安全</td>
+</tr>
+<tr>
+<td>状态编排层</td>
+<td>Agents SDK</td>
+<td>维持记忆、连接和工具调用</td>
+</tr>
+<tr>
+<td>长流程层</td>
+<td>Workflows</td>
+<td>负责等待、重试和跨步骤推进</td>
+</tr>
+</tbody></table>
+<p>比较自然的搭配方式是：</p>
 <ul>
 <li>Workers 负责入口和业务路由。</li>
 <li>Workers AI 负责默认模型推理。</li>
@@ -1297,16 +2451,47 @@ a {
 <li>Agents SDK 负责前台交互和状态。</li>
 </ul>
 <p>换个说法，Agent 管的是“我和用户怎么持续对话、怎么调用工具”，Workflow 管的是“这件事怎么稳稳做完”。</p>
-<h3 id="15-155-一个提醒">15.5 一个提醒</h3><p>不要把 agent 的记忆当成系统真相。</p>
+<h3 id="15-155-官方-agent-工具箱也值得一起看">15.5 官方 agent 工具箱也值得一起看</h3><p>如果你不是在“从零手写一个 agent 产品”，而是在用 Claude Code、Codex、Cursor 这类 agent 帮你开发 Cloudflare 应用，那 <code>cloudflare/skills</code> 这个官方仓库很值得一看。</p>
+<p>它的价值不在于再讲一遍文档，而在于把 Cloudflare 的平台知识整理成 agent 能直接加载的技能包。官方 README 里列得很清楚，这个仓库一方面提供 <code>cloudflare</code>、<code>agents-sdk</code>、<code>durable-objects</code>、<code>wrangler</code>、<code>workers-best-practices</code>、<code>web-perf</code> 这类上下文技能，另一方面也带了 Cloudflare 的 remote MCP servers，比如 <code>cloudflare-api</code>、<code>cloudflare-docs</code>、<code>cloudflare-bindings</code>、<code>cloudflare-builds</code> 和 <code>cloudflare-observability</code>。</p>
+<p>对开发者来说，这意味着两件事：</p>
+<table>
+<thead>
+<tr>
+<th>你在做什么</th>
+<th><code>cloudflare/skills</code> 帮你省什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>用 agent 写 Workers / Pages / Agents SDK</td>
+<td>少走 API 和产品边界的弯路</td>
+</tr>
+<tr>
+<td>查 Cloudflare 文档</td>
+<td>不用每次都手动翻完整文档站</td>
+</tr>
+<tr>
+<td>调试绑定、构建和观测问题</td>
+<td>可以直接走官方 MCP server 的入口</td>
+</tr>
+<tr>
+<td>做 MCP server 或 AI agent</td>
+<td>有现成的 Cloudflare 官方技能和命令套路可参考</td>
+</tr>
+</tbody></table>
+<p>它还带了两个很实用的命令入口：一个偏 <code>build agent</code>，一个偏 <code>build MCP</code>。如果你的工作流本来就围绕 agent 开发，装上它通常比纯靠通用 coding agent 更顺。</p>
+<p>更重要的是，这个仓库本身也说明了一件事：Cloudflare 已经不只是给人写应用，也开始认真给 agent 写“如何更准确地使用 Cloudflare”的说明层。</p>
+<h3 id="15-156-一个提醒">15.6 一个提醒</h3><p>不要把 agent 的记忆当成系统真相。</p>
 <p>Agent 的状态适合承载交互过程，不适合替代业务主库。真正重要的数据，还是应该落到你该落的地方，比如 D1、R2、外部数据库，或者更合适的系统里。<br>还有一个常见坑，是把工具开放得太大。agent 一旦什么都能碰，出错的也会更多。工具面越小，系统越可控。</p>
 <p>这也是我觉得 Cloudflare 这条路线最像样的地方。它不是单独卖一个“会聊天的壳”，而是把 agent 真正会碰到的状态、连接和流程问题，一起放进了平台里。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>Agents SDK 适合做“能持续工作的 agent”，<code>cloudflare/skills</code> 适合让开发 agent 更快理解 Cloudflare。前者是应用编排层，后者是开发辅助层，不要混成一个东西。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/agents/">Cloudflare Agents docs</a></li><li><a href="https://developers.cloudflare.com/agents/api-reference/">Agents API reference</a></li><li><a href="https://developers.cloudflare.com/agents/concepts/what-are-agents/">Agents concepts</a></li><li><a href="https://developers.cloudflare.com/durable-objects/">Cloudflare Durable Objects</a></li><li><a href="https://developers.cloudflare.com/workflows/">Cloudflare Workflows</a></li>
+          <li><a href="https://developers.cloudflare.com/agents/">Cloudflare Agents docs</a></li><li><a href="https://developers.cloudflare.com/agents/api-reference/">Agents API reference</a></li><li><a href="https://developers.cloudflare.com/agents/concepts/what-are-agents/">Agents concepts</a></li><li><a href="https://developers.cloudflare.com/durable-objects/">Cloudflare Durable Objects</a></li><li><a href="https://developers.cloudflare.com/workflows/">Cloudflare Workflows</a></li><li><a href="https://github.com/cloudflare/skills">Cloudflare Skills repository</a></li>
         </ul>
       </aside>
     
@@ -1318,12 +2503,46 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">16</span>Browser Run 和 Turnstile</h2>
         <p class="chapter-en">Browser Run and Turnstile</p>
-        <p class="chapter-summary">Browser Run 负责跑浏览器和自动化，Turnstile 负责在入口处挡住机器流量。一个帮你动手，一个帮你拦门。</p>
+        <p class="chapter-summary">Browser Run 负责执行浏览器任务，Turnstile 负责守住入口。一个是执行层，一个是入口层。</p>
       </header>
       <div class="chapter-body">
         <p>这一章放在一起写，其实很顺。</p>
 <p>Browser Rendering 现在官方已经改叫 Browser Run 了，意思也更直白，跑一个真正的浏览器；Turnstile 则是反过来，站在你的网站入口上，判断来的人是不是机器。</p>
 <p>一个负责“去做”，一个负责“去挡”。</p>
+<table>
+<thead>
+<tr>
+<th>维度</th>
+<th>Browser Run</th>
+<th>Turnstile</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>角色</td>
+<td>浏览器执行层</td>
+<td>入口防护层</td>
+</tr>
+<tr>
+<td>最适合</td>
+<td>自动化、抓取、测试、内容生成</td>
+<td>登录、注册、评论、表单、防刷</td>
+</tr>
+<tr>
+<td>不适合</td>
+<td>当成普通 API 计算层</td>
+<td>当成完整风控平台</td>
+</tr>
+<tr>
+<td>常见组合</td>
+<td><code>Workers + Browser Run</code></td>
+<td><code>Pages / Workers + Turnstile</code></td>
+</tr>
+<tr>
+<td>最容易误解</td>
+<td>以为它只是“云上的 Playwright”</td>
+<td>以为它就是传统验证码</td>
+</tr>
+</tbody></table>
 <h3 id="16-161-browser-run-适合做什么">16.1 Browser Run 适合做什么</h3><p>官方现在把 Browser Run 定位成在 Cloudflare 全球网络上运行 headless Chrome，主要场景是自动化、抓取、测试、内容生成。</p>
 <p>它有两个常见用法：</p>
 <ul>
@@ -1331,7 +2550,27 @@ a {
 <li>Browser Sessions，通过 Puppeteer、Playwright、CDP 直接控制浏览器。</li>
 </ul>
 <p>如果你的需求是让系统像浏览器一样去看网页、点按钮、拿内容、生成文档，Browser Run 很合适。<br>如果你只是本地写一个脚本偶尔跑一下，很多时候本地 Playwright 就够了，不一定非要上 Cloudflare。</p>
-<h3 id="16-162-turnstile-解决的不是“验证码”，而是入口摩擦">16.2 Turnstile 解决的不是“验证码”，而是入口摩擦</h3><p>Turnstile 的设计比老式验证码轻很多。它的流程也很明确，前端挂 widget，服务端拿 token 去 Siteverify 验证。</p>
+<h3 id="16-162-browser-run-的两种用法">16.2 Browser Run 的两种用法</h3><table>
+<thead>
+<tr>
+<th>用法</th>
+<th>适合的动作</th>
+<th>你会得到什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Quick Actions</td>
+<td>截图、PDF、抓取、简单转换</td>
+<td>快速完成单步任务</td>
+</tr>
+<tr>
+<td>Browser Sessions</td>
+<td>登录、点按钮、填表、长交互</td>
+<td>完整控制一个浏览器会话</td>
+</tr>
+</tbody></table>
+<p>Browser Run 不是只给测试用，它也能给自动化 agent、内容抓取、批量检查和网页工作流提供真正的浏览器环境。</p>
+<h3 id="16-163-turnstile-解决的不是“验证码”，而是入口摩擦">16.3 Turnstile 解决的不是“验证码”，而是入口摩擦</h3><p>Turnstile 的设计比老式验证码轻很多。它的流程也很明确，前端挂 widget，服务端拿 token 去 Siteverify 验证。</p>
 <p>官方还特意强调了一点，Turnstile 是独立服务，不要求你的网站一定经过 Cloudflare 代理。也就是说，你可以把它当成一个跨部署环境都能用的 bot 防护层。</p>
 <p>这让它很适合：</p>
 <ul>
@@ -1342,26 +2581,56 @@ a {
 <li>其他容易被滥用的入口</li>
 </ul>
 <p>它的价值不是把用户拦得很痛，而是尽量少打扰正常人。</p>
-<h3 id="16-163-这两个产品怎么一起理解">16.3 这两个产品怎么一起理解</h3><p>很多人会把它们混成“浏览器自动化和反爬”，其实不是。</p>
+<h3 id="16-164-turnstile-的几种-widget-方式">16.4 Turnstile 的几种 widget 方式</h3><table>
+<thead>
+<tr>
+<th>类型</th>
+<th>交互感</th>
+<th>适合谁</th>
+<th>你该记住什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Managed</td>
+<td>最轻</td>
+<td>大多数站点</td>
+<td>默认方案，通常最省事</td>
+</tr>
+<tr>
+<td>Non-interactive</td>
+<td>很轻</td>
+<td>想减少干扰的站点</td>
+<td>尽量少打扰用户</td>
+</tr>
+<tr>
+<td>Invisible</td>
+<td>最轻</td>
+<td>想把摩擦压到最低的入口</td>
+<td>不要以为看不见就等于不验证</td>
+</tr>
+</tbody></table>
+<h3 id="16-165-这两个产品怎么一起理解">16.5 这两个产品怎么一起理解</h3><p>很多人会把它们混成“浏览器自动化和反爬”，其实不是。</p>
 <ul>
 <li>Browser Run 是给你自己或你的 agent 用的浏览器。</li>
 <li>Turnstile 是给访问你网站的人用的门禁。</li>
 </ul>
 <p>前者帮你提高自动化能力，后者帮你降低垃圾流量和滥用。</p>
 <p>如果你正在做 AI agent 或自动化系统，这个组合尤其有意思。Browser Run 可以让 agent 去执行网页任务，Turnstile 则可以保护你的用户入口不被机器刷爆。</p>
-<h3 id="16-164-什么时候-cloudflare-这条路更合适">16.4 什么时候 Cloudflare 这条路更合适</h3><p>如果你本来就在 Cloudflare 上部署应用，或者你需要把浏览器自动化接进 Workers、Agents、内容抓取、测试流水线，这条路很顺手。</p>
+<h3 id="16-166-什么时候-cloudflare-这条路更合适">16.6 什么时候 Cloudflare 这条路更合适</h3><p>如果你本来就在 Cloudflare 上部署应用，或者你需要把浏览器自动化接进 Workers、Agents、内容抓取、测试流水线，这条路很顺手。</p>
 <p>Turnstile 也一样。如果你想要的是低摩擦、云端托管、前后端都能清楚理解的 bot 防护，Turnstile 比自己拼一套复杂风控更轻。</p>
 <p>但如果你已经有一套很成熟的浏览器农场、内部抓取平台，或者已有强风控体系，那就不一定值得全换。Cloudflare 这里更像是一个好上手、好集成的选项，不是唯一选项。</p>
-<h3 id="16-165-一个提醒">16.5 一个提醒</h3><p>这章最重要的提醒有两个。</p>
+<h3 id="16-167-一个提醒">16.7 一个提醒</h3><p>这章最重要的提醒有两个。</p>
 <p>第一，Turnstile 一定要做服务端验证，只挂前端 widget 是不完整的。<br>第二，Browser Run 不是无限制浏览器资源，名字虽然改了，浏览器自动化的成本、并发和权限问题还是要认真看文档。</p>
 <p>更直白一点，Browser Run 负责把浏览器搬到云边，Turnstile 负责把门守住。两者都很好用，但都不是“开了就完事”的那种产品。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>Browser Run 是执行层，Turnstile 是入口层。一个让你的系统能动起来，一个让你的入口别被刷烂。</p>
+</blockquote>
 
       </div>
       
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/browser-run/">Cloudflare Browser Run</a></li><li><a href="https://developers.cloudflare.com/browser-run/cdp/">Browser Run CDP</a></li><li><a href="https://developers.cloudflare.com/browser-run/features/live-view/">Browser Run live view</a></li><li><a href="https://developers.cloudflare.com/turnstile/get-started/">Cloudflare Turnstile get started</a></li><li><a href="https://developers.cloudflare.com/turnstile/turnstile-analytics/token-validation/">Turnstile token validation</a></li>
+          <li><a href="https://developers.cloudflare.com/browser-run/">Cloudflare Browser Run</a></li><li><a href="https://developers.cloudflare.com/browser-run/pricing/">Browser Run pricing</a></li><li><a href="https://developers.cloudflare.com/browser-run/limits/">Browser Run limits</a></li><li><a href="https://developers.cloudflare.com/browser-run/cdp/">Browser Run CDP</a></li><li><a href="https://developers.cloudflare.com/browser-run/features/live-view/">Browser Run live view</a></li><li><a href="https://developers.cloudflare.com/turnstile/get-started/">Cloudflare Turnstile get started</a></li><li><a href="https://developers.cloudflare.com/turnstile/concepts/widget/">Turnstile widgets</a></li><li><a href="https://developers.cloudflare.com/turnstile/plans/">Turnstile plans</a></li><li><a href="https://developers.cloudflare.com/turnstile/turnstile-analytics/token-validation/">Turnstile token validation</a></li>
         </ul>
       </aside>
     
@@ -1373,38 +2642,116 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">17</span>Cloudflare 上常见的 4 种应用拼法</h2>
         <p class="chapter-en">Four Common Application Shapes on Cloudflare</p>
-        <p class="chapter-summary">不要先问哪个产品最强，先看你的应用该怎么拼：静态前台、边缘 API、文件型应用，还是状态型系统。</p>
+        <p class="chapter-summary">先看你的应用是哪一种形状，再决定 Pages、Workers、R2、D1、Durable Objects、Queues、Workflows 怎么拼。</p>
       </header>
       <div class="chapter-body">
-        <p>很多人学 Cloudflare 的顺序是反的：先问“它有哪些产品”，再问“我该把什么放进去”。更顺的方式其实是先看应用形状。只要形状对了，产品拼法就顺；形状不对，单个产品再强也会被你用得很拧巴。</p>
-<h3 id="17-171-第一种拼法：站点先上，逻辑后补">17.1 第一种拼法：站点先上，逻辑后补</h3><p>这是最常见的起点。先把网站、文档站、活动页、博客或者控制台挂到 Pages 上，先让内容稳定发出去。等你需要表单、鉴权回调、Webhook、轻量 API 的时候，再慢慢接 Workers 或 Pages Functions。</p>
-<p>这类拼法的好处是节奏很轻。你不用一开始就决定完整后端拓扑，也不用先把所有服务都拆开。很多独立开发者真正需要的，只是一个能快速上线、能加一点逻辑、能随时改的前台。</p>
-<p>这也是 Cloudflare 最像“先让你动起来”的地方。它不是逼你先完成一套平台工程，而是允许你先把站上线，再补功能。</p>
-<h3 id="17-172-第二种拼法：边缘-api-轻量数据">17.2 第二种拼法：边缘 API + 轻量数据</h3><p>当你的产品从静态站变成真正的 Web 应用，最常见的下一步就是给前台补一个边缘 API。Workers 负责请求处理、路由、鉴权、聚合外部服务；D1 负责轻量关系数据；R2 负责文件和对象；有些场景再加一点 KV、Queues 或 Workflows。</p>
-<p>这套拼法最适合“业务逻辑不重，但交互很多”的系统。比如内容后台、轻 SaaS、自动化工具、管理面板、带登录的产品主页。它的关键不在于把每一层都做得很厚，而在于把最常用的链路压短。</p>
-<p>一个比较实用的判断是：如果你的应用大部分请求都只是读写少量状态，且每次请求都离用户很近，那么 Cloudflare 这套边缘 API 模式通常很好用。</p>
-<h3 id="17-173-第三种拼法：文件、静态站点和前台资源分开">17.3 第三种拼法：文件、静态站点和前台资源分开</h3><p>很多系统不是“纯应用”，而是“内容 + 文件 + 少量逻辑”的混合体。这个时候最容易犯的错，是把所有东西都塞进同一个后端里。</p>
-<p>更自然的做法是拆开：</p>
+        <p>很多人学 Cloudflare 的顺序是反的：先背产品名，再问自己该把什么放进去。更顺的办法不是先选工具，而是先看应用形状。形状对了，拼法就顺；形状不对，单个产品再强也会被你用得很拧巴。</p>
+<h3 id="17-171-先看主表">17.1 先看主表</h3><table>
+<thead>
+<tr>
+<th>形状</th>
+<th>定位</th>
+<th>最适合</th>
+<th>不适合</th>
+<th>常见组合</th>
+<th>最容易误解</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>站点先上线，逻辑后补</td>
+<td>先把页面和内容发出去，再慢慢加功能。</td>
+<td>文档站、活动页、博客、控制台、营销站。</td>
+<td>一开始就要复杂后端编排的系统。</td>
+<td>Pages + Workers。</td>
+<td>Pages 不只是静态托管，但也不是“必须先搭完整后端”。</td>
+</tr>
+<tr>
+<td>边缘 API + 轻量数据</td>
+<td>用一个离用户近的接口层把业务跑起来。</td>
+<td>轻 SaaS、内容后台、自动化工具、带登录的产品页。</td>
+<td>重事务、重写入、长事务系统。</td>
+<td>Workers + D1 + R2。</td>
+<td>Workers 不是数据库，D1 也不是缓存层。</td>
+</tr>
+<tr>
+<td>文件和资源分层</td>
+<td>把对象、前台资源和业务逻辑分开。</td>
+<td>图片、附件、导出包、媒体分发。</td>
+<td>把所有东西塞进一个后端。</td>
+<td>Pages + R2 + Workers。</td>
+<td>R2 不是关系数据库。</td>
+</tr>
+<tr>
+<td>状态和并发收口</td>
+<td>把一份状态交给一个可协调的地方。</td>
+<td>聊天、协作、房间、计数、锁、会话协调。</td>
+<td>纯无状态请求处理。</td>
+<td>Workers + Durable Objects。</td>
+<td>Durable Objects 不是“另一个存储桶”，而是状态协调原语。</td>
+</tr>
+</tbody></table>
+<h3 id="17-172-这四种拼法到底解决什么">17.2 这四种拼法到底解决什么</h3><p>Cloudflare 真正擅长的，不是把所有后端问题都变轻，而是把“入口、分发、文件、状态、异步”拆到各自更合适的位置。</p>
 <ul>
-<li>页面和前端资源走 Pages。</li>
-<li>图片、导出包、附件、视频切片这类对象走 R2。</li>
-<li>真正需要执行的逻辑走 Workers。</li>
+<li>Pages 负责把站点和前台先发出去。</li>
+<li>Workers 负责请求处理、API、鉴权、聚合和胶水逻辑。</li>
+<li>R2 负责对象、附件、导出包和大文件。</li>
+<li>D1 负责轻量关系数据。</li>
+<li>Durable Objects 负责串行化状态和并发协调。</li>
+<li>Queues 负责把慢任务移出主请求。</li>
+<li>Workflows 负责把多步骤流程接住并记住进度。</li>
 </ul>
-<p>这么拆的好处很直接。内容分发和对象存储各做各的事，缓存策略也更清楚。你不会因为想存一张图，就把数据库和文件服务绑成一团，也不会因为要做一次导出，就把主应用压成重量级后台。</p>
-<p>Cloudflare 的好处，不是让你“什么都放边缘”，而是让你更容易把每一类东西放到更合适的层。</p>
-<h3 id="17-174-第四种拼法：状态和并发单独收口">17.4 第四种拼法：状态和并发单独收口</h3><p>一旦你的应用开始碰实时协作、聊天、抢占、计数、房间状态、排队和协调，普通无状态函数就开始不够用了。这个时候 Durable Objects 往往是最值得认真学的 Cloudflare 构件。</p>
-<p>它最容易被误解成“另一种数据库”，其实不是。更准确地说，它是把某一类状态和并发收拢到一个可协调的地方。这样做的价值不只是存值，而是让同一份状态不要被很多边缘节点同时改来改去。</p>
-<p>所以，聊天房间、协作白板、排队系统、实时计费锁、会话协调、某些 agent 状态，都是 DO 比较顺手的场景。它和 D1、R2 不是竞争关系，而是分工关系。</p>
-<h3 id="17-175-怎么把四种拼法选对">17.5 怎么把四种拼法选对</h3><p>先不要问“我能不能把全部都放在 Cloudflare”。更有用的问题是：这是不是一个靠近入口、靠近分发、靠近状态协调的问题。</p>
-<p>如果答案是“是”，那你通常可以从下面这条线开始：</p>
-<ol>
-<li>前台和内容先用 Pages。</li>
-<li>轻逻辑和接口用 Workers。</li>
-<li>文件和对象用 R2。</li>
-<li>轻关系数据用 D1。</li>
-<li>状态协调和并发控制交给 Durable Objects。</li>
-</ol>
-<p>这条线并不复杂，复杂的是别把它们搅在一起。很多架构事故，不是因为产品不行，而是因为一开始就把“页面、文件、数据、状态、队列”全当成同一类东西处理了。</p>
+<p>真正有价值的不是“我能不能把全部产品都接上”，而是“我有没有把每一层都放到最合适的位置”。</p>
+<h3 id="17-173-什么时候该拆，什么时候别拆">17.3 什么时候该拆，什么时候别拆</h3><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>该怎么做</th>
+<th>不该怎么做</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>页面更新频繁，但逻辑很少</td>
+<td>先用 Pages。</td>
+<td>先上完整后端再发站。</td>
+<td>你大概率只是需要更快上线。</td>
+</tr>
+<tr>
+<td>接口很多，但每次只改少量状态</td>
+<td>Workers + D1。</td>
+<td>一上来就做一套重后端。</td>
+<td>边缘 API 能减少链路厚度。</td>
+</tr>
+<tr>
+<td>文件读写占比高</td>
+<td>R2 单独放。</td>
+<td>把文件和业务表混在一起。</td>
+<td>文件和结构化数据不是一类东西。</td>
+</tr>
+<tr>
+<td>状态有并发冲突</td>
+<td>Durable Objects 收口。</td>
+<td>试图用多个无状态函数抢同一份状态。</td>
+<td>这里要的是协调，不是平均分布。</td>
+</tr>
+<tr>
+<td>有慢任务、重试、回调、多步骤</td>
+<td>Queues 或 Workflows。</td>
+<td>让主请求一直等。</td>
+<td>慢任务不该把主链路拖住。</td>
+</tr>
+</tbody></table>
+<h3 id="17-174-和相邻产品的关系">17.4 和相邻产品的关系</h3><p>最容易混淆的几组关系，可以直接记成一句话。</p>
+<ul>
+<li>Workers vs Pages：前者是运行时，后者是发布面。</li>
+<li>D1 vs Durable Objects：前者更像轻量关系数据库，后者更像状态协调原语。</li>
+<li>KV vs Durable Objects：前者适合读多写少的边缘配置，后者适合必须串行化的状态。</li>
+<li>Queues vs Workflows：前者负责传消息，后者负责跑流程。</li>
+</ul>
+<h3 id="17-175-常见误解">17.5 常见误解</h3><p>很多人会把 Cloudflare 理解成“把一切都边缘化”。这句话只对一半。</p>
+<p>它更准确的意思是：你可以把适合入口和分发的东西放到边缘，把适合协调和持久化的东西放到更合适的原语上。不是所有东西都要上边缘，也不是所有东西都应该留在传统后端。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先按应用形状选拼法，再按产品能力做微调。不要反过来。</p>
+</blockquote>
 
       </div>
       
@@ -1421,23 +2768,95 @@ a {
     <section class="chapter" id="chapter-18">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">18</span>成本、限额、冷启动焦虑和什么时候会撞墙</h2>
-        <p class="chapter-en">Costs, Limits, Cold Start Anxiety, and When You Hit the Wall</p>
-        <p class="chapter-summary">Cloudflare 的真正成本不只是账单数字，更是请求链路、限制边界和你愿不愿意为平台特性改写架构。</p>
+        <h2><span class="chapter-number">18</span>成本、限额和什么时候别硬上</h2>
+        <p class="chapter-en">Costs, Limits, and When Not to Force It</p>
+        <p class="chapter-summary">真正的成本不只是账单数字，而是你愿不愿意为了平台边界改架构、拆链路、收口状态。</p>
       </header>
       <div class="chapter-body">
-        <p>讲 Cloudflare 的成本，最容易掉进一个坑：只盯着单价。实际用起来你会发现，真正贵的往往不是某一次请求本身，而是你把链路拆得太碎之后，整条链路开始反复交钱、交时间、交复杂度。</p>
-<h3 id="18-181-成本不只是账单，是架构选择">18.1 成本不只是账单，是架构选择</h3><p>Cloudflare 很适合小团队的一个原因，是它能把不少基础设施成本前移成平台成本。你不用自己养机器、补证书、维护入口层，很多时候也不用先买一堆固定容量。</p>
-<p>但这不代表“便宜”就会自动发生。比较现实的说法是：Cloudflare 把一部分成本从运维变成了使用量和设计约束。你做得越接近平台习惯，越省；你越想把它当传统后端拼装，越容易在使用体验上感觉别扭。</p>
-<h3 id="18-182-真正要盯的是哪几类花费">18.2 真正要盯的是哪几类花费</h3><p>很多项目的成本不是从某一个产品暴涨，而是从几个小地方慢慢叠起来的。</p>
-<ul>
-<li>请求链路变长了，子请求和外部依赖开始增多。</li>
-<li>对象、日志、图片、导出包被频繁读写。</li>
-<li>你为了简单，把一个本来应该异步的步骤留在了同步路径里。</li>
-<li>团队开始大量依赖预览环境、调试日志和额外观测能力。</li>
-</ul>
-<p>所以，成本评估最好不要只看“这个产品贵不贵”，而要看“这个架构会不会把一条请求拆成五六段，并在每一段都留下摩擦”。</p>
-<h3 id="18-183-限额不是坏事，常常是提醒你改模型">18.3 限额不是坏事，常常是提醒你改模型</h3><p>Cloudflare 的很多能力都带有明确限制。这里不建议把某个具体数字背下来，因为这些值会变；更重要的是知道限制大致分哪几类：</p>
+        <p>讲 Cloudflare 的成本，最容易掉进一个坑：只盯单价。实际用起来你会发现，真正贵的往往不是某一次请求，而是你把链路拆得太碎以后，整条链路开始反复交时间、交复杂度、交调试成本。</p>
+<h3 id="18-181-先看主表">18.1 先看主表</h3><table>
+<thead>
+<tr>
+<th>成本来源</th>
+<th>你真正付出的东西</th>
+<th>最常见的触发方式</th>
+<th>优先怎么改</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>请求链路</td>
+<td>多一次跳转，多一次外部依赖。</td>
+<td>一个请求里查太多服务。</td>
+<td>先收短同步路径。</td>
+</tr>
+<tr>
+<td>存储层</td>
+<td>读写次数和对象形态。</td>
+<td>图片、日志、导出包、热数据混在一起。</td>
+<td>把对象和结构化数据拆开。</td>
+</tr>
+<tr>
+<td>状态协调</td>
+<td>并发冲突和回写复杂度。</td>
+<td>多个无状态函数同时改同一份状态。</td>
+<td>交给 Durable Objects。</td>
+</tr>
+<tr>
+<td>异步系统</td>
+<td>消息、重试、批处理和等待。</td>
+<td>把慢任务留在主请求里。</td>
+<td>用 Queues 或 Workflows。</td>
+</tr>
+<tr>
+<td>团队协作</td>
+<td>观测、权限、发布和回滚。</td>
+<td>多人共用一个发布入口。</td>
+<td>先把治理规则定下来。</td>
+</tr>
+</tbody></table>
+<h3 id="18-182-成本不只是账单，是架构选择">18.2 成本不只是账单，是架构选择</h3><p>Cloudflare 很适合小团队的一点，是它能把不少基础设施成本前移成平台成本。你不用自己养机器、补证书、维护入口层，很多时候也不用先买一堆固定容量。</p>
+<p>但这不代表“便宜”会自动发生。更准确的说法是：Cloudflare 把一部分成本从运维变成了使用量和设计约束。你越接近平台习惯，越省；你越想把它当传统后端拼装，越容易在体验上感觉别扭。</p>
+<h3 id="18-183-先判断是哪一种“贵”">18.3 先判断是哪一种“贵”</h3><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>常见真因</th>
+<th>先别急着做什么</th>
+<th>更应该先做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>账单高</td>
+<td>请求链路过长。</td>
+<td>先调单价。</td>
+<td>先看是不是同步步骤太多。</td>
+</tr>
+<tr>
+<td>延迟高</td>
+<td>外部依赖太多。</td>
+<td>先换更贵的产品。</td>
+<td>先收口依赖和缓存。</td>
+</tr>
+<tr>
+<td>开发慢</td>
+<td>过早拆得太细。</td>
+<td>先追求全量平台化。</td>
+<td>先把关键路径跑通。</td>
+</tr>
+<tr>
+<td>故障难查</td>
+<td>日志和请求对不上。</td>
+<td>先堆更多图表。</td>
+<td>先统一 request id 和日志规范。</td>
+</tr>
+<tr>
+<td>发布怕出事</td>
+<td>权限和流程不清楚。</td>
+<td>先放大管理员权限。</td>
+<td>先拆权限和发布面。</td>
+</tr>
+</tbody></table>
+<h3 id="18-184-限额不是坏事，常常是提醒你改模型">18.4 限额不是坏事，常常是提醒你改模型</h3><p>Cloudflare 的很多能力都带着明确限制。这里不建议死背具体数字，因为这些值会变；更重要的是知道限制大致分哪几类。</p>
 <ul>
 <li>执行时间和 CPU 时间。</li>
 <li>请求次数、子请求次数和调用链复杂度。</li>
@@ -1445,19 +2864,14 @@ a {
 <li>队列吞吐、并发和重试。</li>
 <li>日志保留、观测采样和导出频率。</li>
 </ul>
-<p>这些限制不一定是问题，很多时候它们只是告诉你：这不是一个适合重型长事务或超长后台批处理的平台。你如果把模型换对了，限制反而会逼你写出更干净的系统。</p>
-<h3 id="18-184-冷启动焦虑，很多时候是错位焦虑">18.4 冷启动焦虑，很多时候是错位焦虑</h3><p>大家说“冷启动”时，往往把几个完全不同的问题混在一起了。</p>
-<p>有一种冷启动，是真正的运行时启动。Cloudflare 这种边缘平台在这方面通常比传统容器平台轻得多，因为它不是让你管理一大堆固定实例。</p>
+<p>这些限制不一定是问题。很多时候它们只是告诉你：这不是一个适合重型长事务或超长后台批处理的平台。你如果把模型换对了，限制反而会逼你写出更干净的系统。</p>
+<h3 id="18-185-冷启动焦虑，很多时候是错位焦虑">18.5 冷启动焦虑，很多时候是错位焦虑</h3><p>大家说“冷启动”时，往往把几个完全不同的问题混在一起了。</p>
+<p>有一种冷启动，是真正的运行时启动。Cloudflare 这种边缘平台在这方面通常比传统容器平台轻，因为它不需要你管理一大堆固定实例。</p>
 <p>但更常见的冷启动，其实是依赖冷启动：数据库连接慢、外部 API 慢、对象存储读写慢、一次请求里又查库又打第三方又写日志。你以为自己怕的是 runtime，其实怕的是链路。</p>
-<p>所以不要只盯“有没有冷启动”，还要看：</p>
-<ul>
-<li>你的首屏是不是要跨太多服务。</li>
-<li>你的接口是不是把同步路径做得太长。</li>
-<li>你的状态是不是可以先缓存或收口。</li>
-</ul>
-<h3 id="18-185-什么时候该承认平台不合适">18.5 什么时候该承认平台不合适</h3><p>Cloudflare 不是不能做大系统，而是有些系统天生不该硬塞进边缘模型。</p>
+<h3 id="18-186-什么时候该承认平台不合适">18.6 什么时候该承认平台不合适</h3><p>Cloudflare 不是不能做大系统，而是有些系统天生不该硬塞进边缘模型。</p>
 <p>如果你需要很复杂的长事务、强一致多写、重型批处理、深度内网拓扑，或者你的业务本身就依赖一整套传统云上的运行假设，那继续往 Cloudflare 上硬拽，通常会让工程复杂度上升，而不是下降。</p>
-<p>最实用的判断不是“它能不能做”，而是“它是不是这件事最顺手的那层”。能让你少操心的地方，就留给 Cloudflare；需要重后端治理的地方，就别强行边缘化。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先改模型，再看成本。不要先把问题理解成“单价贵不贵”，而是先问“这个链路是不是本来就写错了”。</p>
+</blockquote>
 
       </div>
       
@@ -1474,20 +2888,54 @@ a {
     <section class="chapter" id="chapter-19">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">19</span>观测、日志、权限与团队协作</h2>
+        <h2><span class="chapter-number">19</span>观测、日志、权限和团队协作</h2>
         <p class="chapter-en">Observability, Logs, Permissions, and Team Collaboration</p>
         <p class="chapter-summary">真正让 Cloudflare 进入团队生产环境的，不是会不会用，而是能不能看见问题、管住权限、让多人协作不互相踩脚。</p>
       </header>
       <div class="chapter-body">
-        <p>很多团队一开始用 Cloudflare 时，通常都很开心：部署快，入口统一，功能也够用。真正开始出问题，是当项目从“个人可维护”变成“多人共用”之后。这个时候，最值钱的就不再是功能本身，而是你能不能看见问题、定位问题、限制权限、管住发布。</p>
-<h3 id="19-191-先把“看见什么”分开">19.1 先把“看见什么”分开</h3><p>观测这件事，最怕把所有信号混成一锅。更顺手的做法是把它拆成三层：</p>
+        <p>很多团队一开始用 Cloudflare 时都很开心：部署快，入口统一，功能也够用。真正开始出问题，是项目从“个人可维护”变成“多人共用”之后。这个时候，最值钱的就不再是功能本身，而是你能不能看见问题、定位问题、限制权限、管住发布。</p>
+<h3 id="19-191-先看主表">19.1 先看主表</h3><table>
+<thead>
+<tr>
+<th>你想看见什么</th>
+<th>典型工具/能力</th>
+<th>适合回答的问题</th>
+<th>不适合回答的问题</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>请求层</td>
+<td>Workers observability、日志、GraphQL analytics。</td>
+<td>这次请求有没有进来，在哪个阶段慢了。</td>
+<td>谁改了配置。</td>
+</tr>
+<tr>
+<td>安全层</td>
+<td>WAF 事件、Bot 分数、Turnstile 统计。</td>
+<td>谁被拦了，为什么被拦。</td>
+<td>业务逻辑为什么报错。</td>
+</tr>
+<tr>
+<td>发布层</td>
+<td>Wrangler、CI、控制台操作记录。</td>
+<td>是谁改了什么，什么时候改的。</td>
+<td>线上慢的根因。</td>
+</tr>
+<tr>
+<td>凭据层</td>
+<td>API token、secrets、账号角色。</td>
+<td>谁能做什么，密钥放哪。</td>
+<td>单次请求为什么失败。</td>
+</tr>
+</tbody></table>
+<h3 id="19-192-观测这件事要先分层">19.2 观测这件事要先分层</h3><p>观测最怕把所有信号混成一锅。更顺手的做法是把它拆成三层。</p>
 <ul>
 <li>请求发生了什么。</li>
 <li>业务逻辑做了什么。</li>
 <li>团队发布和配置改了什么。</li>
 </ul>
 <p>Cloudflare 的控制台、Workers observability、日志导出、GraphQL analytics、WAF 事件、Turnstile 统计、缓存命中率，分别回答的其实不是同一个问题。你如果一上来就只看一个大 dashboard，很容易知道“系统好像有问题”，但不知道问题在哪一层。</p>
-<h3 id="19-192-日志要能落地，不要只停在页面上">19.2 日志要能落地，不要只停在页面上</h3><p>很多排障是靠日志，不是靠漂亮图。Cloudflare 的日志和观测能力足够做基础运维，但前提是你愿意提前设计。</p>
+<h3 id="19-193-日志要能落地，不要只停在页面上">19.3 日志要能落地，不要只停在页面上</h3><p>很多排障是靠日志，不是靠漂亮图。Cloudflare 的日志和观测能力足够做基础运维，但前提是你愿意提前设计。</p>
 <p>比较实用的做法是：</p>
 <ol>
 <li>关键请求打上稳定的 request id。</li>
@@ -1496,33 +2944,51 @@ a {
 <li>真正需要长期留存的日志，走导出或集中存储。</li>
 </ol>
 <p>如果只靠控制台现场看，你会发现一些问题很快就没了，因为时间窗口太短；如果完全不做日志规范，你会发现大家在复盘时只能靠猜。</p>
-<h3 id="19-193-权限不要共用大号">19.3 权限不要共用大号</h3><p>Cloudflare 这种控制台型平台，最容易出事故的不是技术，而是权限习惯。很多团队默认拿一个主账号干所有事，短期图省事，长期很危险。</p>
-<p>更稳妥的方式是把权限拆开：</p>
-<ul>
-<li>人员加入团队成员，而不是共享密码。</li>
-<li>发布和管理用不同级别的角色。</li>
-<li>生产和测试环境尽量分开。</li>
-<li>API token 按最小权限发放。</li>
-<li>密钥不要写进仓库，也不要靠口口相传。</li>
-</ul>
-<p>这不是“流程洁癖”，而是后面真出事故时，你至少能知道是谁改了什么、改到了哪一层。</p>
-<h3 id="19-194-发布链路要能被追踪">19.4 发布链路要能被追踪</h3><p>如果一个平台既能手点控制台，又能通过 Wrangler 或 CI 发布，那就一定要尽快定规则，不然团队很快会出现“谁都能改、谁也说不清”的状态。</p>
-<p>一个比较健康的基线是：</p>
-<ul>
-<li>日常发布尽量走自动化。</li>
-<li>生产环境的配置变更要有记录。</li>
-<li>secrets 和环境变量要有明确归属。</li>
-<li>预览环境和生产环境的入口不要混。</li>
-</ul>
-<p>这样做的好处，不是让发布更慢，而是让排障和回滚不需要大家一起回忆上周到底改了什么。</p>
-<h3 id="19-195-团队协作的最低标准">19.5 团队协作的最低标准</h3><p>一套能长期跑的 Cloudflare 团队实践，通常不需要特别复杂，但至少要做到这几件事：</p>
+<h3 id="19-194-权限不要共用大号">19.4 权限不要共用大号</h3><p>Cloudflare 这种控制台型平台，最容易出事故的不是技术，而是权限习惯。很多团队默认拿一个主账号干所有事，短期图省事，长期很危险。</p>
+<table>
+<thead>
+<tr>
+<th>动作</th>
+<th>更稳妥的做法</th>
+<th>为什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>日常发布</td>
+<td>走自动化。</td>
+<td>结果可追踪。</td>
+</tr>
+<tr>
+<td>生产改配置</td>
+<td>留记录。</td>
+<td>出事时能回溯。</td>
+</tr>
+<tr>
+<td>发 token</td>
+<td>最小权限。</td>
+<td>降低误伤面。</td>
+</tr>
+<tr>
+<td>管 secrets</td>
+<td>不进仓库。</td>
+<td>避免扩散。</td>
+</tr>
+<tr>
+<td>区分环境</td>
+<td>预览和生产分开。</td>
+<td>不让测试动作误进生产。</td>
+</tr>
+</tbody></table>
+<p>这不是流程洁癖，而是后面真出事故时，你至少能知道是谁改了什么、改到了哪一层。</p>
+<h3 id="19-195-团队协作的最低标准">19.5 团队协作的最低标准</h3><p>一套能长期跑的 Cloudflare 团队实践，不需要特别复杂，但至少要做到这几件事：</p>
 <ul>
 <li>任何生产变更都能追到人和时间。</li>
 <li>任何接口问题都能在日志里找到对应请求。</li>
 <li>任何权限都尽量最小化。</li>
 <li>任何高风险配置都不会只靠口头约定。</li>
 </ul>
-<p>做到这一步，Cloudflare 才算真正进入了团队生产环境。否则它只是一个“很好用的个人工具箱”。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>Cloudflare 进入团队生产环境，不是靠“功能都开了”，而是靠“谁做了什么、出了什么事、怎么改回来”都能说清楚。</p>
+</blockquote>
 
       </div>
       
@@ -1541,14 +3007,42 @@ a {
       <header class="chapter-head">
         <h2><span class="chapter-number">20</span>中国开发者到底该怎样理解 Cloudflare</h2>
         <p class="chapter-en">How Chinese Developers Should Understand Cloudflare</p>
-        <p class="chapter-summary">中国语境里，Cloudflare 不是一个“有没有国内节点”的简单问题，而是全球默认体验、官方 China Network 和社区优选路径三条线怎么分。</p>
+        <p class="chapter-summary">中国语境里，Cloudflare 不是一个“有没有国内节点”的简单问题，而是默认全球网络、官方 China Network、社区优选路径三条线怎么分。</p>
       </header>
       <div class="chapter-body">
-        <p>中国开发者看 Cloudflare，最容易犯的错就是把“全球网络很强”直接等同于“在中国也同样顺手”。这两个判断不是一回事。前者说的是平台能力，后者说的是交付现实。</p>
-<h3 id="20-201-先别把“中国可用”当成一个布尔值">20.1 先别把“中国可用”当成一个布尔值</h3><p>Cloudflare 在中国语境里，至少有三条完全不同的线。</p>
-<p>第一条是默认的全球网络体验。很多海外产品、全球内容站、静态资源分发、面向国际用户的应用，靠这条线就已经能跑得不错。</p>
-<p>第二条是官方 China Network。它是 Enterprise 订阅上的单独路径，背后有明确的中国大陆合作运营和合规前提。</p>
-<p>第三条是社区优选节点、优选 IP 之类的经验路线。它解决的是某些网络条件下的体感优化，不是官方交付，也不是合规方案。</p>
+        <p>中国开发者看 Cloudflare，最容易犯的错，就是把“全球网络很强”直接等同于“在中国也同样顺手”。这两个判断不是一回事。前者说的是平台能力，后者说的是交付现实。</p>
+<h3 id="20-201-先把三条线放在一张表里">20.1 先把三条线放在一张表里</h3><table>
+<thead>
+<tr>
+<th>线路</th>
+<th>是什么</th>
+<th>最适合</th>
+<th>不适合</th>
+<th>关键词</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>默认全球网络</td>
+<td>Cloudflare 的默认全球体验。</td>
+<td>海外用户为主、全球服务、内容分发、国际 SaaS。</td>
+<td>需要中国大陆正式交付的业务。</td>
+<td>全球默认、无需额外中国订阅。</td>
+</tr>
+<tr>
+<td>China Network</td>
+<td>官方中国大陆交付路径。</td>
+<td>需要正式落地、合规前提清楚、长期可依赖的中国业务。</td>
+<td>只想临时试试、只是想更快一点。</td>
+<td>Enterprise、ICP、产品子集。</td>
+</tr>
+<tr>
+<td>社区优选路径</td>
+<td>社区经验里的优选 IP / 优选节点做法。</td>
+<td>个人项目、体感优化、阶段性测试。</td>
+<td>合规交付、正式中国路径、长期稳定结论。</td>
+<td>社区、测速、Anycast 入口。</td>
+</tr>
+</tbody></table>
 <h3 id="20-202-真正影响体验的，往往不是产品名，而是路径">20.2 真正影响体验的，往往不是产品名，而是路径</h3><p>很多人第一次碰到 Cloudflare 的中国问题，都会问“有没有国内节点”。这个问题不是完全错，但太粗了。</p>
 <p>更现实的问题是：</p>
 <ul>
@@ -1558,14 +3052,41 @@ a {
 <li>你要的是体验优化，还是正式网络路径。</li>
 </ul>
 <p>一旦这几个问题问清楚，很多争论就会少很多。因为你会发现，大家口中的“Cloudflare 中国方案”，其实说的是三件不同的事。</p>
-<h3 id="20-203-中国开发者最适合的判断方式">20.3 中国开发者最适合的判断方式</h3><p>如果你的用户主要在海外，或者产品本身就是全球服务，那就先按全球网络来设计。先把缓存、边缘逻辑、对象存储和基础安全跑顺，再看中国访问体验是不是需要额外处理。</p>
-<p>如果你的用户主要在中国大陆，而且是正式业务，那就别把社区优选节点当长期方案。你要认真看官方 China Network、ICP 要求、产品子集和合规边界。</p>
-<p>如果你处在中间地带，比如国内团队做全球 SaaS，那最实用的做法通常是分流而不是幻想一个万能答案。内容、控制台、API、上传、登录这些链路，不一定都要走同一条路。</p>
-<h3 id="20-204-别把优选节点写成神话">20.4 别把优选节点写成神话</h3><p>社区里常说的优选节点，本质上是在变化的网络条件里挑一个更顺手的 Anycast 入口。它确实可能改善体验，也确实有现实价值，但它不是官方承诺。</p>
+<h3 id="20-203-中国开发者最适合的判断方式">20.3 中国开发者最适合的判断方式</h3><table>
+<thead>
+<tr>
+<th>场景</th>
+<th>先看哪条线</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>用户主要在海外</td>
+<td>默认全球网络。</td>
+<td>先把缓存、边缘逻辑、对象存储和基础安全跑顺。</td>
+</tr>
+<tr>
+<td>用户主要在中国大陆，且是正式业务</td>
+<td>China Network。</td>
+<td>这里看的是可交付和合规，不是测速。</td>
+</tr>
+<tr>
+<td>团队在国内，但业务面向全球</td>
+<td>默认全球网络优先，局部做分流。</td>
+<td>内容、控制台、API、登录不一定要走同一条路。</td>
+</tr>
+<tr>
+<td>只是想改善某些访问体感</td>
+<td>社区优选路径。</td>
+<td>这是经验优化，不是官方承诺。</td>
+</tr>
+</tbody></table>
+<h3 id="20-204-别把优选节点写成神话">20.4 别把优选节点写成神话</h3><p>社区里常说的优选节点，本质上是在变化的网络条件里挑一个更顺手的 Anycast 入口。它确实可能改善体验，也确实有现实价值，但它不是官方交付。</p>
 <p>更重要的是，它不是稳定边界。运营商策略会变，Cloudflare 路由会调，地区差异会抖，某个今天好用的入口，下个月未必还在同一个位置上表现最好。</p>
-<p>所以，优选节点可以被理解、可以被尝试，但不适合被当成一种“已经解决中国问题”的结论。</p>
 <h3 id="20-205-这章最想提醒你的事">20.5 这章最想提醒你的事</h3><p>Cloudflare 在中国语境里最重要的不是“能不能用”，而是“你到底在用哪条线”。</p>
 <p>默认全球网络、官方 China Network、社区优选路径，这三条线在成本、稳定性、合规性和可持续性上都不是一个层级。你先分清楚自己在哪条线上，后面的产品选择才会站得住。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>先说清用户在哪里，再说清你要哪条路径。不要把三条线混成一句“Cloudflare 在中国能用吗”。</p>
+</blockquote>
 
       </div>
       
@@ -1582,13 +3103,53 @@ a {
     <section class="chapter" id="chapter-21">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">21</span>China Network，官方路径解决的是什么</h2>
+        <h2><span class="chapter-number">21</span>China Network 到底解决什么</h2>
         <p class="chapter-en">What the Official China Network Path Actually Solves</p>
         <p class="chapter-summary">China Network 不是全球网络的中国镜像，而是一条面向中国大陆交付、带企业订阅和合规前提的官方路径。</p>
       </header>
       <div class="chapter-body">
         <p>如果只看名字，很多人会把 China Network 理解成“Cloudflare 在中国的加速开关”。这个理解太轻了。更准确的说法是：它是一条官方的中国大陆交付路径，解决的是正式落地、合规准备和可用能力边界的问题。</p>
-<h3 id="21-211-它解决的不是“偶尔快一点”">21.1 它解决的不是“偶尔快一点”</h3><p>China Network 的核心价值，不是让你今天测速跑分更漂亮，而是让你在中国大陆有一条明确的、官方定义的交付路径。</p>
+<h3 id="21-211-先看主表">21.1 先看主表</h3><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>China Network</th>
+<th>默认全球网络</th>
+<th>读者该怎么理解</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>定位</td>
+<td>官方中国大陆交付路径。</td>
+<td>Cloudflare 的默认全球体验。</td>
+<td>两者不是同一件事。</td>
+</tr>
+<tr>
+<td>订阅</td>
+<td>Enterprise 独立路径。</td>
+<td>默认账号体验。</td>
+<td>先看你是不是要正式落地。</td>
+</tr>
+<tr>
+<td>合规前提</td>
+<td>需要 ICP 等前提。</td>
+<td>视业务地区和交付方式而定。</td>
+<td>中国大陆交付绕不开备案和审核。</td>
+</tr>
+<tr>
+<td>产品范围</td>
+<td>官方产品子集。</td>
+<td>全局平台能力。</td>
+<td>不能默认全量复制。</td>
+</tr>
+<tr>
+<td>适合问题</td>
+<td>正式交付、长期可维护。</td>
+<td>全球服务、海外用户、国际业务。</td>
+<td>场景不同，答案不同。</td>
+</tr>
+</tbody></table>
+<h3 id="21-212-它解决的不是“偶尔快一点”">21.2 它解决的不是“偶尔快一点”</h3><p>China Network 的核心价值，不是让你今天测速跑分更漂亮，而是让你在中国大陆有一条明确的、官方定义的交付路径。</p>
 <p>这意味着几件事：</p>
 <ul>
 <li>它不是默认账号自带的附属功能。</li>
@@ -1596,7 +3157,7 @@ a {
 <li>它不是一个把所有 Cloudflare 产品原样复制到中国的镜像层。</li>
 </ul>
 <p>很多人真正需要的，其实是“我能不能认真地把业务交给一条可预期的官方路径”。China Network 就是为这件事准备的。</p>
-<h3 id="21-212-开通前先接受它的前提">21.2 开通前先接受它的前提</h3><p>官方文档对前提写得并不含糊。想走这条路，通常要先接受这些现实：</p>
+<h3 id="21-213-开通前先接受它的前提">21.3 开通前先接受它的前提</h3><p>官方文档对前提写得并不含糊。想走这条路，通常要先接受这些现实：</p>
 <ul>
 <li>你需要 Enterprise 计划，并额外订阅 China Network。</li>
 <li>你需要准备有效的 ICP 备案或许可证。</li>
@@ -1604,7 +3165,7 @@ a {
 <li>你的域名和内容会经历审核和 vetting。</li>
 </ul>
 <p>这些前提看起来门槛不低，但它们也说明了一个很现实的事实：China Network 不是消费级开关，而是面向正式业务交付的企业路径。</p>
-<h3 id="21-213-它的能力是子集，不是全量平台镜像">21.3 它的能力是子集，不是全量平台镜像</h3><p>这点很重要，很多介绍都写得太轻。China Network 的可用能力要以官方 available products 页面为准。换句话说，你不能默认全球平台上有的能力，在中国路径里就一定同样存在。</p>
+<h3 id="21-214-它的能力是子集，不是全量平台镜像">21.4 它的能力是子集，不是全量平台镜像</h3><p>这点很重要，很多介绍都写得太轻。China Network 的可用能力要以官方 available products 页面为准。换句话说，你不能默认全球平台上有的能力，在中国路径里就一定同样存在。</p>
 <p>正确理解方式是：</p>
 <ul>
 <li>有些能力在中国路径里可以直接用。</li>
@@ -1612,16 +3173,17 @@ a {
 <li>有些能力需要看官方文档里的边界说明。</li>
 </ul>
 <p>这意味着设计中国业务时，不能先拍脑袋说“Cloudflare 全家桶都能搬进来”。你得先看产品子集，再决定哪些链路适合放进去。</p>
-<h3 id="21-214-什么时候-china-network-是正确答案">21.4 什么时候 China Network 是正确答案</h3><p>如果你的业务明确面向中国大陆用户，且你需要的是正式交付、合规准备和长期可维护的官方路径，那 China Network 是该认真评估的方案。</p>
+<h3 id="21-215-什么时候-china-network-是正确答案">21.5 什么时候 China Network 是正确答案</h3><p>如果你的业务明确面向中国大陆用户，且你需要的是正式交付、合规准备和长期可维护的官方路径，那 China Network 是该认真评估的方案。</p>
 <p>它最适合的，不是“临时试试看”，而是这种问题：</p>
 <ul>
 <li>我们是不是要把中国大陆交付做成正式业务能力。</li>
 <li>我们能不能接受企业订阅和备案流程。</li>
 <li>我们是否需要一个可以长期依赖的官方网络路径。</li>
 </ul>
-<h3 id="21-215-什么时候它不是答案">21.5 什么时候它不是答案</h3><p>如果你的业务主要是海外用户，或者中国只是次要流量来源，那未必值得先走这条复杂路径。很多时候，先把全球默认网络和基础缓存策略做好，收益已经足够大。</p>
+<h3 id="21-216-什么时候它不是答案">21.6 什么时候它不是答案</h3><p>如果你的业务主要是海外用户，或者中国只是次要流量来源，那未必值得先走这条复杂路径。很多时候，先把全球默认网络和基础缓存策略做好，收益已经足够大。</p>
 <p>如果你只是想让某个访问点“看起来更快一点”，那也未必需要直接上 China Network。因为你真正想解决的，可能只是体验优化，而不是正式交付。</p>
-<p>所以这章最想说的话很简单：China Network 不是 Cloudflare 的“中国模式”三个字这么轻，它是官方路径、企业路径，也是边界清楚的交付路径。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>China Network 的关键词不是“更快”，而是“官方、企业、可交付”。先按这三个词判断，再谈要不要上。</p>
+</blockquote>
 
       </div>
       
@@ -1644,16 +3206,44 @@ a {
       </header>
       <div class="chapter-body">
         <p>社区优选节点这件事，很多人都听过，但不一定说得准。它真正对应的，不是某种神秘加速术，而是一个很朴素的事实：Cloudflare 的入口是 Anycast，但不同地区、不同运营商、不同时间段，实际走到用户那里的路径不一定一样。</p>
-<h3 id="22-221-它到底在做什么">22.1 它到底在做什么</h3><p>所谓优选 IP、优选节点，通常就是通过测速、下载测试或延迟筛选，在一组入口里挑出当前更顺手的那个。<code>XIU2/CloudflareSpeedTest</code> 这类工具就是典型代表。</p>
+<h3 id="22-221-先看主表">22.1 先看主表</h3><table>
+<thead>
+<tr>
+<th>社区路径做法</th>
+<th>它在做什么</th>
+<th>能解决什么</th>
+<th>不能替代什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>优选 IP / 优选节点</td>
+<td>在一组入口里挑当前更顺手的那个。</td>
+<td>体感优化、阶段性测试、某些地区的访问抖动缓解。</td>
+<td>官方 China Network、备案、正式交付。</td>
+</tr>
+<tr>
+<td>CloudflareSpeedTest 类工具</td>
+<td>通过测速和下载筛选入口。</td>
+<td>找到相对更好的 Anycast 入口。</td>
+<td>重新定义产品边界。</td>
+</tr>
+<tr>
+<td>临时自测清单</td>
+<td>用现实网络条件做试验。</td>
+<td>判断某个时间段、某个运营商是否更顺。</td>
+<td>长期稳定结论。</td>
+</tr>
+</tbody></table>
+<h3 id="22-222-它到底在做什么">22.2 它到底在做什么</h3><p>所谓优选 IP、优选节点，通常就是通过测速、下载测试或延迟筛选，在一组入口里挑出当前更顺手的那个。<code>XIU2/CloudflareSpeedTest</code> 这类工具就是典型代表。</p>
 <p>这类方法能起作用，不是因为它改造了 Cloudflare，而是因为它在“同一个 Anycast 体系里挑相对更合适的入口”。这件事对某些网络环境很有用，尤其当你只是想让访问体感好一点的时候。</p>
-<h3 id="22-222-它能解决的，通常只是体感问题">22.2 它能解决的，通常只是体感问题</h3><p>优选节点适合处理的，更多是这些情况：</p>
+<h3 id="22-223-它能解决的，通常只是体感问题">22.3 它能解决的，通常只是体感问题</h3><p>优选节点适合处理的，更多是这些情况：</p>
 <ul>
 <li>个人网站偶发访问慢。</li>
 <li>某个地区、某个运营商下体验不稳定。</li>
 <li>你想临时选一个相对更顺手的入口做测试。</li>
 </ul>
 <p>它能帮你缩短某些访问路径，但它并没有改变 Cloudflare 的产品边界，也没有让你的业务自动获得一条正式的中国大陆交付路径。</p>
-<h3 id="22-223-它不能替代什么">22.3 它不能替代什么</h3><p>这一点一定要写清楚。优选节点不能替代：</p>
+<h3 id="22-224-它不能替代什么">22.4 它不能替代什么</h3><p>这一点一定要写清楚。优选节点不能替代：</p>
 <ul>
 <li>官方 China Network。</li>
 <li>ICP 和备案要求。</li>
@@ -1661,15 +3251,17 @@ a {
 <li>长期可依赖的合规交付方案。</li>
 </ul>
 <p>如果你的业务是正式在中国大陆交付，这类社区方案只能算经验参考，不能算架构答案。它更像临时体感优化，而不是交付方案。</p>
-<h3 id="22-224-什么时候可以用">22.4 什么时候可以用</h3><p>如果你做的是个人项目、海外为主的产品、轻量内容站，或者你只是想在某些网络环境下做一个现实的优化尝试，优选节点可以被理解、可以被测试。</p>
+<h3 id="22-225-什么时候可以用">22.5 什么时候可以用</h3><p>如果你做的是个人项目、海外为主的产品、轻量内容站，或者你只是想在某些网络环境下做一个现实的优化尝试，优选节点可以被理解、可以被测试。</p>
 <p>但它的使用方式最好保持克制：</p>
 <ul>
 <li>只把它当成体验优化手段。</li>
 <li>只把它当成阶段性观察结果。</li>
 <li>不要把某次测速当成长期结论。</li>
 </ul>
-<h3 id="22-225-怎么写才不神化">22.5 怎么写才不神化</h3><p>最稳妥的写法，是把优选节点放回它本来的位置：它是社区经验，不是官方产品；它可能有用，但不保证长期稳定；它能改善体感，但不能替代正式路径。</p>
+<h3 id="22-226-怎么写才不神化">22.6 怎么写才不神化</h3><p>最稳妥的写法，是把优选节点放回它本来的位置：它是社区经验，不是官方产品；它可能有用，但不保证长期稳定；它能改善体感，但不能替代正式路径。</p>
 <p>这也是为什么这类话题可以聊，而且值得聊，但不能被写成“Cloudflare 在中国的问题已经被解决了”。没那么简单。</p>
+<blockquote class="callout callout-core"><p><strong>核心建议：</strong>社区优选路径只能当临时优化和测试手段。只要涉及正式中国交付，就必须回到官方路径和合规边界。</p>
+</blockquote>
 
       </div>
       
@@ -1686,17 +3278,145 @@ a {
     <section class="chapter" id="chapter-A">
       <div class="part-badge">Appendix · Appendix</div>
       <header class="chapter-head">
-        <h2><span class="chapter-number">A</span>学习路径与产品对照表</h2>
-        <p class="chapter-en">Learning Path and Product Map</p>
-        <p class="chapter-summary">把 Cloudflare 的学习顺序压缩成几条最实用的路线，方便读者按自己的场景往下走。</p>
+        <h2><span class="chapter-number">A</span>速查表</h2>
+        <p class="chapter-en">Quick Reference</p>
+        <p class="chapter-summary">把 Cloudflare 的学习顺序和产品边界压缩成几张表，方便读者按场景快速定位。</p>
       </header>
       <div class="chapter-body">
         <p>这份附录不是把所有产品再背一遍，而是把学习顺序压缩成几条路。Cloudflare 的坑，很多不是能力不够，而是学太散。</p>
-<h3 id="a-如果你是站长或内容型项目">如果你是站长或内容型项目</h3><p>先看 <code>01</code> 到 <code>03</code>，再看 <code>07</code>、<code>08</code>、<code>17</code>。你的目标不是先学全平台，而是先把接入、发布、缓存和前台逻辑跑顺。</p>
-<h3 id="a-如果你是独立开发者或轻-saas">如果你是独立开发者或轻 SaaS</h3><p>先看 <code>02</code>、<code>03</code>、<code>07</code>、<code>09</code>、<code>10</code>、<code>17</code>、<code>18</code>。重点不是记产品名，而是知道 Pages、Workers、R2、D1 怎么拼成一条顺手的上线路径。</p>
-<h3 id="a-如果你做实时协作、聊天或状态协调">如果你做实时协作、聊天或状态协调</h3><p>先看 <code>10</code>、<code>11</code>、<code>12</code>、<code>19</code>。这里最重要的是理解 Durable Objects 的角色，不要把它当数据库，也不要把异步链路写成同步硬扛。</p>
-<h3 id="a-如果你在做-ai-应用">如果你在做 AI 应用</h3><p>先看 <code>13</code> 到 <code>16</code>，再回看 <code>11</code> 和 <code>19</code>。AI 应用不是只有推理，真正麻烦的是检索、状态、入口、观测和发布一起怎么收口。</p>
-<h3 id="a-如果你主要面向中国大陆">如果你主要面向中国大陆</h3><p>先看 <code>20</code> 到 <code>22</code>，再回到 <code>18</code> 和 <code>19</code>。先分清全球网络、官方 China Network 和社区优选路径，再谈具体架构，不然很容易把问题想岔。</p>
+<table>
+<thead>
+<tr>
+<th>你的角色</th>
+<th>先看什么</th>
+<th>再看什么</th>
+<th>不要先看什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>站长或内容型项目</td>
+<td><code>01</code>、<code>02</code>、<code>03</code></td>
+<td><code>07</code>、<code>08</code>、<code>17</code></td>
+<td>不要先钻进 AI 和长流程</td>
+</tr>
+<tr>
+<td>独立开发者或轻 SaaS</td>
+<td><code>02</code>、<code>03</code>、<code>07</code></td>
+<td><code>09</code>、<code>10</code>、<code>17</code>、<code>18</code></td>
+<td>不要先学一堆安全细节</td>
+</tr>
+<tr>
+<td>实时协作或状态系统</td>
+<td><code>10</code>、<code>11</code>、<code>12</code></td>
+<td><code>15</code>、<code>19</code></td>
+<td>不要把 DO 当数据库主库</td>
+</tr>
+<tr>
+<td>AI 应用开发者</td>
+<td><code>13</code>、<code>14</code>、<code>15</code>、<code>16</code></td>
+<td><code>11</code>、<code>19</code></td>
+<td>不要先纠结具体模型名</td>
+</tr>
+<tr>
+<td>面向中国大陆</td>
+<td><code>20</code>、<code>21</code>、<code>22</code></td>
+<td><code>18</code>、<code>19</code></td>
+<td>不要先把全球网络直接照搬</td>
+</tr>
+</tbody></table>
+<h3 id="a-最短学习路线">最短学习路线</h3><table>
+<thead>
+<tr>
+<th>顺序</th>
+<th>章节</th>
+<th>你要拿到的判断</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><code>Pages -&gt; Workers</code></td>
+<td>先知道入口和运行时怎么分</td>
+</tr>
+<tr>
+<td>2</td>
+<td><code>R2 / D1</code></td>
+<td>先知道文件和关系数据怎么放</td>
+</tr>
+<tr>
+<td>3</td>
+<td><code>Durable Objects</code></td>
+<td>先知道状态怎么串起来</td>
+</tr>
+<tr>
+<td>4</td>
+<td><code>Observability</code></td>
+<td>先知道问题怎么查</td>
+</tr>
+<tr>
+<td>5</td>
+<td><code>China Network</code></td>
+<td>先知道中国章节该怎么看</td>
+</tr>
+</tbody></table>
+<h3 id="a-快速判断表">快速判断表</h3><table>
+<thead>
+<tr>
+<th>问题</th>
+<th>应该先看谁</th>
+<th>原因</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>入口和发布怎么搭</td>
+<td><code>Pages</code> / <code>Workers</code></td>
+<td>先分清谁接请求，谁跑逻辑</td>
+</tr>
+<tr>
+<td>文件和对象怎么存</td>
+<td><code>R2</code></td>
+<td>先把 blob 放对地方</td>
+</tr>
+<tr>
+<td>关系数据怎么存</td>
+<td><code>D1</code></td>
+<td>先把 SQL 和查询边界弄清</td>
+</tr>
+<tr>
+<td>热点状态怎么串行化</td>
+<td><code>Durable Objects</code></td>
+<td>先解决一致性和顺序</td>
+</tr>
+<tr>
+<td>异步任务怎么卸载</td>
+<td><code>Queues</code></td>
+<td>先把慢任务从主请求里拿出去</td>
+</tr>
+<tr>
+<td>长流程怎么持久跑</td>
+<td><code>Workflows</code></td>
+<td>先解决暂停、重试和恢复</td>
+</tr>
+<tr>
+<td>推理、检索、控制怎么拆</td>
+<td><code>Workers AI</code> / <code>Vectorize</code> / <code>AI Gateway</code></td>
+<td>先把 AI 三层分开</td>
+</tr>
+<tr>
+<td>入口机器流量怎么拦</td>
+<td><code>Turnstile</code></td>
+<td>先管好门口</td>
+</tr>
+<tr>
+<td>浏览器自动化怎么做</td>
+<td><code>Browser Run</code></td>
+<td>先拿到真正的浏览器执行层</td>
+</tr>
+<tr>
+<td>中国大陆怎么落地</td>
+<td><code>China Network</code> / 社区优选路径</td>
+<td>先分清官方路径和现实路径</td>
+</tr>
+</tbody></table>
 <h3 id="a-最后给一个很短的建议">最后给一个很短的建议</h3><p>如果你只想用最少时间建立全局感，学习顺序可以记成一条线：</p>
 <p><code>Pages -&gt; Workers -&gt; R2/D1 -&gt; Durable Objects -&gt; Observability -&gt; China Network</code></p>
 <p>这条线够短，也够实用。先顺着它走，后面再补产品细节，学习效率会高很多。</p>
@@ -1716,27 +3436,148 @@ a {
     <section class="chapter" id="chapter-B">
       
       <header class="chapter-head">
-        <h2><span class="chapter-number">B</span>官方文档、索引页和持续跟进链接</h2>
-        <p class="chapter-en">Official Docs, Index Pages, and Follow-up Links</p>
-        <p class="chapter-summary">一份尽量少废话的资源清单，方便读者继续查官方资料和少量有用的社区工具。</p>
+        <h2><span class="chapter-number">B</span>官方链接索引</h2>
+        <p class="chapter-en">Official Link Index</p>
+        <p class="chapter-summary">一份按主题整理的官方链接索引，方便读者继续查 Cloudflare 文档、产品页和少量社区工具。</p>
       </header>
       <div class="chapter-body">
         <p>这份资源表只保留最值得长期看的入口。Cloudflare 的文档很多，但真正适合反复回看的，通常就这几类。</p>
-<h3 id="b-先看入口">先看入口</h3><ul>
-<li><code>llms.txt</code> 和 <code>llms-full.txt</code>：适合先抓索引，不要一上来就被 HTML 页面带跑。</li>
-<li><code>Changelog</code>：适合看产品变化和边界调整。</li>
-<li><code>Developers Home</code>：适合从官方站点继续跳到具体产品页。</li>
-</ul>
-<h3 id="b-按主题看">按主题看</h3><ul>
-<li>计算与应用：Workers、Pages、Static Assets。</li>
-<li>数据与状态：R2、D1、Durable Objects、KV、Queues、Workflows。</li>
-<li>AI：Workers AI、Vectorize、AI Gateway、Agents SDK。</li>
-<li>运维：Wrangler、Observability、Limits、Pricing。</li>
-<li>中国：China Network、Available Products、ICP、Get Started。</li>
-</ul>
-<h3 id="b-少量社区参考">少量社区参考</h3><ul>
-<li><code>CloudflareSpeedTest</code> 适合理解“优选 IP”到底在做什么，但不要把它当官方方案。</li>
-</ul>
+<h3 id="b-先看入口">先看入口</h3><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>适合做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Developers Home</code></td>
+<td>从官方站点继续跳到各产品页</td>
+</tr>
+<tr>
+<td><code>llms.txt</code></td>
+<td>先抓索引，不要一上来陷入 HTML 细节</td>
+</tr>
+<tr>
+<td><code>llms-full.txt</code></td>
+<td>需要更完整的官方文本时再看</td>
+</tr>
+<tr>
+<td><code>Changelog</code></td>
+<td>追踪变化、版本和边界调整</td>
+</tr>
+</tbody></table>
+<h3 id="b-按主题看">按主题看</h3><table>
+<thead>
+<tr>
+<th>主题</th>
+<th>官方链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>计算与应用</td>
+<td>Workers, Pages, Static Assets</td>
+</tr>
+<tr>
+<td>数据与状态</td>
+<td>R2, D1, Durable Objects, KV, Queues, Workflows</td>
+</tr>
+<tr>
+<td>AI</td>
+<td>Workers AI, Vectorize, AI Gateway, Agents SDK</td>
+</tr>
+<tr>
+<td>浏览器与入口</td>
+<td>Browser Run, Turnstile</td>
+</tr>
+<tr>
+<td>网络与安全</td>
+<td>DNS, Cache, WAF, Cloudflare One, Tunnel, Access</td>
+</tr>
+<tr>
+<td>中国</td>
+<td>China Network, Available Products, FAQ, ICP, Get Started</td>
+</tr>
+</tbody></table>
+<h3 id="b-长期回看的官方页">长期回看的官方页</h3><table>
+<thead>
+<tr>
+<th>页面</th>
+<th>为什么值得长期留着</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Choosing a data or storage product</code></td>
+<td>选型时最省时间</td>
+</tr>
+<tr>
+<td><code>Security features interoperability</code></td>
+<td>安全能力之间的关系最容易看漏</td>
+</tr>
+<tr>
+<td><code>Available products and features</code></td>
+<td>中国章节的边界一定要看它</td>
+</tr>
+<tr>
+<td><code>ICP</code></td>
+<td>中国落地时不能绕过去</td>
+</tr>
+<tr>
+<td><code>Browser Run limits</code></td>
+<td>浏览器自动化前先看限制</td>
+</tr>
+<tr>
+<td><code>Vectorize limits</code></td>
+<td>向量产品先看上限</td>
+</tr>
+<tr>
+<td><code>D1 limits</code></td>
+<td>SQL 数据库先看容量和约束</td>
+</tr>
+<tr>
+<td><code>Workers AI pricing</code></td>
+<td>AI 成本判断先看计费方式</td>
+</tr>
+</tbody></table>
+<h3 id="b-agent-开发入口">Agent 开发入口</h3><table>
+<thead>
+<tr>
+<th>入口</th>
+<th>值得看什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cloudflare/skills</code></td>
+<td>Cloudflare 官方 agent skills 仓库，适合 Claude Code、Codex、Cursor 这类 agent 工作流</td>
+</tr>
+<tr>
+<td><code>cloudflare</code> skill</td>
+<td>平台总览型技能，适合快速判断产品边界</td>
+</tr>
+<tr>
+<td><code>agents-sdk</code> skill</td>
+<td>做状态型 agent 时先看它</td>
+</tr>
+<tr>
+<td><code>durable-objects</code> / <code>wrangler</code> / <code>workers-best-practices</code></td>
+<td>分别对应状态、部署和生产实践</td>
+</tr>
+<tr>
+<td><code>cloudflare-api</code> / <code>cloudflare-docs</code> / <code>cloudflare-observability</code></td>
+<td>Cloudflare 官方 remote MCP server 入口</td>
+</tr>
+</tbody></table>
+<h3 id="b-少量社区参考">少量社区参考</h3><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>该怎么用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>CloudflareSpeedTest</code></td>
+<td>用来理解“优选 IP”在现实里怎么被使用，但不要把它写成官方方案</td>
+</tr>
+</tbody></table>
 <h3 id="b-最后一句">最后一句</h3><p>官方文档解决“是什么”和“怎么做”，社区工具解决“现实里怎么试”。这两类资料都可以看，但不能混着写。</p>
 
       </div>
@@ -1744,7 +3585,7 @@ a {
       <aside class="source-box">
         <h4>本章依据</h4>
         <ul>
-          <li><a href="https://developers.cloudflare.com/">Cloudflare Developers Home</a></li><li><a href="https://developers.cloudflare.com/llms.txt">Cloudflare llms.txt</a></li><li><a href="https://developers.cloudflare.com/llms-full.txt">Cloudflare llms-full.txt</a></li><li><a href="https://developers.cloudflare.com/changelog/">Cloudflare Changelog</a></li><li><a href="https://developers.cloudflare.com/china-network/">Cloudflare China Network</a></li><li><a href="https://github.com/XIU2/CloudflareSpeedTest">XIU2/CloudflareSpeedTest</a></li>
+          <li><a href="https://developers.cloudflare.com/">Cloudflare Developers Home</a></li><li><a href="https://developers.cloudflare.com/llms.txt">Cloudflare llms.txt</a></li><li><a href="https://developers.cloudflare.com/llms-full.txt">Cloudflare llms-full.txt</a></li><li><a href="https://developers.cloudflare.com/changelog/">Cloudflare Changelog</a></li><li><a href="https://developers.cloudflare.com/china-network/">Cloudflare China Network</a></li><li><a href="https://github.com/cloudflare/skills">Cloudflare Skills</a></li><li><a href="https://github.com/XIU2/CloudflareSpeedTest">XIU2/CloudflareSpeedTest</a></li>
         </ul>
       </aside>
     
@@ -1753,7 +3594,7 @@ a {
 
       <section class="end-note">
         <h2>附记</h2>
-        <p>这本书的目标不是把 Cloudflare 文档翻成中文，而是帮中文开发者在一条尽量短的路径里看懂 Cloudflare 到底适合什么、不适合什么，以及在中国语境里该怎么判断。</p>
+        <p>这本书最重要的目标，是让中文开发者少走两类弯路：一类是把 Cloudflare 误解成单一 CDN，另一类是把它误解成什么都能吞下来的万能后端。真正好的用法，永远建立在产品关系、边界和现实语境的判断上。</p>
       </section>
     </main>
   </body>

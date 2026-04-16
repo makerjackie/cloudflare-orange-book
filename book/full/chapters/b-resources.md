@@ -2,9 +2,9 @@
 part: "Appendix"
 partEn: Appendix
 number: "B"
-title: 官方文档、索引页和持续跟进链接
-enTitle: Official Docs, Index Pages, and Follow-up Links
-summary: 一份尽量少废话的资源清单，方便读者继续查官方资料和少量有用的社区工具。
+title: 官方链接索引
+enTitle: Official Link Index
+summary: 一份按主题整理的官方链接索引，方便读者继续查 Cloudflare 文档、产品页和少量社区工具。
 sources:
   - label: Cloudflare Developers Home
     url: https://developers.cloudflare.com/
@@ -16,6 +16,8 @@ sources:
     url: https://developers.cloudflare.com/changelog/
   - label: Cloudflare China Network
     url: https://developers.cloudflare.com/china-network/
+  - label: Cloudflare Skills
+    url: https://github.com/cloudflare/skills
   - label: XIU2/CloudflareSpeedTest
     url: https://github.com/XIU2/CloudflareSpeedTest
 ---
@@ -24,23 +26,53 @@ sources:
 
 ### 先看入口
 
-- `llms.txt` 和 `llms-full.txt`：适合先抓索引，不要一上来就被 HTML 页面带跑。
-- `Changelog`：适合看产品变化和边界调整。
-- `Developers Home`：适合从官方站点继续跳到具体产品页。
+| 入口 | 适合做什么 |
+| --- | --- |
+| `Developers Home` | 从官方站点继续跳到各产品页 |
+| `llms.txt` | 先抓索引，不要一上来陷入 HTML 细节 |
+| `llms-full.txt` | 需要更完整的官方文本时再看 |
+| `Changelog` | 追踪变化、版本和边界调整 |
 
 ### 按主题看
 
-- 计算与应用：Workers、Pages、Static Assets。
-- 数据与状态：R2、D1、Durable Objects、KV、Queues、Workflows。
-- AI：Workers AI、Vectorize、AI Gateway、Agents SDK。
-- 运维：Wrangler、Observability、Limits、Pricing。
-- 中国：China Network、Available Products、ICP、Get Started。
+| 主题 | 官方链接 |
+| --- | --- |
+| 计算与应用 | Workers, Pages, Static Assets |
+| 数据与状态 | R2, D1, Durable Objects, KV, Queues, Workflows |
+| AI | Workers AI, Vectorize, AI Gateway, Agents SDK |
+| 浏览器与入口 | Browser Run, Turnstile |
+| 网络与安全 | DNS, Cache, WAF, Cloudflare One, Tunnel, Access |
+| 中国 | China Network, Available Products, FAQ, ICP, Get Started |
+
+### 长期回看的官方页
+
+| 页面 | 为什么值得长期留着 |
+| --- | --- |
+| `Choosing a data or storage product` | 选型时最省时间 |
+| `Security features interoperability` | 安全能力之间的关系最容易看漏 |
+| `Available products and features` | 中国章节的边界一定要看它 |
+| `ICP` | 中国落地时不能绕过去 |
+| `Browser Run limits` | 浏览器自动化前先看限制 |
+| `Vectorize limits` | 向量产品先看上限 |
+| `D1 limits` | SQL 数据库先看容量和约束 |
+| `Workers AI pricing` | AI 成本判断先看计费方式 |
+
+### Agent 开发入口
+
+| 入口 | 值得看什么 |
+| --- | --- |
+| `cloudflare/skills` | Cloudflare 官方 agent skills 仓库，适合 Claude Code、Codex、Cursor 这类 agent 工作流 |
+| `cloudflare` skill | 平台总览型技能，适合快速判断产品边界 |
+| `agents-sdk` skill | 做状态型 agent 时先看它 |
+| `durable-objects` / `wrangler` / `workers-best-practices` | 分别对应状态、部署和生产实践 |
+| `cloudflare-api` / `cloudflare-docs` / `cloudflare-observability` | Cloudflare 官方 remote MCP server 入口 |
 
 ### 少量社区参考
 
-- `CloudflareSpeedTest` 适合理解“优选 IP”到底在做什么，但不要把它当官方方案。
+| 工具 | 该怎么用 |
+| --- | --- |
+| `CloudflareSpeedTest` | 用来理解“优选 IP”在现实里怎么被使用，但不要把它写成官方方案 |
 
 ### 最后一句
 
 官方文档解决“是什么”和“怎么做”，社区工具解决“现实里怎么试”。这两类资料都可以看，但不能混着写。
-

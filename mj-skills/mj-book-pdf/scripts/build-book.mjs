@@ -41,6 +41,13 @@ function preprocessMarkdown(markdown, chapter) {
     .join("\n");
 }
 
+function decorateHtml(html) {
+  return html
+    .replace(/<blockquote>\s*<p>核心建议：/g, '<blockquote class="callout callout-core"><p><strong>核心建议：</strong>')
+    .replace(/<blockquote>\s*<p>注意：/g, '<blockquote class="callout callout-note"><p><strong>注意：</strong>')
+    .replace(/<blockquote>\s*<p>误区：/g, '<blockquote class="callout callout-warning"><p><strong>误区：</strong>');
+}
+
 function extractSectionHeadings(markdown, chapter) {
   return markdown
     .split(/\r?\n/)
@@ -161,7 +168,7 @@ async function main() {
     const raw = await fs.readFile(chapterPath, "utf8");
     const { data, content } = matter(raw);
     const processed = preprocessMarkdown(content, data);
-    const html = marked.parse(processed);
+    const html = decorateHtml(marked.parse(processed));
     chapters.push({
       ...data,
       path: chapterPath,
@@ -273,16 +280,12 @@ async function main() {
       printBackground: true,
       displayHeaderFooter: true,
       margin: {
-        top: "16mm",
+        top: "8mm",
         right: "10mm",
-        bottom: "16mm",
+        bottom: "12mm",
         left: "10mm",
       },
-      headerTemplate: `
-        <div style="width:100%; font-size:8px; color:#8b837c; padding:0 10mm; font-family:-apple-system, BlinkMacSystemFont, sans-serif;">
-          <span>${escapeHtml(manifest.shortHeader || manifest.title)}</span>
-        </div>
-      `,
+      headerTemplate: `<div></div>`,
       footerTemplate: `
         <div style="width:100%; font-size:8px; color:#8b837c; padding:0 10mm; font-family:-apple-system, BlinkMacSystemFont, sans-serif; text-align:right;">
           <span class="pageNumber"></span>

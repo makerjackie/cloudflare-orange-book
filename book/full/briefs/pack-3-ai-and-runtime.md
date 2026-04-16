@@ -10,14 +10,17 @@
 
 ## 风格要求
 
+- 每章至少 1 张主表
 - 强调产品之间的搭配关系
 - 少写空泛愿景，多写决策建议
-- 允许承认某些产品还不适合所有人
+- Browser 章节必须使用官方当前名称 `Browser Run`
+- 把推理、检索、控制层、Agent 状态层分清
 
 ## 必用来源
 
 - `book/full/source-pack.md` 里 Part 3、Part 4 的官方链接
-- `mj-skills/mj-book-writer/SKILL.md`
+- `book/full/chapter-template.md`
+- `mj-skills/mj-orange-book-writer/SKILL.md`
 
 ## 输出位置
 

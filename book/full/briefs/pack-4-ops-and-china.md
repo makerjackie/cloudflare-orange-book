@@ -12,7 +12,8 @@
 
 ## 风格要求
 
-- 成本和限制要写得诚实
+- 每章至少 1 张主表
+- 成本和限制要写得诚实，优先写决策逻辑
 - 中国章节必须明确区分三条线
 - Appendix 做成真正有用的速查，不要水
 
@@ -20,7 +21,8 @@
 
 - `book/full/source-pack.md` 全部
 - `research/cloudflare-official-research-2026-04-17.md`
-- `mj-skills/mj-book-writer/SKILL.md`
+- `book/full/chapter-template.md`
+- `mj-skills/mj-orange-book-writer/SKILL.md`
 
 ## 输出位置
 
