@@ -343,19 +343,27 @@ a {
   width: 100%;
   border-collapse: collapse;
   margin: 20px 0;
-  font-size: 13px;
-  break-inside: avoid;
+  font-size: 12.4px;
+  line-height: 1.55;
+  break-inside: auto;
+  page-break-inside: auto;
 }
 
 .chapter-body thead {
   background: var(--table-head);
+  display: table-header-group;
 }
 
 .chapter-body th,
 .chapter-body td {
-  padding: 10px 11px;
+  padding: 9px 10px;
   border: 1px solid #e7d9cc;
   vertical-align: top;
+}
+
+.chapter-body tr {
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 .chapter-body th {

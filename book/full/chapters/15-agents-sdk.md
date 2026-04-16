@@ -2,8 +2,8 @@
 part: "Part 4: AI 与浏览器能力"
 partEn: AI and Browser Capabilities
 number: "15"
-title: Agents SDK，把 Agent 状态和工具接起来
-enTitle: Agents SDK, Where Agent State and Tools Meet
+title: Agents SDK 与状态型 Agent 编排
+enTitle: Agents SDK for Stateful Agent Orchestration
 summary: Agents SDK 是有状态 agent 的应用编排层，不是模型层。它适合记忆、工具调用、实时连接和长流程协作。
 sources:
   - label: Cloudflare Agents docs
@@ -90,32 +90,22 @@ Cloudflare 的 agent 路线，强在状态化和实时性，不是强在“任�
 
 换个说法，Agent 管的是“我和用户怎么持续对话、怎么调用工具”，Workflow 管的是“这件事怎么稳稳做完”。
 
-### 15.5 官方 agent 工具箱也值得一起看
+### 15.5 Cloudflare Skills 放在开发链的哪一层
 
-如果你不是在“从零手写一个 agent 产品”，而是在用 Claude Code、Codex、Cursor 这类 agent 帮你开发 Cloudflare 应用，那 `cloudflare/skills` 这个官方仓库很值得一看。
+`cloudflare/skills` 不是 Agents SDK 的运行时组成部分，而是 Cloudflare 官方为 coding agent 准备的知识层和工具入口。它解决的是“开发 agent 怎样更准确地理解并操作 Cloudflare”，不是“用户态 agent 怎样持久运行”。
 
-它的价值不在于再讲一遍文档，而在于把 Cloudflare 的平台知识整理成 agent 能直接加载的技能包。官方 README 里列得很清楚，这个仓库一方面提供 `cloudflare`、`agents-sdk`、`durable-objects`、`wrangler`、`workers-best-practices`、`web-perf` 这类上下文技能，另一方面也带了 Cloudflare 的 remote MCP servers，比如 `cloudflare-api`、`cloudflare-docs`、`cloudflare-bindings`、`cloudflare-builds` 和 `cloudflare-observability`。
+| 组件 | 解决什么 | 适合谁 | 注意点 |
+| --- | --- | --- | --- |
+| `cloudflare/skills` 仓库 | 提供 Cloudflare 平台知识、命令套路和 remote MCP 入口 | 用 Claude Code、Codex、Cursor 这类 agent 开发 Cloudflare 应用的人 | 它是开发辅助层，不是部署时必须依赖的运行时组件 |
+| `cloudflare` / `agents-sdk` / `durable-objects` / `wrangler` / `workers-best-practices` | 把产品边界、CLI 语义和生产实践压成可加载技能 | 需要少走文档弯路的团队 | 仍要以当前产品页、CLI 行为和账号能力为准 |
+| `cloudflare-api` / `cloudflare-docs` / `cloudflare-observability` | 让 agent 直接查 API、文档和观测入口 | 想把查文档、排障、运维操作接进 agent 工作流的团队 | 这提升的是开发效率，不会自动替你设计系统边界 |
 
-对开发者来说，这意味着两件事：
+放在本章里看，它对应的是开发链里的“知识层”和“工具层”；Agents SDK 对应的则是应用里的“状态编排层”。两者经常一起出现，但职责不同。
 
-| 你在做什么 | `cloudflare/skills` 帮你省什么 |
-| --- | --- |
-| 用 agent 写 Workers / Pages / Agents SDK | 少走 API 和产品边界的弯路 |
-| 查 Cloudflare 文档 | 不用每次都手动翻完整文档站 |
-| 调试绑定、构建和观测问题 | 可以直接走官方 MCP server 的入口 |
-| 做 MCP server 或 AI agent | 有现成的 Cloudflare 官方技能和命令套路可参考 |
-
-它还带了两个很实用的命令入口：一个偏 `build agent`，一个偏 `build MCP`。如果你的工作流本来就围绕 agent 开发，装上它通常比纯靠通用 coding agent 更顺。
-
-更重要的是，这个仓库本身也说明了一件事：Cloudflare 已经不只是给人写应用，也开始认真给 agent 写“如何更准确地使用 Cloudflare”的说明层。
-
-### 15.6 一个提醒
+### 15.6 状态与工具的边界
 
 不要把 agent 的记忆当成系统真相。
 
-Agent 的状态适合承载交互过程，不适合替代业务主库。真正重要的数据，还是应该落到你该落的地方，比如 D1、R2、外部数据库，或者更合适的系统里。  
-还有一个常见坑，是把工具开放得太大。agent 一旦什么都能碰，出错的也会更多。工具面越小，系统越可控。
+Agent 状态适合承载交互过程，不适合替代业务主库。真正重要的数据，还是应该落到 D1、R2、外部数据库，或者更合适的系统里。工具权限也不该无上限扩张，越接近最小可用权限，系统越可控。
 
-这也是我觉得 Cloudflare 这条路线最像样的地方。它不是单独卖一个“会聊天的壳”，而是把 agent 真正会碰到的状态、连接和流程问题，一起放进了平台里。
-
-> 核心建议：Agents SDK 适合做“能持续工作的 agent”，`cloudflare/skills` 适合让开发 agent 更快理解 Cloudflare。前者是应用编排层，后者是开发辅助层，不要混成一个东西。
+> 核心建议：Agents SDK 负责把状态型 agent 编排起来，`cloudflare/skills` 负责让开发链少走弯路。前者是应用运行层，后者是开发辅助层。

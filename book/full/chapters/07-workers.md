@@ -30,7 +30,7 @@ sources:
 | 常见组合 | Workers + Pages、Workers + R2、Workers + D1、Workers + Durable Objects、Workers + KV、Workers + Queues。 |
 | 最容易误解 | 把它当成“边缘版 Node.js”，或者把它当成独立于平台的孤立函数服务。 |
 
-### 它到底解决什么问题
+### 它解决的问题
 
 Workers 解决的不是“能不能跑代码”这么简单，而是“请求来了以后，谁来把事情收口”。它适合做这些事：
 

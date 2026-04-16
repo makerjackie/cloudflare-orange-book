@@ -22,7 +22,7 @@ sources:
     url: https://developers.cloudflare.com/china-network/
 ---
 
-这份附录不是把所有产品再背一遍，而是把学习顺序压缩成几条路。Cloudflare 的坑，很多不是能力不够，而是学太散。
+这份附录把学习顺序压缩成几张速查表，方便按角色和场景快速定位。
 
 | 你的角色 | 先看什么 | 再看什么 | 不要先看什么 |
 | --- | --- | --- | --- |
@@ -57,9 +57,7 @@ sources:
 | 浏览器自动化怎么做 | `Browser Run` | 先拿到真正的浏览器执行层 |
 | 中国大陆怎么落地 | `China Network` / 社区优选路径 | 先分清官方路径和现实路径 |
 
-### 最后给一个很短的建议
-
-如果你只想用最少时间建立全局感，学习顺序可以记成一条线：
+### 学习顺序
 
 `Pages -> Workers -> R2/D1 -> Durable Objects -> Observability -> China Network`
 

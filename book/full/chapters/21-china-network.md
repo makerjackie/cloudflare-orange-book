@@ -2,8 +2,8 @@
 part: "Part 6: 中国开发者章节"
 partEn: China Reality
 number: "21"
-title: China Network 到底解决什么
-enTitle: What the Official China Network Path Actually Solves
+title: China Network 的作用与前提
+enTitle: What China Network Solves and Requires
 summary: China Network 不是全球网络的中国镜像，而是一条面向中国大陆交付、带企业订阅和合规前提的官方路径。
 sources:
   - label: Cloudflare China Network Overview

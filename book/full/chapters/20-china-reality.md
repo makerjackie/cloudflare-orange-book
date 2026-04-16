@@ -2,8 +2,8 @@
 part: "Part 6: 中国开发者章节"
 partEn: China Reality
 number: "20"
-title: 中国开发者到底该怎样理解 Cloudflare
-enTitle: How Chinese Developers Should Understand Cloudflare
+title: 中国语境下的 Cloudflare 判断
+enTitle: Cloudflare in the China Context
 summary: 中国语境里，Cloudflare 不是一个“有没有国内节点”的简单问题，而是默认全球网络、官方 China Network、社区优选路径三条线怎么分。
 sources:
   - label: Cloudflare Network
@@ -58,10 +58,10 @@ sources:
 
 更重要的是，它不是稳定边界。运营商策略会变，Cloudflare 路由会调，地区差异会抖，某个今天好用的入口，下个月未必还在同一个位置上表现最好。
 
-### 20.5 这章最想提醒你的事
+### 20.5 判断顺序
 
-Cloudflare 在中国语境里最重要的不是“能不能用”，而是“你到底在用哪条线”。
+Cloudflare 在中国语境里最重要的不是“能不能用”，而是“你现在走的是哪条线”。
 
-默认全球网络、官方 China Network、社区优选路径，这三条线在成本、稳定性、合规性和可持续性上都不是一个层级。你先分清楚自己在哪条线上，后面的产品选择才会站得住。
+默认全球网络、官方 China Network、社区优选路径，这三条线在成本、稳定性、合规性和可持续性上都不是一个层级。先把路径判断清楚，后面的产品选择才站得住。
 
 > 核心建议：先说清用户在哪里，再说清你要哪条路径。不要把三条线混成一句“Cloudflare 在中国能用吗”。

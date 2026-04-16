@@ -26,9 +26,7 @@ sources:
     url: https://developers.cloudflare.com/turnstile/turnstile-analytics/token-validation/
 ---
 
-这一章放在一起写，其实很顺。
-
-Browser Rendering 现在官方已经改叫 Browser Run 了，意思也更直白，跑一个真正的浏览器；Turnstile 则是反过来，站在你的网站入口上，判断来的人是不是机器。
+Browser Rendering 现在官方已经改叫 Browser Run 了，意思也更直白，跑一个真正的浏览器；Turnstile 则站在你的网站入口上，判断来的人是不是机器。
 
 一个负责“去做”，一个负责“去挡”。
 
@@ -104,13 +102,14 @@ Turnstile 也一样。如果你想要的是低摩擦、云端托管、前后端�
 
 但如果你已经有一套很成熟的浏览器农场、内部抓取平台，或者已有强风控体系，那就不一定值得全换。Cloudflare 这里更像是一个好上手、好集成的选项，不是唯一选项。
 
-### 16.7 一个提醒
+### 16.7 上线前先补这张表
 
-这章最重要的提醒有两个。
+| 上线点 | Browser Run | Turnstile |
+| --- | --- | --- |
+| 先补什么 | 并发、时长、权限、输出类型 | 服务端 Siteverify、widget 计划、hostname 范围 |
+| 最常见误用 | 当成无限浏览器池 | 只挂前端 widget，不做服务端验证 |
+| 真正要看什么 | 浏览器资源和会话权限 | 入口校验闭环是否完整 |
 
-第一，Turnstile 一定要做服务端验证，只挂前端 widget 是不完整的。  
-第二，Browser Run 不是无限制浏览器资源，名字虽然改了，浏览器自动化的成本、并发和权限问题还是要认真看文档。
-
-更直白一点，Browser Run 负责把浏览器搬到云边，Turnstile 负责把门守住。两者都很好用，但都不是“开了就完事”的那种产品。
+Browser Run 负责把浏览器搬到云边，Turnstile 负责把门守住。两者都适合放进生产链路，但都需要把最后一层验证和限额补齐。
 
 > 核心建议：Browser Run 是执行层，Turnstile 是入口层。一个让你的系统能动起来，一个让你的入口别被刷烂。

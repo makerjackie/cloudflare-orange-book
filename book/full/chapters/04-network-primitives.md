@@ -2,7 +2,7 @@
 part: "Part 2: 网络入口与安全底座"
 partEn: Network and Security Foundation
 number: "04"
-title: DNS、Anycast、CDN 和 Cache，到底各管什么
+title: DNS、Anycast、CDN 和 Cache 的分工
 enTitle: Network Primitives
 summary: DNS、Anycast、CDN 和 Cache 是不同层；Cloudflare 的厉害之处，是把它们放到同一条入口链路里。
 sources:

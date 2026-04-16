@@ -2,8 +2,8 @@
 part: "Part 1: 认识 Cloudflare"
 partEn: Meet Cloudflare
 number: "01"
-title: Cloudflare 到底是什么
-enTitle: What Cloudflare Actually Is
+title: Cloudflare 的定位
+enTitle: Cloudflare's Role in the Stack
 summary: Cloudflare 不是单一产品，而是一层把入口、安全、计算和数据连起来的控制面。
 sources:
   - label: Cloudflare Workers

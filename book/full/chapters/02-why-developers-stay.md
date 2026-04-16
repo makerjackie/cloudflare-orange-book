@@ -2,8 +2,8 @@
 part: "Part 1: 认识 Cloudflare"
 partEn: Meet Cloudflare
 number: "02"
-title: 为什么很多开发者会一直留在 Cloudflare
-enTitle: Why Developers Keep Staying
+title: 开发者留在 Cloudflare 的原因
+enTitle: Why Developers Stay on Cloudflare
 summary: Cloudflare 留住开发者，不是因为单点功能最强，而是因为上线、补能力和扩规模都在同一条链路里。
 sources:
   - label: Cloudflare Pages
