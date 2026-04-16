@@ -1,0 +1,22 @@
+{
+  "name": "cloudflare-book",
+  "version": "1.0.0",
+  "description": "以 `openclaw-orange-book` 为参考，先搭一套可复用的 `mj-*` 成书技能，再逐步完成一本面向中文读者的 Cloudflare 橙皮书。",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:sample": "node mj-skills/mj-book-pdf/scripts/build-book.mjs book/manifest.sample.json",
+    "build:html": "node mj-skills/mj-book-pdf/scripts/build-book.mjs book/manifest.sample.json --html-only",
+    "build:full": "node mj-skills/mj-book-pdf/scripts/build-book.mjs book/full/manifest.full.json",
+    "build:full-html": "node mj-skills/mj-book-pdf/scripts/build-book.mjs book/full/manifest.full.json --html-only",
+    "check:full": "node mj-skills/mj-book-pdf/scripts/check-book.mjs book/full/chapters"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^18.0.0",
+    "playwright": "^1.59.1"
+  }
+}

@@ -1,0 +1,394 @@
+:root {
+  --paper: #fbf7f2;
+  --paper-2: #fffdfa;
+  --ink: #191919;
+  --muted: #76706b;
+  --line: #e6ddd2;
+  --orange: #d95817;
+  --orange-soft: #efb28b;
+  --accent-bg: #fff1e7;
+  --table-head: #f6eee7;
+  --shadow: rgba(25, 25, 25, 0.06);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+  background: var(--paper);
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: "PingFang SC", "SF Pro Text", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+  line-height: 1.75;
+}
+
+a {
+  color: var(--orange);
+  text-decoration: none;
+}
+
+.book-shell {
+  width: 210mm;
+  margin: 0 auto;
+  background: var(--paper);
+}
+
+.cover {
+  height: 262mm;
+  padding: 18mm 16mm 18mm;
+  background:
+    radial-gradient(circle at top left, rgba(239, 178, 139, 0.28), transparent 28%),
+    linear-gradient(180deg, #fffaf5 0%, #fbf7f2 100%);
+  position: relative;
+  overflow: hidden;
+  break-after: page;
+}
+
+.cover-bars {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30mm;
+}
+
+.cover-bars span {
+  display: inline-block;
+  height: 4px;
+  border-radius: 999px;
+}
+
+.cover-bars .bar-main {
+  width: 22mm;
+  background: var(--orange);
+}
+
+.cover-bars .bar-sub {
+  width: 9mm;
+  background: var(--orange-soft);
+}
+
+.cover-ribbon {
+  display: inline-block;
+  min-width: 100%;
+  padding: 4px 10px;
+  border-radius: 3px;
+  background: var(--orange);
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.cover-title {
+  margin: 18px 0 0;
+  font-size: 33px;
+  line-height: 1.02;
+  font-weight: 760;
+  letter-spacing: -0.03em;
+}
+
+.cover-title .zh {
+  display: block;
+}
+
+.cover-deck {
+  margin: 18px 0 10px;
+  max-width: 82%;
+  font-size: 16px;
+  color: var(--muted);
+}
+
+.cover-deck-en {
+  margin: 0 0 26px;
+  font-size: 15px;
+  color: #9c948d;
+  font-style: italic;
+}
+
+.cover-divider {
+  border-top: 1px solid var(--line);
+  margin: 20px 0 18px;
+}
+
+.meta-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.meta-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.meta-row dt {
+  font-weight: 700;
+}
+
+.meta-row dd {
+  margin: 0;
+  color: #5f5954;
+}
+
+.author-block {
+  margin-top: 18px;
+}
+
+.author-name {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.author-links {
+  margin-top: 10px;
+  font-size: 12px;
+  color: var(--orange);
+}
+
+.author-links span {
+  color: #5f5954;
+}
+
+.cover-note {
+  margin-top: 16px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: var(--accent-bg);
+  color: #8c4b1f;
+  font-size: 12px;
+}
+
+.cover-footnote {
+  margin-top: 12px;
+  font-size: 11px;
+  color: #918780;
+}
+
+.toc {
+  height: 262mm;
+  padding: 18mm 16mm 16mm;
+  background: var(--paper-2);
+  overflow: hidden;
+  break-after: page;
+}
+
+.toc h2 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: -0.03em;
+}
+
+.toc .toc-subtitle {
+  margin: 8px 0 24px;
+  color: #96908a;
+  font-size: 14px;
+}
+
+.toc-part {
+  margin: 18px 0 0;
+}
+
+.toc-part-title {
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+  color: var(--orange);
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.toc-item {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+  padding: 9px 0;
+  border-bottom: 1px solid #efe7de;
+}
+
+.toc-item-number {
+  color: var(--orange);
+  font-weight: 800;
+}
+
+.toc-item-title {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 15px;
+}
+
+.toc-item-title .en {
+  color: #aaa39c;
+  font-size: 13px;
+}
+
+.chapter {
+  padding: 18mm 16mm 18mm;
+  background: #fff;
+  break-before: page;
+}
+
+.part-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--accent-bg);
+  color: #8c4b1f;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.chapter-head {
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.chapter-number {
+  display: inline-block;
+  margin-right: 10px;
+  color: var(--orange);
+  font-weight: 800;
+}
+
+.chapter-head h2 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+.chapter-en {
+  margin: 8px 0 0;
+  color: #a69d95;
+  font-size: 14px;
+}
+
+.chapter-summary {
+  margin-top: 10px;
+  max-width: 90%;
+  color: #5f5954;
+  font-size: 15px;
+}
+
+.chapter-body p {
+  margin: 0 0 14px;
+  font-size: 15px;
+}
+
+.chapter-body h3 {
+  margin: 26px 0 12px;
+  font-size: 19px;
+  line-height: 1.25;
+  break-after: avoid;
+}
+
+.chapter-body blockquote {
+  margin: 18px 0;
+  padding: 10px 14px;
+  border-left: 4px solid var(--orange-soft);
+  background: #fff9f3;
+  color: #5c554f;
+}
+
+.chapter-body ul,
+.chapter-body ol {
+  margin: 0 0 16px 22px;
+  padding: 0;
+}
+
+.chapter-body li {
+  margin: 0 0 6px;
+}
+
+.chapter-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 18px 0;
+  font-size: 13px;
+}
+
+.chapter-body thead {
+  background: var(--table-head);
+}
+
+.chapter-body th,
+.chapter-body td {
+  padding: 10px 10px;
+  border: 1px solid #eadfd5;
+  vertical-align: top;
+}
+
+.chapter-body code {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: #f7f1eb;
+  font-family: "SF Mono", "JetBrains Mono", "Menlo", monospace;
+  font-size: 0.92em;
+}
+
+.chapter-body pre {
+  overflow: auto;
+  padding: 14px;
+  border-radius: 10px;
+  background: #f7f1eb;
+}
+
+.chapter-body pre code {
+  padding: 0;
+  background: transparent;
+}
+
+.source-box {
+  margin-top: 22px;
+  padding-top: 12px;
+  border-top: 1px dashed #dfd1c4;
+}
+
+.source-box h4 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: #765742;
+}
+
+.source-box ul {
+  margin: 0 0 0 18px;
+  color: #6a645f;
+  font-size: 12px;
+}
+
+.source-box li {
+  margin-bottom: 4px;
+}
+
+.end-note {
+  height: 262mm;
+  padding: 18mm 16mm;
+  background: var(--paper-2);
+  overflow: hidden;
+  break-before: page;
+}
+
+.end-note h2 {
+  margin: 0 0 10px;
+  font-size: 24px;
+}
+
+.end-note p {
+  color: #615b56;
+  font-size: 14px;
+}
+
+@media print {
+  .book-shell {
+    width: auto;
+  }
+}

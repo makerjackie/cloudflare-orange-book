@@ -1,0 +1,40 @@
+{
+  "css": "mj-skills/mj-book-pdf/assets/book.css",
+  "ribbon": "CLOUDFLARE ORANGE BOOK · SAMPLE",
+  "titleMain": "Cloudflare",
+  "titleSub": "橙皮书",
+  "title": "Cloudflare 橙皮书",
+  "deck": "从平台定位到中国开发者现实，一本先讲清楚再讲全面的 Cloudflare 中文样章。",
+  "deckEn": "A Chinese sample edition that starts with what Cloudflare really is, why developers stay, and what changes in China.",
+  "sourceLine": "Cloudflare 官方文档、China Network 官方资料、官方产品页，以及必要的社区交叉验证",
+  "version": "v0.1 sample",
+  "scopeLine": "Cloudflare 平台认知 · 开发者产品地图 · 中国开发者路径",
+  "publishedAt": "2026-04-17",
+  "coverageLine": "平台定位 · 产品地图 · 独立开发者视角 · China Network · 社区优选节点边界",
+  "author": "Maker Jackie",
+  "authorLinks": [
+    {
+      "label": "参考：OpenClaw 橙皮书",
+      "url": "https://github.com/alchaincyf/openclaw-orange-book"
+    },
+    {
+      "label": "Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/"
+    }
+  ],
+  "note": "这是一版先跑通风格、结构和事实密度的小样，不是最终全书。",
+  "creditLine": "本文档基于官方资料整理，判断和写作取向由作者负责；具体限制、价格与可用性以 Cloudflare 官方最新文档为准。",
+  "shortHeader": "Cloudflare 橙皮书",
+  "tocTitle": "目录",
+  "tocTitleEn": "Table of Contents",
+  "endNoteTitle": "下一步",
+  "endNoteBody": "这一版先把书的调性、排版和 4 个关键章节跑通。后续可以沿着 outline 继续扩写网络、安全、开发平台、AI 栈和完整中国章节。",
+  "outputHtml": "output/cloudflare-orange-book-sample.html",
+  "outputPdf": "output/cloudflare-orange-book-sample.pdf",
+  "chapters": [
+    "chapters/01-what-is-cloudflare.md",
+    "chapters/02-why-developers-stay.md",
+    "chapters/03-product-map.md",
+    "chapters/04-china-reality.md"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "css": "mj-skills/mj-book-pdf/assets/book.css",
+  "ribbon": "CLOUDFLARE ORANGE BOOK · FULL DRAFT",
+  "titleMain": "Cloudflare",
+  "titleSub": "橙皮书",
+  "title": "Cloudflare 橙皮书",
+  "deck": "从网络入口、安全底座到开发平台、AI 栈与中国现实，一本面向中文开发者的 Cloudflare 完整手册。",
+  "deckEn": "A practical Chinese handbook on Cloudflare, from network entry and security to developer platform, AI stack, and the China reality.",
+  "sourceLine": "Cloudflare 官方文档、Cloudflare China Network 官方资料、官方产品页索引，以及必要的社区交叉验证",
+  "version": "v0.2 full-draft",
+  "scopeLine": "平台认知 · 网络与安全 · 开发平台 · AI 栈 · 中国开发者章节",
+  "publishedAt": "2026-04-17",
+  "coverageLine": "Cloudflare 平台全景 · 产品关系 · 决策建议 · China Network · 社区路径边界",
+  "author": "Maker Jackie",
+  "authorLinks": [
+    {
+      "label": "参考：OpenClaw 橙皮书",
+      "url": "https://github.com/alchaincyf/openclaw-orange-book"
+    },
+    {
+      "label": "Cloudflare Docs",
+      "url": "https://developers.cloudflare.com/"
+    }
+  ],
+  "note": "这是一版持续扩写中的完整草稿，目标是先把整本书的事实、结构和风格统一起来。",
+  "creditLine": "具体限制、价格、区域可用性与功能边界，以 Cloudflare 官方最新文档为准；社区经验仅用于解释现实世界的用法差异，不代表官方承诺。",
+  "shortHeader": "Cloudflare 橙皮书",
+  "tocTitle": "目录",
+  "tocTitleEn": "Table of Contents",
+  "endNoteTitle": "附记",
+  "endNoteBody": "这本书的目标不是把 Cloudflare 文档翻成中文，而是帮中文开发者在一条尽量短的路径里看懂 Cloudflare 到底适合什么、不适合什么，以及在中国语境里该怎么判断。",
+  "outputHtml": "output/cloudflare-orange-book-full.html",
+  "outputPdf": "output/cloudflare-orange-book-full.pdf",
+  "chapters": [],
+  "chaptersDir": "chapters"
+}
