@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cloudflare-orange-book",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-04-16",
+  "assets": {
+    "directory": "./book/full/output",
+    "binding": "ASSETS"
+  },
+  "routes": [
+    {
+      "pattern": "cloudflare-orange-book.01mvp.com",
+      "custom_domain": true
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}

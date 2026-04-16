@@ -2,12 +2,19 @@
 
 ![Cloudflare Orange Book Cover](assets/cloudflare-orange-book-cover.png)
 
-一本面向中文读者的 Cloudflare 橙皮书。目标不是把官方文档翻译一遍，而是像 `openclaw-orange-book` 那样，把复杂产品整理成一份可扫读、可判断、可下载传播的技术手册。
+这是一个有趣的实验，不是已经打磨完成的正式作品。
 
-当前主产物是 `v1.1` 的 81 页 A4 PDF，内容按「认识平台 -> 网络与安全 -> 开发主线 -> AI 与浏览器 -> 架构与运维 -> 中国章节 -> 速查附录」组织，事实优先来自 Cloudflare 官方文档和官方产品页，并补了免费层与付费方式总表。
+看了花叔的橙皮书系列之后，觉得这种形式很有意思。刚好最近在研究 Cloudflare，就想试着也做一本橙皮书，看看能不能先把形态跑出来，未来如果能继续打磨，甚至上架到微信读书会更好。
+
+这件事本身花在我身上的时间其实很少，大概只有 3 分钟写 prompt，剩下基本都在等 AI 生成。初版确实已经有了一个橙皮书的样子，还原度也还可以，但内容质量并不太好，AI 味道依然很重，很多判断、表述和结构都还需要反复迭代。从这个角度看，它更像一个有模有样的实验样品，某种程度上也算电子垃圾。
+
+相关说明见我的 Twitter：[@maker_jackie/status/2044831741391815063](https://x.com/maker_jackie/status/2044831741391815063)
+
+当前主产物是 `v1.1` 的 81 页 A4 PDF，内容按「认识平台 -> 网络与安全 -> 开发主线 -> AI 与浏览器 -> 架构与运维 -> 中国章节 -> 速查附录」组织，事实优先来自 Cloudflare 官方文档和官方产品页，并补了免费层与付费方式总表。请把它理解成一个持续迭代中的实验版本，而不是成熟定稿。
 
 ## 下载
 
+- 在线阅读: [cloudflare-orange-book.01mvp.com](https://cloudflare-orange-book.01mvp.com)
 - PDF: [cloudflare-orange-book-full.pdf](book/full/output/cloudflare-orange-book-full.pdf)
 - HTML: [cloudflare-orange-book-full.html](book/full/output/cloudflare-orange-book-full.html)
 
@@ -39,6 +46,12 @@ npm run build:full
 
 - `book/full/output/cloudflare-orange-book-full.html`
 - `book/full/output/cloudflare-orange-book-full.pdf`
+
+## 在线部署
+
+- 线上阅读地址：<https://cloudflare-orange-book.01mvp.com>
+- 部署方式：Cloudflare Workers Static Assets，根路径直接提供生成后的整本 HTML，`/pdf` 提供 PDF 下载。
+- 自动部署：推送到 `main` 后，GitHub Actions 会自动执行 `check:full`、`build:full` 和 `wrangler deploy`，再发布到对应自定义域名。
 
 ## 写作方法
 
